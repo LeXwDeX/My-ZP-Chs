@@ -1,0 +1,13 @@
+domain_id,name,purpose,file_patterns,key_patterns,strictness,glossary_policy
+ui_shell,界面外壳,主菜单/选项/前端界面按钮与标签,"UI.json|UI_EN.json|UI_CMRB.json|PZTrainer_UI.json","UI_*|IGUI_*",high,首选词固定；短标签不允许同义替换
+ui_hud,HUD与状态,游戏内HUD、状态栏、情绪、状态条文字,"IG_UI.json|IG_UI_EN.json|IGUI.json|UH1BHuey_IG_UI.json|Moodles.json|ForgeByCombat.json","IGUI_*|Moodles_*",high,同一概念必须一致；不同概念分开
+ui_actions,右键菜单与动作,右键动作、交互提示、转移消息,"ContextMenu.json|ContextMenu_EN.json|TransferMessages.json","ContextMenu_*",high,动作动词统一；不得改物品名
+ui_tooltip,提示与帮助,Tooltip、生存指南、百科、说明文字,"Tooltip.json|Tooltip_EN.json|SurvivalGuide.json|Compendium.json|GarageWorksSafeRemoval.json","Tooltip_*|SurvivalGuide_*|Compendium_*",medium,术语一致；允许完整句子差异
+ui_sandbox,沙盒与设置,沙盒选项、设置项、服务端参数,"Sandbox.json|Sandbox_EN.json|Sandbox_SuperBulldozer.json","Sandbox_*",high,选项标签短且固定；不替换变量
+ui_media,媒体与声音,电视/广播/录音/印刷/声音标签,"DynamicRadio.json|RadioData.json|Recorded_Media.json|Print_Media.json|Print_Text.json|GameSound.json","Radio_*|Print_*|Recorded_*",medium,专名优先；正文术语一致
+content_items,物品与流体,物品名、可移动物、流体、动物、容器名,"ItemName.json|ItemName_EN.json|Moveables.json|Fluids.json|Fluids_EN.json|Items.json|Items_CN.json|AnimalName.json|CisternsName.json|PZKMZ_ItemName.json","Base.*|ItemName_*|Fluid_*",medium,物品专名锁定；通用名词按概念表
+content_craft,制作与农业,配方、配方组、进化配方、多阶段建造、农业,"Recipes.json|Recipes_EN.json|Recipes_CN.json|RecipeGroups.json|EvolvedRecipeName.json|MultiStageBuild.json|Farming.json|PZKMZ_Recipes.json","Recipe_*|craftRecipe|*",medium,动作动词统一；材料名与物品表一致
+content_entities,实体与身体,实体、属性、身体部位、妆容,"Entity.json|Attributes.json|BodyParts.json|MakeUp.json","Entity_*|EC_*|BodyPart_*",medium,解剖/属性术语统一
+world_map,地图与地点,地图名、地图标签、藏匿点、挑战出生点、区域名,"MapLabel.json|Stash.json|Challenge.json|Challenge Spawns.json|Anywhere*.json|SZ_*.json|VaultTec*.json|* - SPO*.json|*, KY.json","MapLabel_*|*",high,地名/专名锁定；不翻译 ID
+system_meta,系统与元数据,语言名、制作人员、幸存者姓名、空占位,"language.json|Credits.json|Credits_Translator.json|SurvivorNames.json|Mod.json|DeadMansDossier.json|WolfBondHygieneAttraction.json","language_*|Translator|*",low,保持原样或仅做显示名；不参与普通概念替换
+uncategorized,未分类,尚未纳入规则的剩余文件,,,medium,先记录，人工确认后再归类

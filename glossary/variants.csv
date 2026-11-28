@@ -1,0 +1,5 @@
+concept_id,variant,action,scope,reason
+zombie,丧尸,replace,global,现有旧译；统一为「僵尸」
+unhappy,抑郁,replace,Moodles_Unhappy*|Unhappiness*,游戏情绪词；仅限 Unhappy 相关 key
+depression,忧郁,replace,Depression*|PillsAntiDep*|Antidepressant*,医学状态词；不得影响「抗抑郁药」
+trait,特性,replace,global,特质/特性混用；统一为「特质」

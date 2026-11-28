@@ -1,0 +1,9 @@
+class_id,name,description,examples,text_behavior,glossary_scope,priority
+base_game,基础游戏,原版文本的主翻译与兜底,CatLangFor42; B42Trans_CN,覆盖所有原版 UI/物品/配方/地图,global,1-2
+mod_ui,UI类MOD,改界面、HUD、菜单、提示的 MOD,ModernStatus; NeatUI; CleanUI; PZTrainer_UI,短标签优先、按 key 精确,ui_shell|ui_hud|ui_actions|ui_tooltip,3
+mod_content,内容类MOD,新增物品、武器、载具、农业、流体、建造,UnifiedCarts; 武器/车辆/农业 MOD,物品名锁定、通用名词用概念表,content_items|content_craft,3
+mod_world,地图与地点MOD,新增地图、城镇、挑战出生点、藏匿点,Raven Creek; Chinatown; 地图包,地名锁定、正文术语一致,world_map,3
+mod_gameplay,玩法/机制MOD,改变机制并带说明文字,技能/医疗/战斗/供水 MOD,术语一致、说明文字可读,ui_tooltip|content_*,3
+patch,定向补丁,只修少量 key 的兼容/文本补丁,CodexPatches; UnifiedCarts-CN,窄范围覆盖、最高文本优先级,由文件/key决定,4-5
+translation_only,纯翻译包,不提供玩法，只提供翻译,CatLangFor42; CatModLangFor42,仅文本来源,由目标文件决定,1-3
+own,自有覆盖,ServerCN 自己的术语/例外,glossary/overrides.csv; locked.csv,最高人工权威，必须写理由,由 scope 决定,6

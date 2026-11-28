@@ -1,0 +1,17 @@
+source_id,type,title,url_or_path,build_scope,trust,last_verified,use_for,notes
+pz_official_site,official,Project Zomboid 官方网站,https://projectzomboid.com/,B42,high,2026-11-28,版本/公告/官方入口,官方入口
+pz_forums,official_forum,The Indie Stone 论坛,https://theindiestone.com/forums/,B42,high,2026-11-28,官方公告/开发者回复/发布说明,以官方帖子为准
+pz_wiki,wiki,PZwiki 主站,https://pzwiki.net/wiki/Project_Zomboid_Wiki,B42,medium,2026-11-28,游戏机制/物品/地图/服务器说明,社区 Wiki；需对照版本
+pz_wiki_modding,wiki,PZwiki Modding,https://pzwiki.net/wiki/Modding,B42,medium,2026-11-28,MOD 目录/结构/加载/制作,社区 Wiki
+pz_wiki_translation,wiki,PZwiki Translation,https://pzwiki.net/wiki/Translation,B42,medium,2026-11-28,翻译键/语言目录/字体,社区 Wiki
+pz_wiki_server_settings,wiki,PZwiki Server settings,https://pzwiki.net/wiki/Server_settings,B42,medium,2026-11-28,服务器 ini/sandbox 参数,社区 Wiki
+pz_wiki_lua_api,wiki,PZwiki Lua (API),https://pzwiki.net/wiki/Lua_(API),B42,medium,2026-11-28,Lua API/Kahlua/Java 暴露接口,社区 Wiki；以本地 Lua/Java 实现为准
+pz_wiki_events,wiki,PZwiki Events,https://pzwiki.net/wiki/Events,B42,medium,2026-11-28,Lua 事件列表/参数,社区 Wiki
+steam_workshop,official_platform,Steam Workshop - Project Zomboid,https://steamcommunity.com/app/108600/workshop/,B42,high,2026-11-28,Workshop 页面/订阅/更新说明,平台页面
+steam_workshop_item,official_platform,Steam Workshop 物品页模板,https://steamcommunity.com/sharedfiles/filedetails/?id=<workshop_id>,B42,high,2026-11-28,单个 MOD 页面,将 <workshop_id> 替换为数字 ID
+steam_web_api,official_api,Steam Remote Storage GetPublishedFileDetails,https://api.steampowered.com/ISteamRemoteStorage/GetPublishedFileDetails/v1/,B42,high,2026-11-28,查询 Workshop manifest/hcontent/time_updated,需要 POST 参数；不要把 API key 写入文档
+local_game_lua,local,游戏 Lua 源码,/DATA/AppData/ProjectZomboid/data/media/lua 或客户端安装目录/media/lua,B42,high,2026-11-28,官方 Lua 实现/事件/函数签名,本地游戏文件；只读
+local_game_scripts,local,游戏脚本与物品定义,/DATA/AppData/ProjectZomboid/data/media/scripts,B42,high,2026-11-28,物品/配方/实体定义,本地游戏文件；只读
+local_mod_info,local,MOD 元数据,mods/*/42/mod.info,B42,high,2026-11-28,MOD ID/版本/依赖/不兼容声明,以实际 mod.info 为准
+local_translation,local,翻译 JSON,mods/*/42/media/lua/shared/Translate/CN/*.json,B42,high,2026-11-28,翻译键/值/占位符,本项目的实际输入
+local_server_logs,local,服务端日志,/DATA/AppData/ProjectZomboid/data/server-console.txt,B42,high,2026-11-28,加载/错误/启动验收,只读；按启动时间核对

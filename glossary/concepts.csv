@@ -1,0 +1,9 @@
+concept_id,english,preferred_zh,pos,domain,scope,status,definition,notes
+zombie,Zombie,僵尸,n,Entity,global,draft,游戏中的僵尸,统一，不用「丧尸」
+unhappy,Unhappy / Unhappiness,忧郁,adj,Moodle,Moodles_Unhappy*|Unhappiness*,draft,游戏内负面情绪,与 depression 分开；待审
+depression,Depression,抑郁,n,Medical,Depression*|PillsAntiDep*|Antidepressant*,draft,医学/心理状态,与 unhappy 分开；抗抑郁药保持
+trait,Trait,特质,n,UI,global,draft,角色特质,与 skill 区分
+skill,Skill,技能,n,UI,global,draft,角色技能,与 trait 区分
+infection,Infection,感染,n,Medical,global,draft,伤口/疾病感染,待审
+bandage,Bandage,绷带,n,Item,global,draft,医疗用品,待审
+antibiotics,Antibiotics,抗生素,n,Item,global,draft,医疗物品,待审

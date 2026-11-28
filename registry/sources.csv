@@ -1,0 +1,7 @@
+priority,source,kind,workshop_id,path,role,merge_rule
+1,CatLangFor42,base,3386633401,sources/CatLangFor42,原版主翻译,先写入；后续层可覆盖
+2,B42Trans_CN,base,3556544454,sources/B42Trans_CN,原版兜底,只补缺失 key；不覆盖已有
+3,CatModLangFor42,mod,3765907717,sources/CatModLangFor42,MOD 翻译,覆盖前两层
+4,CodexPatches,patch,3832223928,sources/CodexPatches,定向修复,窄范围覆盖；按文件/key
+5,UnifiedCarts-CN,patch,3841747571,sources/UnifiedCarts-CN,UnifiedCarts 专用,最高来源优先级
+6,ServerCN,own,,glossary/,自有术语与例外,构建期最后应用；需 approved/locked

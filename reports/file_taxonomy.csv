@@ -1,0 +1,210 @@
+domain_id,file,keys,bytes
+content_craft,Recipes.json,20682,1160044
+content_craft,EvolvedRecipeName.json,537,22609
+content_craft,Farming.json,286,10729
+content_craft,Recipes_EN.json,144,6905
+content_craft,MultiStageBuild.json,20,1371
+content_craft,RecipeGroups.json,7,336
+content_craft,Recipes_CN.json,6,346
+content_craft,PZKMZ_Recipes.json,1,53
+content_entities,MakeUp.json,461,24058
+content_entities,Entity.json,50,2687
+content_entities,Attributes.json,12,558
+content_entities,BodyParts.json,11,436
+content_items,ItemName.json,85123,5371278
+content_items,Moveables.json,3970,155919
+content_items,Fluids.json,1473,77719
+content_items,ItemName_EN.json,147,8600
+content_items,Items.json,53,3446
+content_items,CisternsName.json,16,692
+content_items,AnimalName.json,9,391
+content_items,Fluids_EN.json,7,323
+content_items,Items_CN.json,2,111
+content_items,PZKMZ_ItemName.json,1,92
+system_meta,SurvivorNames.json,6015,236262
+system_meta,Credits.json,105,6920
+system_meta,Mod.json,2,230
+system_meta,language.json,2,64
+system_meta,Credits_Translator.json,1,155
+system_meta,DeadMansDossier.json,0,3
+system_meta,WolfBondHygieneAttraction.json,0,3
+ui_actions,ContextMenu.json,11010,658169
+ui_actions,ContextMenu_EN.json,114,7336
+ui_actions,TransferMessages.json,40,3260
+ui_hud,IG_UI.json,99485,8088028
+ui_hud,Moodles.json,1740,129900
+ui_hud,IG_UI_EN.json,1006,71370
+ui_hud,ForgedByCombat.json,13,871
+ui_hud,IGUI.json,8,367
+ui_hud,UH1BHuey_IG_UI.json,7,331
+ui_media,RadioData.json,14841,1307214
+ui_media,Recorded_Media.json,7667,692097
+ui_media,DynamicRadio.json,983,68397
+ui_media,Print_Text.json,493,131139
+ui_media,Print_Media.json,421,182158
+ui_media,GameSound.json,382,19974
+ui_sandbox,Sandbox.json,47501,5161285
+ui_sandbox,Sandbox_EN.json,439,35925
+ui_sandbox,Sandbox_SuperBulldozer.json,15,1420
+ui_shell,UI.json,74733,6107723
+ui_shell,UI_EN.json,934,55680
+ui_shell,PZTrainer_UI.json,485,30450
+ui_shell,UI_CMRB.json,319,19007
+ui_tooltip,Tooltip.json,17396,1605483
+ui_tooltip,SurvivalGuide.json,253,33266
+ui_tooltip,Tooltip_EN.json,53,4834
+ui_tooltip,Compendium.json,21,12625
+ui_tooltip,GarageWorksSafeRemoval.json,6,249
+world_map,Stash.json,449,26472
+world_map,Challenge.json,85,9947
+world_map,MapLabel.json,62,3148
+world_map,AnruisiTown.json,2,374
+world_map,Anywhere - SPO.json,2,159
+world_map,"Anywhere, but Louisville - SPO.json",2,216
+world_map,"Anywhere, except LV & MS - SPO.json",2,267
+world_map,Asakusa lake town.json,2,136
+world_map,AshenwoodNewB42.json,2,617
+world_map,Atlanta Tower Survival.json,2,255
+world_map,Atlanta.json,2,521
+world_map,Atlas Underground Complex.json,2,213
+world_map,Blackmaze_wp.json,2,92
+world_map,BlackpineCounty.json,2,287
+world_map,Brandenburg - SPO.json,2,168
+world_map,"Brandenburg, KY.json",2,553
+world_map,Bunker 42.json,2,146
+world_map,Camden County B42.json,2,550
+world_map,Cathaya Valley2.0 highway.json,2,254
+world_map,Cathaya Valley2.0.json,2,432
+world_map,Challenge Spawns.json,2,201
+world_map,Chernozemsk.json,2,2904
+world_map,Chernozyomsk.json,2,2904
+world_map,Chinatown B42 version.json,2,764
+world_map,Chinatown Expansion B42 version.json,2,931
+world_map,Clover Lake.json,2,243
+world_map,"Constown, KY.json",2,664
+world_map,Coryerdon B42.json,2,410
+world_map,Crossroads Mall - SPO Challenge.json,2,281
+world_map,Daisy County.json,2,447
+world_map,DawnTown.json,2,516
+world_map,Dmitrov.json,2,2563
+world_map,Dolgoprudny.json,2,938
+world_map,Echo Creek - SPO.json,2,159
+world_map,"Echo Creek, KY.json",2,691
+world_map,EdsAutoSalvageB42.json,2,199
+world_map,Ekron - SPO.json,2,158
+world_map,"Ekron, KY.json",2,430
+world_map,Erikas_Furniture_Store.json,2,276
+world_map,Estate 39.json,2,87
+world_map,Fallas Lake - SPO.json,2,167
+world_map,"Fallas Lake, KY.json",2,382
+world_map,Fort Benning B42.json,2,483
+world_map,Fort JadeLake.json,2,254
+world_map,Fort Waterfront B42.json,2,218
+world_map,Fort_Boonesborough.json,2,357
+world_map,FoxtrotWarehouse.json,2,92
+world_map,Frogtown.json,2,324
+world_map,Gorki.json,2,905
+world_map,Grand Ohio Mall - SPO Challenge.json,2,305
+world_map,Grapeseed.json,2,753
+world_map,Greenleaf.json,2,255
+world_map,"Greenport, KY.json",2,1277
+world_map,"Hartburg, KY.json",2,766
+world_map,HavenFall.json,2,316
+world_map,Hazelnut Manor.json,2,76
+world_map,Hazelnut Manor[Poor Version].json,2,76
+world_map,IrisEyot.json,2,79
+world_map,Irvington - SPO.json,2,159
+world_map,"Irvington, KY.json",2,451
+world_map,Ivanovskiy.json,2,687
+world_map,KillMingLake.json,2,83
+world_map,Kingsmouth North B42.json,2,504
+world_map,Klin.json,2,1649
+world_map,LittleTownshipB42.json,2,354
+world_map,Louisville - SPO.json,2,178
+world_map,Louisville International Airport - SPO Challenge.json,2,293
+world_map,Louisville Skyscraper - SPO Challenge.json,2,281
+world_map,Louisville_Riverboat.json,2,214
+world_map,Macon.json,2,90
+world_map,Maplewood.json,2,360
+world_map,March Ridge - SPO.json,2,158
+world_map,"March Ridge, KY.json",2,485
+world_map,"Megurigaoka City, Kanagawa.json",2,774
+world_map,Megurigaoka High Spawns.json,2,461
+world_map,Minor Settlements - SPO.json,2,250
+world_map,Mount Crow City.json,2,171
+world_map,Muldraugh - SPO.json,2,168
+world_map,Muldraugh 1993 B42.json,2,534
+world_map,"Muldraugh, KY.json",2,590
+world_map,Nazarovo.json,2,843
+world_map,Nekomata Ridge.json,2,97
+world_map,Nellis Air Force Base.json,2,1118
+world_map,Nettle Township.json,2,253
+world_map,New Ellroy.json,2,310
+world_map,RMSafeHouseUnofficial.json,2,209
+world_map,RaccoonCity.json,2,133
+world_map,Raven Creek B42.json,2,281
+world_map,Riverside - SPO.json,2,159
+world_map,"Riverside, KY.json",2,559
+world_map,Rosewood - SPO.json,2,167
+world_map,Rosewood Prison Cell - SPO Challenge.json,2,267
+world_map,"Rosewood, KY.json",2,514
+world_map,Rostov.json,2,1716
+world_map,RustBury.json,2,259
+world_map,SZ_Bunker_3.json,2,69
+world_map,SZ_Checkpoint1.json,2,75
+world_map,SZ_Checkpoint5.json,2,75
+world_map,SZ_Checkpoint6.json,2,75
+world_map,SZ_Checkpoint8.json,2,75
+world_map,SZ_DeerheadLake_Base.json,2,69
+world_map,SZ_Louisville_Military_Complex.json,2,75
+world_map,SZ_MarchRidge_ResearchFacility.json,2,81
+world_map,SZ_MuldraughCrossroads_Checkpoint.json,2,105
+world_map,SZ_Muldraugh_Traindepot_Refugee.json,2,81
+world_map,SZ_North_Checkpoint.json,2,69
+world_map,SZ_Riverside_Checkpoint_1.json,2,93
+world_map,SZ_Riverside_Checkpoint_2.json,2,93
+world_map,SZ_The_Mall.json,2,63
+world_map,SZ_Westpoint_Bridge_Checkpoint.json,2,81
+world_map,SafeWayHamlet.json,2,143
+world_map,SafeharborGarrison.json,2,351
+world_map,Shadyside.json,2,102
+world_map,Skhodnya.json,2,2003
+world_map,Sloboda.json,2,1619
+world_map,Sunset Lake Town B42 version.json,2,297
+world_map,Sunset Tower.json,2,143
+world_map,Taylorsville.json,2,387
+world_map,Tikitown.json,2,618
+world_map,Trapalaketown.json,2,95
+world_map,Trelai_4x4.json,2,190
+world_map,Uspensk.json,2,2659
+world_map,Valley Station - SPO.json,2,158
+world_map,"Valley Station, KY.json",2,461
+world_map,Vanvival_Start.json,2,309
+world_map,VaultTec_Louisville.json,2,101
+world_map,VaultTec_Muldraugh.json,2,104
+world_map,VaultTec_Rosewood.json,2,104
+world_map,VaultTec_road.json,2,92
+world_map,WILDSTEEL.json,2,87
+world_map,West Point - SPO.json,2,159
+world_map,West Point Expansion_B42.json,2,309
+world_map,"West Point, KY.json",2,619
+world_map,Willowbrook Bastion! 2026.json,2,104
+world_map,Willowbrook Bastion!.json,2,104
+world_map,Xixi's Serene Cottage.json,2,126
+world_map,aRandom.json,2,1297
+world_map,aVillages.json,2,332
+world_map,bunker.json,2,181
+world_map,linzi.json,2,141
+world_map,muldraughmilitarybaseas24.json,2,117
+world_map,ningzi.json,2,177
+world_map,pzkNewCoalfield.json,2,119
+world_map,taibeiroad.json,2,83
+world_map,vilaz.json,2,888
+world_map,Begonia_Town.json,1,41
+world_map,Floatopia.json,1,33
+world_map,Muldraugh-SouthernCheckpoint.json,1,54
+world_map,Muldraugh_FireDept.json,1,39
+world_map,PZKMZ_Tooltip.json,1,154
+world_map,Yanghu Town.json,1,27
+world_map,hunter's_base.json,1,30
+world_map,hunter's_base_small.json,1,30

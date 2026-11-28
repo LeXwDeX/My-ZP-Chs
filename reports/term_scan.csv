@@ -1,0 +1,571 @@
+file,key,concept_id,variant,count,value_sample
+IG_UI.json,IGUI_BookFarming4_Pg9,trait,特性,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 光周期与季节 <LINE> <LINE> <LEFT> <SIZE:medium> 植物没有眼睛－－但它们用一种叫光敏色素的化学光感受器, 以令人毛骨悚然的精度测量黑夜的时长. 这就是光周期现象. <LINE> <LINE> "" 短日照植物""－－名字虽然叫短日, 实际上是需要长夜－－只在秋天日照渐短的时候才开花. 如果你把一个基"
+IG_UI.json,IGUI_BookFlintKnapping3_Pg15,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 从几何到评估 <LINE> <LINE> <LEFT> <SIZE:medium> 石器技术对你不再有任何秘密. 你的脑子看到的不再是石头; 它看到的是台面、脊线、贝壳破裂和正确的打击角. 手工工程已经掌握, 你也能装出在雨里永不生锈的武器了. <LINE> <LINE> 然而, 世上有些石头, 寻常打石法啃不动－－硬到扛住最重"
+IG_UI.json,IGUI_BookFlintKnapping4_Pg7,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 韧性 vs. 硬度 <LINE> <LINE> <LEFT> <SIZE:medium> 把材料工程这条铁律刻在脑子里: 硬度 (Hardness) 不等于韧性 (Toughness) . <LINE> <LINE> 普通玻璃和火山黑曜石"" 硬度"" 极高 (它们能刮伤别的东西) , 但"" 韧性"" 为零 (一撞就碎) . 浮石硬度"
+IG_UI.json,IGUI_BookLongBlade1_Pg14,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 避开墙和天花板 <LINE> <LINE> <LEFT> <SIZE:medium> 长刀在柏油路、在野地里简直是神器. 但你要挤进走廊窄、天花板矮的房子里, 它就变成噩梦了. <LINE> <LINE> 你在厨房举起刀要砍丧尸, 刀撞了吊扇－－你完了. 你横向一挥, 砍到冰箱弹回来－－敌人咬你了. 窄地方只靠前刺, 要么换把短"
+IG_UI.json,IGUI_BookLongBlade2_Pg13,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 冷钢归来 <LINE> <LINE> <LEFT> <SIZE:medium> 你猜怎么着? 文明世界上周完了蛋. 美军的子弹生产线停摆了, 上面爬满了丧尸. 一发霰弹枪响能把两公里外的死神全引过来. <LINE> <LINE> 火药统治了四百年－－但子弹是打完就没的东西. 一夜之间, 一根一米长的开刃钢条, 不用子弹、不发声响"
+IG_UI.json,IGUI_BookLongBlade2_Pg14,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 我们该复兴什么? <LINE> <LINE> <LEFT> <SIZE:medium> 奥运花剑不能使－－拿弹性薄条抽感染者只能把它惹毛. 半剑术也不用管－－丧尸又不穿板甲. <LINE> <LINE> 我们得从历史里捞出来的是老式"" 双手长剑"" 和"" 军用弯刀"" 那一套－－重砍卸四肢、猛防、大刺. 十五世纪那种残酷的打法, 恰"
+IG_UI.json,IGUI_BookLongBlade3_Pg10,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 假动作和活人对手 <LINE> <LINE> <LEFT> <SIZE:medium> 赫顿教了假动作 (Feints) . 当然, 没脑子的丧尸不吃假动作－－它只管往前挪. <LINE> <LINE> 但诺克斯郡现在有趁火打劫的和杀人犯. 对付一个会挡你攻击的活人, 假动作是要命的. 你起手一记重砍佯攻他左脑. 他一举家伙去挡"
+IG_UI.json,IGUI_BookLongBlade3_Pg14,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 冷血 <LINE> <LINE> <LEFT> <SIZE:medium> 赫顿一百一十页里最深的一课不是技术, 是心态. "" 愤怒是剑士的终点. "" <LINE> <LINE> 丧尸吓了你一跳, 你就怒吼着抡武士刀乱砍－－这样最烧氧气, 战术判断全瞎, 身形完全失衡. 要命的剑士眼神是死的, 呼吸是慢的. 你的脑子在算角度、算"
+IG_UI.json,IGUI_BookLongBlade3_Pg4,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 砍击星轨 <LINE> <LINE> <LEFT> <SIZE:medium> 《古剑术》里, 劈砍不是乱抡－－它沿着空中看不见的几何轨道走, 形成星号 (*) . <LINE> <LINE> 一号二号砍是斜下对角线 (从敌人肩膀砍到对侧髋部) . 最自然、最猛、打丧尸最狠－－砸碎锁骨往下撕进重心. 三号四号砍是水平横砍 (从左"
+IG_UI.json,IGUI_BookLongBlade4_Pg13,zombie,丧尸,3," <RGB:0,0,0> <CENTRE> <SIZE:large> 利希特瑙尔对丧尸 <LINE> <LINE> <LEFT> <SIZE:medium> 十四世纪那些卸刀、控刃的战术是给人对人决斗设计的. 感染者 (丧尸) 不用刀－－它们用身体. Fühlen 对一坨倒在你身上的腐烂肉块不管用. <LINE> <LINE> 但"" Vor"" (主动权) 是咱们面对尸潮的救赎. 丧尸靠的是纯粹的进"
+IG_UI.json,IGUI_BookReloading1_Pg5,trait,特性,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 弹簧疲劳的谣言 <LINE> <LINE> <LEFT> <SIZE:medium> 车库里流传最广的谣言: ' 弹匣别满弹放好几个月, 弹簧会疲软. ' 假的. <LINE> <LINE> 钢弹簧的物理特性摆在那－－它坏是坏在循环次数上 (反复压紧释放, 几千次) . 弹簧被压着放进抽屉五年不动, 力道一点不减. 你床头放的那"
+IG_UI.json,IGUI_BookReloading5_Pg12,zombie,丧尸,1," <RGB:0,0,0> <CENTRE> <SIZE:large> 交火中的主动排泥 <LINE> <LINE> <LEFT> <SIZE:medium> 你趴在泥里, 丧尸压了上来. 备用弹匣滚到了湿地上, 顶头子弹糊满了泥. <LINE> <LINE> 你要是把那弹匣捅进枪里, 泥土就把枪膛卡死. ' 主动排泥' 只要四分之一秒: 从地上薅起脏弹匣的时候, 横向一巴掌把弹匣嘴往大腿裤子上拍,"
+IG_UI.json,IGUI_BookTracker_Faction_kills,zombie,丧尸,1,丧尸击杀数
+IG_UI.json,IGUI_CDDA_BruteZ,zombie,丧尸,1,狂暴丧尸兽
+IG_UI.json,IGUI_CDDA_ChildZ,zombie,丧尸,1,儿童丧尸
+IG_UI.json,IGUI_CDDA_CopZ,zombie,丧尸,1,警察丧尸
+IG_UI.json,IGUI_CDDA_CrawlerZ,zombie,丧尸,1,爬行丧尸
+IG_UI.json,IGUI_CDDA_DecayedZ,zombie,丧尸,1,腐朽丧尸
+IG_UI.json,IGUI_CDDA_FatZ,zombie,丧尸,1,肥胖丧尸
+IG_UI.json,IGUI_CDDA_FiremanZ,zombie,丧尸,1,消防员丧尸
+IG_UI.json,IGUI_CDDA_GrabberZ,zombie,丧尸,1,肉钩丧尸
+IG_UI.json,IGUI_CDDA_HazmatZ,zombie,丧尸,1,防化员丧尸
+IG_UI.json,IGUI_CDDA_HeightOffset_Tooltip,zombie,丧尸,2,"设置丧尸名称显示位置的偏移量, 从而精确调整丧尸名称的显示位置"
+IG_UI.json,IGUI_CDDA_ListenerZ,zombie,丧尸,1,循声者丧尸
+IG_UI.json,IGUI_CDDA_MasterZ,zombie,丧尸,1,主宰丧尸
+IG_UI.json,IGUI_CDDA_NameTag,zombie,丧尸,1,显示丧尸种类
+IG_UI.json,IGUI_CDDA_NameTag_Tooltip,zombie,丧尸,1,是否在瞄准时显示鼠标指向的丧尸的名称
+IG_UI.json,IGUI_CDDA_NormalZ,zombie,丧尸,1,丧尸
+IG_UI.json,IGUI_CDDA_ScreamerZ,zombie,丧尸,1,尖叫丧尸
+IG_UI.json,IGUI_CDDA_ScreecherZ,zombie,丧尸,1,尖啸丧尸
+IG_UI.json,IGUI_CDDA_ShockerZ,zombie,丧尸,1,放电丧尸
+IG_UI.json,IGUI_CDDA_SoldierZ,zombie,丧尸,1,士兵丧尸
+IG_UI.json,IGUI_CDDA_StrongZ,zombie,丧尸,1,健壮丧尸
+IG_UI.json,IGUI_CDDA_SurvivorZ,zombie,丧尸,1,幸存者丧尸
+IG_UI.json,IGUI_CDDA_TextHeight,zombie,丧尸,1,丧尸名称显示位置
+IG_UI.json,IGUI_CDDA_TextHeight_Tooltip,zombie,丧尸,1,设置丧尸名称的显示位置
+IG_UI.json,IGUI_CDDA_WrestlerZ,zombie,丧尸,1,摔跤手丧尸
+IG_UI.json,IGUI_ComicTitle_ScorpmanandtheZPeople,zombie,丧尸,1,蝎人与丧尸
+IG_UI.json,IGUI_ComicTitle_Zpeople,zombie,丧尸,1,丧尸 (Z-People)
+IG_UI.json,IGUI_ComicTitle_ZpeopleAttheNorthPole,zombie,丧尸,1,丧尸在北极
+IG_UI.json,IGUI_ComicTitle_ZpeopleOutofTime,zombie,丧尸,1,丧尸 - 穿越时空
+IG_UI.json,IGUI_ComicTitle_ZpeopleTheLeopard,zombie,丧尸,1,丧尸 - 豹
+IG_UI.json,IGUI_DST_Carpentry_hint_Handy,trait,特性,1,"(若拥有 '巧手良工' 特性, 再 +100)"
+IG_UI.json,IGUI_DST_Sneaking_info_Stacks,trait,特性,1,"仅在蹲下时生效; 与轻巧, 灵活技能, 鞋类及特性效果叠加."
+IG_UI.json,IGUI_DST_Strength_val_PushKD_Strong,trait,特性,1,%1%% 推搡击倒率 (拥有身强力壮特性)
+IG_UI.json,IGUI_DST_Trait_Active,trait,特性,1,特性生效: %1
+IG_UI.json,IGUI_DST_Trait_Cleared,trait,特性,1,负面特性已移除.
+IG_UI.json,IGUI_DST_Trait_Gained,trait,特性,1,获得特性: %1
+IG_UI.json,IGUI_DST_Trait_Removed,trait,特性,1,特性移除: %1
+IG_UI.json,IGUI_Dream21,zombie,丧尸,1,"天哪, 丧尸已经从窗户和门进来了. 我手里有一把菜刀, 周围全是血, 屋里满是腐肉的臭味. 我不停地从窗户跑到门口, 然后明白已经没有东西能拿来堵他们了. 他们太多了. 到某个时候我就只是握着刀站住了, 心想: 完了, 他们马上就要进来了."
+IG_UI.json,IGUI_Dream62,zombie,丧尸,1,"一栋很大的黑屋子, 好像整个一层都在地下. 我和一个姑娘在那儿. 屋里有个恶魔, 它把我妹妹掳走了. 我在浴室找到他们: 妹妹躺在浴缸里, 恶魔坐在她旁边, 可不知怎么我就是过不去. <LINE> <LINE> 接着我在一片墓地里. 还是那个恶魔一直跟着我, 明显想讨我喜欢. 过了一分钟, 我看见他在坟墓之间 － 怀孕了. 他倒到一块墓碑后面就不见了, 取而代之的是一个三岁的男孩站在我身边, 蓝眼"
+IG_UI.json,IGUI_Dream80,zombie,丧尸,1,"我在自己以前的床上醒来, 立刻开始找死人 - 衣柜里, 门后, 窗外. 外面的普通人正过着他们的日子. 没有血, 没有丧尸. 我不明白自己是怎么到这儿来的, 我住在森林里的地堡, 花了将近一年才把它建在离这一切很远的地方. 我断定这一定是关于大爆发之前那个世界的梦, 我得狠狠地把自己弄醒. 我从窗户跳了出去. <LINE> <LINE> 柏油路原来非常真实. 下一次""醒来""是在医院, 浑身都缠着绷"
+IG_UI.json,IGUI_FarmingWiki_isFlower,trait,特性,1,花卉特性 (收获时缓解忧郁/厌烦/压力)
+IG_UI.json,IGUI_GGS_InfoDragonBreathDescription,zombie,丧尸,1,一种特殊的 12G 霰弹，带红色曳光，并有几率点燃被弹幕击中的丧尸。直接弹道伤害低于标准鹿弹。
+IG_UI.json,IGUI_GGS_InfoTracerAmmoDescription,trait,特性,1,保留普通子弹的弹道特性，并加上明亮可见的弹道轨迹。可用来追踪弹道路径；它不会因此变成穿甲弹。
+IG_UI.json,IGUI_HS_Marker_Sprinter,zombie,丧尸,1,疾跑丧尸!
+IG_UI.json,IGUI_HS_Speech_marchand_2,zombie,丧尸,1,"{dir}方向看到个人影, 停着的车旁边. 不是丧尸."
+IG_UI.json,IGUI_HS_Speech_sprinter_medium_2,zombie,丧尸,1,疾跑丧尸...从{dir}来的. 没法打.
+IG_UI.json,IGUI_Inspect_Med_Herbal_Base,trait,特性,1,具有温和治疗特性的天然药用植物或提取物.
+IG_UI.json,IGUI_Inventions_PowerAxe_lethal_desc,zombie,丧尸,1,"精密的冲击传感器和更智能的启动电路, 使这把斧头即使对丧尸等较软目标也能启动动力系统."
+IG_UI.json,IGUI_Inventions_PowerAxe_lethal_desc_short,zombie,丧尸,1,强力攻击可对丧尸触发.
+IG_UI.json,IGUI_Inventions_silent_desc,zombie,丧尸,1,"一组由消音器, 衬垫和减震器巧妙组合而成的降噪方案能压低装置运行时的噪音, 削减音量输出, 让附近的丧尸对您的机械小动作浑然不觉."
+IG_UI.json,IGUI_Inventions_silent_desc_short,zombie,丧尸,1,"降低装置噪音, 缩小对丧尸的吸引范围."
+IG_UI.json,IGUI_KnoxRelay_MorningShow_Jenna_Day22_S5,zombie,丧尸,1,坏掉的消声器能把几英里外的丧尸全部引过来
+IG_UI.json,IGUI_KnoxRelay_MorningShow_Ray_Day82_S2,zombie,丧尸,1,在一个骑手丧尸身上发现了一件皮夹克
+IG_UI.json,IGUI_KnoxRelay_NoNews5_MarcusAfterJenna_03,zombie,丧尸,1,丧尸最喜欢吃什么豆? 人类
+IG_UI.json,IGUI_KnoxRelay_NoNews5_MarcusAfterJenna_09,zombie,丧尸,1,丧尸为什么去看医生? 因为他觉得自己快烂透了
+IG_UI.json,IGUI_KnoxRelay_NoNews5_MarcusAfterRay_10,zombie,丧尸,1,一只悲伤的丧尸叫什么? 哀怨尸
+IG_UI.json,IGUI_KnoxRelay_NoNews6_Jenna_07,zombie,丧尸,1,好像是什么关于丧尸去参加求职面试的笑话? 我当时直接无语到叹气
+IG_UI.json,IGUI_KnoxRelay_NoNews6_MarcusAfterRay_02,zombie,丧尸,1,他说得没错. 外面的威胁可不仅仅是那些丧尸
+IG_UI.json,IGUI_KnoxRelay_Scene_Scream_01,zombie,丧尸,1,"据报道那个方向传来了人类的惨叫声. 那绝不是丧尸的嘶吼, 有些极为恐怖的事情正在那里发生"
+IG_UI.json,IGUI_KnoxRelay_Scene_Zombie_04,zombie,丧尸,1,检测到大量丧尸活动的踪迹. 它们目前正死死地围在某个东西四周
+IG_UI.json,IGUI_KnoxRelay_Scene_Zombie_05,zombie,丧尸,1,"黑压压一片的丧尸大军. 它们正肩挨着肩, 人挤人地扎堆在那里"
+IG_UI.json,IGUI_KnoxRelay_SmallTalk2_MarcusAfterJenna_05,zombie,丧尸,1,你们知道怎么称呼一只没有腿的丧尸吗? 答案是: 碎牛肉
+IG_UI.json,IGUI_KnoxRelay_SmallTalk2_MarcusBeforeJenna_02,zombie,丧尸,1,"为什么丧尸赛跑从来赢不了? 因为不管死活, 它们永远都是倒数第一"
+IG_UI.json,IGUI_KnoxRelay_SmallTalk2_MarcusBeforeJenna_07,zombie,丧尸,1,写音乐的丧尸应该叫什么? 当然是腐烂作曲家
+IG_UI.json,IGUI_KnoxRelay_SmallTalk3_Jenna_07,zombie,丧尸,1,"而到了今天, 我通宵熬夜唯一的目的, 就是睁大眼睛死死盯着窗外有没有丧尸游荡过来"
+IG_UI.json,IGUI_KnoxRelay_Warning_Gunfight_03,zombie,丧尸,2,刚刚的交火声会把方圆几里内的丧尸全部吸引过去. 做好面对大批丧尸的心理准备吧
+IG_UI.json,IGUI_KnoxRelay_Warning_VehicleCrash_01,zombie,丧尸,1,剧烈的车祸会制造巨大的噪音. 附近所有的丧尸这会儿功夫恐怕早已经扑过去了
+IG_UI.json,IGUI_KnoxRelay_Warning_VehicleCrash_03,zombie,丧尸,1,车祸的动静太响了. 周围的丧尸绝对正在疯狂朝那边涌去. 要过去就手脚利索点
+IG_UI.json,IGUI_LW_InspectMuffled,zombie,丧尸,1,"已隔音: 磨损加快 25%%, 没有嗡嗡声, 丧尸也听不到."
+IG_UI.json,IGUI_NaturesCall_DumpDebugTooltip,trait,特性,1,"将你的生理需求数据 (包括膀胱 / 肠道, 消化道, 摄入日志, 选项, 特性, 穿着衣物以及活动模组列表) 写入Zomboid/Lua/NaturesCall_debug.txt文件. 如果你遇到错误, 请点击此处, 然后发送或粘贴该文件."
+IG_UI.json,IGUI_PD_GenomeLabel,trait,特性,1,特性
+IG_UI.json,IGUI_PhunMart_Admin_PickTrait,trait,特性,1,选择特性
+IG_UI.json,IGUI_PhunMart_Cond_AlreadyHasTrait,trait,特性,1,已拥有特性: %1
+IG_UI.json,IGUI_PhunMart_Cond_DoesNotHaveTrait,trait,特性,1,缺少特性: %1
+IG_UI.json,IGUI_PhunMart_Cond_PerkBoostMax,trait,特性,1,%1 特性强化等级过高
+IG_UI.json,IGUI_PhunMart_Cond_TraitKeyMissing,trait,特性,1,未找到特性
+IG_UI.json,IGUI_PhunMart_Cond_TraitMutex,trait,特性,1,与特性冲突: %1
+IG_UI.json,IGUI_PhunMart_Desc_SpecialDefs,trait,特性,1,"特性, 经验, 强化等非物品奖励. 定义操作, 显示与可选价格/权重."
+IG_UI.json,IGUI_PhunMart_Hint_TraitKey,trait,特性,1,特性键名 (如base:brave)
+IG_UI.json,IGUI_PhunMart_Hint_TraitPick,trait,特性,1,要给予或移除的特性
+IG_UI.json,IGUI_PhunMart_Lbl_Trait,trait,特性,1,特性: 
+IG_UI.json,IGUI_PhunMart_Tab_Traits,trait,特性,1,特性
+IG_UI.json,IGUI_RSE_SceneNotify_Zombie,zombie,丧尸,1,那边好像有一群丧尸正在聚集..
+IG_UI.json,IGUI_VFECfg_RemoveVanilla_note,zombie,丧尸,1,"* JS-14, L92, L94, MSR7T, 捕手卡宾枪, JS-3T, M1911 和两款小型左轮手枪不再出现在会生成 VFE 枪械的容器中. 丧尸身上、车内及其他原版战利品表中仍会出现这些枪械."
+IG_UI.json,IGUI_VLQ_1_Desc_q1s045,zombie,丧尸,1,"... 你问你的弟弟他对这一切有什么看法. 他没有马上回答, 沉默了很久, 然后突然问起他的养父母. 你告诉他你也不知道他们发生了什么事. <LINE> <LINE> 他又安静下来, 然后问这个世界能否返回它曾经的样子. 不等回答, 他轻声说也许现在的世界实际上可能更好. 学校里不再有欺凌者, 不再有拦住他去路的街头恶棍, 也不再有人投来孤立和评判的目光. <LINE> <LINE> 你从未想到你"
+IG_UI.json,IGUI_VLQ_1_NPCTalk_q1s044_3,zombie,丧尸,1,"... 你问你的弟弟他对这一切有什么看法. 他没有马上回答, 沉默了很久, 然后突然问起他的养父母. 你告诉他你也不知道他们发生了什么事. <LINE> <LINE> 他又安静下来, 然后问这个世界能否返回它曾经的样子. 不等回答, 他轻声说也许现在的世界实际上可能更好. 学校里不再有欺凌者, 不再有拦住他去路的街头恶棍, 也不再有人投来孤立和评判的目光. <LINE> <LINE> 你从未想到你"
+IG_UI.json,IGUI_VLQ_2_Desc_q1s014,zombie,丧尸,2,"...通过交谈得知, 她是Bassler博士, Venter博士的助手.她之所以被迫躲在这里, 是因为之前寻找食物时, 不小心弄出了很大声响, 引来了太多丧尸.现在只能等那些丧尸离开.<LINE><LINE>你向Bassler博士问起弟弟的情况, 她说根本没有任何线索.离开前, 她向你表示感谢, 因为这里已经安全多了- 并表示她会立即回到实验室."
+IG_UI.json,IGUI_VLQ_2_Desc_q1s015,zombie,丧尸,1,"...Venter博士和Bassler博士向你表达了谢意.看来他们现在把你当成了朋友, 所以透漏了更多的信息.<LINE><LINE>他们都隶属于一个研究增强人体机能的生物技术组织, 这个实验室就是该组织提供的.疫情爆发后, 总部的所有支持都中断了, 而且总部那边似乎也出了事.Venter博士和他的助手必须自己动手处理一切;许多过去依赖总部的事情现在变得非常困难, 尤其还是个女助手.<LINE><"
+IG_UI.json,IGUI_VLQ_2_Desc_q1s016,zombie,丧尸,1,"...Venter博士很高兴你同意帮助他.他说Bassler博士躲避丧尸时不得不丢弃了所有食物, 所以这里的食物储备快要见底了.<LINE><LINE>Venter博士请求你能帮他和助手寻找食物 (总计降低1400点饥饿值)."
+IG_UI.json,IGUI_VLQ_2_Desc_q1s018,zombie,丧尸,4,"...你带来了饮用水, Venter博士向你表示感谢.现在, 食物和水足够维持很长时间了.他请求你协助进行与丧尸相关的研究.<LINE><LINE>Venter博士需要你收集15份丧尸的血液样本.并给了你工具和详细的采血说明.<LINE><LINE>提示: 你需要一个空注射器来从丧尸尸体上采集血液样本.每只丧尸只能采样一次."
+IG_UI.json,IGUI_VLQ_2_Desc_q1s020,zombie,丧尸,1,"...自从你将丧尸血样交给Venter博士后, 已经过去了一天.或许他需要更多帮助."
+IG_UI.json,IGUI_VLQ_2_Desc_q1s021,zombie,丧尸,2,"...Venter博士说, 这次他需要15份来自活性丧尸的活体组织样本.并给了你工具和非常详细的活体组织采集说明.<LINE><LINE>提示: 样本只能在丧尸倒地时采集."
+IG_UI.json,IGUI_VLQ_2_Desc_q1s035,zombie,丧尸,2,"...Venter博士说你来得正是时候.他刚刚创造了一个非常有趣的东西.他滔滔不绝地说出一连串你完全不懂的技术术语.<LINE><LINE>你看向他指的东西- 一个高尔夫球大小, 正在移动的团块, 它似乎在吸收旁边的一小块肉.<LINE><LINE>在海量的科学术语中, 你捕捉到一个信息: 这个有机体对博士最近从丧尸体内提取的病毒极具吸引力.你很震惊, 同时问道, 它会不会把全城的丧尸都吸引过来."
+IG_UI.json,IGUI_VLQ_2_Desc_q1s035_2,zombie,丧尸,1,"...你正要和Venter博士说话时, 头顶上方突然传来僵尸的低沉呻吟.Venter博士赶紧说道他会立刻摧毁有机体, 并需要你杀死或引走实验室区域的丧尸.<LINE><LINE>提示: 如果你在完成任务前退出游戏, 必须再次与NPC对话来重新激活此任务."
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s013,zombie,丧尸,2,"...通过交谈得知, 她是Bassler博士, Venter博士的助手.她之所以被迫躲在这里, 是因为之前寻找食物时, 不小心弄出了很大声响, 引来了太多丧尸.现在只能等那些丧尸离开.<LINE><LINE>你向Bassler博士问起弟弟的情况, 她说根本没有任何线索.离开前, 她向你表示感谢, 因为这里已经安全多了- 并表示她会立即回到实验室."
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s014,zombie,丧尸,1,"...Venter博士和Bassler博士向你表达了谢意.看来他们现在把你当成了朋友, 所以透漏了更多的信息.<LINE><LINE>他们都隶属于一个研究增强人体机能的生物技术组织, 这个实验室就是该组织提供的.疫情爆发后, 总部的所有支持都中断了, 而且总部那边似乎也出了事.Venter博士和他的助手必须自己动手处理一切;许多过去依赖总部的事情现在变得非常困难, 尤其还是个女助手.<LINE><"
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s015,zombie,丧尸,1,"...Venter博士很高兴你同意帮助他.他说Bassler博士躲避丧尸时不得不丢弃了所有食物, 所以这里的食物储备快要见底了.<LINE><LINE>Venter博士请求你能帮他和助手寻找食物 (总计降低1400点饥饿值)."
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s017,zombie,丧尸,4,"...你带来了饮用水, Venter博士向你表示感谢.现在, 食物和水足够维持很长时间了.他请求你协助进行与丧尸相关的研究.<LINE><LINE>Venter博士需要你收集15份丧尸的血液样本.并给了你工具和详细的采血说明.<LINE><LINE>提示: 你需要一个空注射器来从丧尸尸体上采集血液样本.每只丧尸只能采样一次."
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s020,zombie,丧尸,2,"...Venter博士说, 这次他需要15份来自活性丧尸的活体组织样本.并给了你工具和非常详细的活体组织采集说明.<LINE><LINE>提示: 样本只能在丧尸倒地时采集."
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s023,zombie,丧尸,1,"...Venter博士毫不犹豫, 立刻同意了.确实是酒后吐真言.<LINE><LINE>你说了自己的烦恼, 博士也聊了他的情况.<LINE><LINE>他曾是第20号NMB研究所的首席研究员.由于和同事意见不合, 他便离开了.刚离开不久, 有个男人就邀请他加入HGA组织, 并承诺提供一间私人实验室, 同时提供他所需的所有实验设备.他只关心研究, 所以就答应了, 并和他视如己出的女助手一起被带到了这"
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s034,zombie,丧尸,2,"...Venter博士说你来得正是时候.他刚刚创造了一个非常有趣的东西.他滔滔不绝地说出一连串你完全不懂的技术术语.<LINE><LINE>你看向他指的东西- 一个高尔夫球大小, 正在移动的团块, 它似乎在吸收旁边的一小块肉.<LINE><LINE>在海量的科学术语中, 你捕捉到一个信息: 这个有机体对博士最近从丧尸体内提取的病毒极具吸引力.你很震惊, 同时问道, 它会不会把全城的丧尸都吸引过来."
+IG_UI.json,IGUI_VLQ_2_NPCTalk_q1s035,zombie,丧尸,1,"...你正要和Venter博士说话时, 头顶上方突然传来僵尸的低沉呻吟.Venter博士赶紧说道他会立刻摧毁有机体, 并需要你杀死或引走实验室区域的丧尸.<LINE><LINE>提示: 如果你在完成任务前退出游戏, 必须再次与NPC对话来重新激活此任务."
+IG_UI.json,IGUI_VLQ_2_Notification1_q1s018,zombie,丧尸,2,你需要一个空注射器来从丧尸尸体上采集血液样本.每只丧尸只能采样一次.
+IG_UI.json,IGUI_VLQ_2_Notification1_q1s021,zombie,丧尸,3,你需要一个空样本容器来从活性丧尸身上采集丧尸样本.每只丧尸只能采样一次.
+IG_UI.json,IGUI_VLQ_2_Notification1_q1s035,zombie,丧尸,1,"Venter博士需要你杀死或引走实验室上方的丧尸.<LINE><LINE>注意: 如果你在完成任务前退出游戏, 必须再次与NPC对话来重新激活此任务."
+IG_UI.json,IGUI_VLQ_2_Task_q1s018,zombie,丧尸,1,目标: 采集15份丧尸血液样本
+IG_UI.json,IGUI_VLQ_2_Task_q1s021,zombie,丧尸,1,目标: 从活性丧尸身上采集15份样本
+IG_UI.json,IGUI_VLQ_InteractionBtn1Talk_q3s012,zombie,丧尸,2,"... 你告诉Kate, 你知道她爱Bob, Bob也爱她, 但她的身体状况已经变得极其严重. 她似乎已被感染, 正在逐渐变成丧尸. 到那时, 她将不再记得这份爱, 并且会伤害Bob, 甚至可能夺去他的生命. <LINE> <LINE> 因为Bob对她的爱, 即使她已经变成丧尸, 他也几乎不可能对她下手. <LINE> <LINE> 听完这些, Kate用双手捂住脸, 肩膀微微颤抖..."
+IG_UI.json,IGUI_VehicleNameM1A1_Tooltip,zombie,丧尸,1,"美国陆军主战坦克<br>对丧尸具有毁灭性, 但仍需注意履带状况<br>M1A1 具有最低 50 的状态保护<br>若要修复到 100, 必须在车内向乘员下达命令"
+IG_UI.json,IGUI_WAC_QuirksNeedSkill,trait,特性,1,特性: 需要畜牧 4 级以上才能评估
+IG_UI.json,IGUI_WAC_QuirksSpottedMany,trait,特性,1,特性: 发现 %1 个
+IG_UI.json,IGUI_WAC_QuirksSpottedOne,trait,特性,1,特性: 发现 %1 个
+IG_UI.json,IGUI_WQS_EndModal,zombie,丧尸,1,"<H1> 就这样结束了吗? <LINE> <TEXT> <IMAGECENTRE:media/ui/img/final.png> <LINE> <LINE> <SIZE:large> 就在你万念俱灰之际, 你看到直升机在你头顶盘旋, 越来越近...你朝它冲刺, 左右躲闪着丧尸 <LINE> 当你靠近时, 你看到飞行员疯狂地挥手, 催促你快点 <LINE> 你纵身一跃, 抓住了起落架, 就在直升机升"
+IG_UI.json,IGUI_char_Zombies_Killed,zombie,丧尸,1,击杀丧尸
+IG_UI_EN.json,IGUI_Inspect_Med_Herbal_Base,trait,特性,1,具有温和治疗特性的天然药用植物或提取物.
+ItemName.json,Base.MagicalCore,zombie,丧尸,1,奇异丧尸核心
+ItemName.json,Base.VLZBloodSyringe,zombie,丧尸,1,丧尸血液注射器
+ItemName.json,Base.VLZSpecimenContainer,zombie,丧尸,1,丧尸样本容器
+ItemName.json,ItemName_Base.VLZBloodSyringe,zombie,丧尸,1,丧尸血液注射器
+ItemName.json,ItemName_Base.VLZSpecimenContainer,zombie,丧尸,1,丧尸样本容器
+ItemName.json,MGsMRE.PartytimeJalapeno,zombie,丧尸,1,45 Grave (Partytime) 薯片 (丧尸版)
+ItemName.json,TombAlternative.Tights_Zombie,zombie,丧尸,1,连裤袜 (丧尸款)
+Items.json,Tooltip_SlowBurnPeppermintTea,trait,特性,1,"清爽的薄荷茶, 有温和的冷却特性. 口感宜人."
+Items.json,Tooltip_SlowBurnWillowBark,trait,特性,1,柳树的树皮. 可泡制成具有天然退热特性的茶.
+Items.json,Tooltip_SlowBurnWillowTea,trait,特性,1,用柳树皮制成的热茶. 类似阿司匹林的天然特性有助于退热.
+Moodles.json,Moodles_Unhappy_desc_lvl3,unhappy,抑郁,1,"被抑郁和悲伤折磨. ""希望""对你来说如此陌生."
+RadioData.json,RD_0dbd22d5-9bcf-466a-8d52-60462e5fb638,zombie,丧尸,1,"外面有一群丧尸, 而且数量越来越多."
+RadioData.json,RD_172dde79-c449-49bb-aaa3-7742b5c13a87,zombie,丧尸,1,…大门口的那些丧尸.
+RadioData.json,RD_315fd99a-4c64-4386-9db1-549bdf3f2090,zombie,丧尸,1,就会引来丧尸.
+RadioData.json,RD_338f601b-06ee-4735-905f-16eb8e471d65,zombie,丧尸,1,"这里有很多丧尸, 而且增长速度很快."
+RadioData.json,RD_4183de7e-4785-4861-897f-09b189a2cecd,zombie,丧尸,1,"我都没有接触这些可怜的丧尸, 距离最近的一次也有20英尺."
+RadioData.json,RD_afdc0773-c6ca-47e8-9fee-f7208129f6c9,zombie,丧尸,1,丧尸攻击了他们.
+RadioData.json,RD_db9858c7-1bd9-4694-acec-762595aaa334,zombie,丧尸,1,"现在他们走了, 也引走了不少丧尸."
+RadioData.json,RD_dbed78ac-792d-4fec-8ceb-f41823fe1a05,zombie,丧尸,1,原本在这里的那群人被丧尸赶走了.
+RadioData.json,RD_e24ddbf9-19b2-420f-b080-1772c88e7d01,zombie,丧尸,1,你必须越过一大波丧尸.
+Sandbox.json,Sandbox_Anomaliesb42_MutantsRequireZones_tooltip,zombie,丧尸,4,"变异丧尸 (尖叫者, 狂暴者, 暗影丧尸, 视监者, 引力丧尸) 仅会在玩家身处的活跃异常区域内, 或是距离该区域100格范围内生成. 禁用此选项后, 模组原版设定生效, 变异丧尸可在世界任意地点自由刷新."
+Sandbox.json,Sandbox_Anomaliesb42_SomShadow,zombie,丧尸,1,启用暗影丧尸音效
+Sandbox.json,Sandbox_Anomaliesb42_SpawnGravidade,zombie,丧尸,1,引力丧尸生成
+Sandbox.json,Sandbox_Anomaliesb42_SpawnShadow,zombie,丧尸,1,暗影丧尸生成率
+Sandbox.json,Sandbox_Anomaliesb42_SpawnShadow_tooltip,zombie,丧尸,1,"千分之一概率 (每游戏10分钟判定一次, 概率随玩家存活天数提升), 暗影丧尸会在玩家附近生成. 0=关闭该功能. 默认值:15."
+Sandbox.json,Sandbox_BCR_allow_ADRENALINE_JUNKIE_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_AGORAPHOBIC_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_ALL_THUMBS_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_ASTHMATIC_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_allow_CLAUSTROPHOBIC_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_CLUMSY_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_CONSPICUOUS_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_COWARDLY_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_DEXTROUS_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_DISORGANIZED_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_allow_EAGLE_EYED_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_FAST_HEALER_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_allow_FAST_LEARNER_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_allow_FAST_READER_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_GRACEFUL_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_HEARTY_APPETITE_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_HEMOPHOBIC_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_allow_HIGH_THIRST_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_ILLITERATE_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.8,0.3,1.0> 稀有度: 非常稀有"
+Sandbox.json,Sandbox_BCR_allow_INCONSPICUOUS_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_INVENTIVE_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_IRON_GUT_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_KEEN_HEARING_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_allow_LIGHT_EATER_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_LOW_THIRST_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_NEEDS_LESS_SLEEP_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_NEEDS_MORE_SLEEP_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_NIGHT_VISION_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_NUTRITIONIST_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_ORGANIZED_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_OUTDOORSMAN_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_PACIFIST_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_PRONE_TO_ILLNESS_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_RESILIENT_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_SLOW_HEALER_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_SLOW_LEARNER_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_allow_SLOW_READER_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_SMOKER_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_allow_SPEED_DEMON_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_SUNDAY_DRIVER_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_allow_THICK_SKINNED_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.8,0.3,1.0> 稀有度: 非常稀有"
+Sandbox.json,Sandbox_BCR_allow_THIN_SKINNED_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.8,0.3,1.0> 稀有度: 非常稀有"
+Sandbox.json,Sandbox_BCR_allow_WEAK_STOMACH_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enableNegativeTraits,trait,特性,1,启用负面特性移除
+Sandbox.json,Sandbox_BCR_enableNegativeTraits_tooltip,trait,特性,1,"允许通过奖励移除负面特性. <LINE><LINE> <RGB:0.8,0.8,0.8> 默认: 禁用"
+Sandbox.json,Sandbox_BCR_enablePositiveTraits,trait,特性,1,启用正面特性
+Sandbox.json,Sandbox_BCR_enablePositiveTraits_tooltip,trait,特性,1,"允许将正面特性作为奖励获得. <LINE><LINE> <RGB:0.8,0.8,0.8> 默认: 启用"
+Sandbox.json,Sandbox_BCR_enable_base_AdrenalineJunkie_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Agoraphobic_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_AllThumbs_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Asthmatic_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_Claustrophobic_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Clumsy_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Conspicuous_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Cowardly_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Dextrous_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Disorganized_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_EagleEyed_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_FastHealer_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_FastLearner_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_FastReader_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Graceful_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_HeartyAppetite_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Hemophobic_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_HighThirst_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Illiterate_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.8,0.3,1.0> 稀有度: 非常稀有"
+Sandbox.json,Sandbox_BCR_enable_base_Inconspicuous_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Inventive_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_IronGut_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_KeenHearing_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_LightEater_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_LowThirst_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_NeedsLessSleep_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_NeedsMoreSleep_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_NightVision_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Nutritionist_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Organized_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Outdoorsman_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Pacifist_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_ProneToIllness_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_Resilient_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_SlowHealer_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_SlowLearner_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.4,0.6,1.0> 稀有度: 稀有"
+Sandbox.json,Sandbox_BCR_enable_base_SlowReader_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_Smoker_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.6,1.0,0.2> 稀有度: 少见"
+Sandbox.json,Sandbox_BCR_enable_base_SpeedDemon_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_SundayDriver_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_enable_base_ThickSkinned_tooltip,trait,特性,2,"<RGB:0.6,1.0,0.2> [+] 正面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许将此特性作为奖励获得. <LINE><LINE> <RGB:0.8,0.3,1.0> 稀有度: 非常稀有"
+Sandbox.json,Sandbox_BCR_enable_base_ThinSkinned_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.8,0.3,1.0> 稀有度: 非常稀有"
+Sandbox.json,Sandbox_BCR_enable_base_WeakStomach_tooltip,trait,特性,2,"<RGB:1.0,0.4,0.4> [-] 负面特性 <LINE><LINE> <RGB:0.8,0.8,0.8> 允许通过奖励移除此特性. <LINE><LINE> <RGB:0.7,0.7,0.7> 稀有度: 普通"
+Sandbox.json,Sandbox_BCR_rewardPriority_tooltip,trait,特性,4,"达到里程碑时优先执行什么操作? <LINE><LINE> <RGB:0.6,1.0,0.2> 优先获得: 先获得正面特性, 再移除负面特性 <LINE> <RGB:1.0,0.6,0.2> 优先移除: 先移除负面特性, 再获得正面特性 <LINE> <RGB:0.8,0.3,1.0> 随机: 保持不确定性!"
+Sandbox.json,Sandbox_BVD_ShoveZombies,zombie,丧尸,1,丧尸推力
+Sandbox.json,Sandbox_BVD_ShoveZombies_tooltip,zombie,丧尸,1,车辆撞击活体丧尸时传递的推力.
+Sandbox.json,Sandbox_BanditsNPC_AllowZombification,zombie,丧尸,1,同伴可以丧尸化
+Sandbox.json,Sandbox_BanditsNPC_AllowZombification_tooltip,zombie,丧尸,4,"开启后, 已招募同伴被咬伤时会积累感染并最终永久变成丧尸, 适合想保留这种风险的玩家. 关闭 (默认) 时, 同伴永远不会丧尸化. 无论如何, 都会防止重新加载后同伴无故变成丧尸的错误丧尸化问题."
+Sandbox.json,Sandbox_BanditsNPC_ImmortalCompanions_tooltip,zombie,丧尸,1,"开启后, 已招募同伴本应死亡时会改为倒地, 失去行动能力, 直到你打开V窗口并点击""扶起同伴"". 他们仍会受伤、流血, 也会饥饿/疲劳. 关闭后使用正常死亡规则 (他们会永久死亡). 丧尸化由下方单独选项控制."
+Sandbox.json,Sandbox_BarricadesHurtZombies,zombie,丧尸,1,路障伤害丧尸
+Sandbox.json,Sandbox_BarricadesHurtZombies_BloodEffects_tooltip,zombie,丧尸,1,"启用后, 丧尸受伤时会产生血迹. 材料和装甲类型越强, 血迹越多."
+Sandbox.json,Sandbox_BodyCountRewardsThirdPartyTraits,trait,特性,1,击杀数奖励 - 附加模组特性
+Sandbox.json,Sandbox_BodyCountRewardsTraits,trait,特性,1,击杀数奖励 - 特性
+Sandbox.json,Sandbox_CDDA_BiterZ_tooltip,zombie,丧尸,1,"速度: 行走, 血量: 普通 (传染丧尸病毒)"
+Sandbox.json,Sandbox_CDDA_BruteZ,zombie,丧尸,1,狂暴丧尸兽生成率
+Sandbox.json,Sandbox_CDDA_CrawlerZ,zombie,丧尸,1,爬行丧尸生成率
+Sandbox.json,Sandbox_CDDA_DecayedZ,zombie,丧尸,1,腐朽丧尸生成率
+Sandbox.json,Sandbox_CDDA_EvoFactor,zombie,丧尸,1,丧尸进化速率
+Sandbox.json,Sandbox_CDDA_FatZ,zombie,丧尸,1,肥胖丧尸生成率
+Sandbox.json,Sandbox_CDDA_GrabberZ,zombie,丧尸,1,肉钩丧尸生成率
+Sandbox.json,Sandbox_CDDA_ListenerZ,zombie,丧尸,1,循声者丧尸生成率
+Sandbox.json,Sandbox_CDDA_MasterZ,zombie,丧尸,1,主宰丧尸生成率
+Sandbox.json,Sandbox_CDDA_MasterZ_tooltip,zombie,丧尸,1,"速度: 蹒跚, 血量: 普通 (能够进化附近的丧尸)"
+Sandbox.json,Sandbox_CDDA_NormalZ,zombie,丧尸,1,普通丧尸生成率
+Sandbox.json,Sandbox_CDDA_OutfitZ,zombie,丧尸,1,基于着装生成特定丧尸
+Sandbox.json,Sandbox_CDDA_OutfitZ_tooltip,zombie,丧尸,1,"是否生成特殊着装丧尸, 如: 警察, 消防员, 士兵, 防化服, 儿童"
+Sandbox.json,Sandbox_CDDA_SandBox,zombie,丧尸,1,覆盖沙盒模式丧尸设定
+Sandbox.json,Sandbox_CDDA_SandBox_tooltip,zombie,丧尸,2,"强制采用CDDA的丧尸设定, 若取消, 游戏会尽量应用沙盒模式设定, 但部分丧尸会无法出现"
+Sandbox.json,Sandbox_CDDA_ScreamerZ,zombie,丧尸,1,尖叫丧尸生成率
+Sandbox.json,Sandbox_CDDA_ScreecherZ,zombie,丧尸,1,尖啸丧尸生成率
+Sandbox.json,Sandbox_CDDA_ShockerZ,zombie,丧尸,1,放电丧尸生成率
+Sandbox.json,Sandbox_CDDA_StrongZ,zombie,丧尸,1,健壮丧尸生成率
+Sandbox.json,Sandbox_CDDA_SurvivorZ,zombie,丧尸,1,幸存者丧尸生成率
+Sandbox.json,Sandbox_CDDA_WitchZ_tooltip,zombie,丧尸,1,"速度: 蹒跚, 血量: 普通 (会复活其附近的丧尸尸体)"
+Sandbox.json,Sandbox_CDDA_WrestlerZ,zombie,丧尸,1,摔跤手丧尸生成率
+Sandbox.json,Sandbox_CDDA_Zombies,zombie,丧尸,1,CDDA丧尸生成率
+Sandbox.json,Sandbox_CompanionDogsSquad_GarrisonAlerts_tooltip,zombie,丧尸,1,"只要该区域已加载, 无论你身在何处 - 在隔壁街搜刮, 或在隔壁房间睡觉 - 一有东西到达岗哨就会立刻通知你. 每次接触只提醒一次, 而不是每只丧尸各提醒一次."
+Sandbox.json,Sandbox_CustomizableBackpacks_Capacity_tooltip,trait,特性,1,"影响背包的容量. '正常'会将数值设为原版默认值. 如需'均衡'/'平衡'数值-包括随机化, 请查阅《选项指南》. '自定义'选项允许您在'高级可自定义特性'中自行设置."
+Sandbox.json,Sandbox_CustomizableBackpacks_WeightReduction_tooltip,trait,特性,1,"影响背包的减重效果. '正常'会将数值设为原版默认值. 如需'均衡'/'平衡'数值-包括随机化, 请查阅《选项指南》. '自定义'选项允许您在'高级可自定义特性'中自行设置."
+Sandbox.json,Sandbox_CustomizableCharacteristics,trait,特性,1,可自定义容器特性
+Sandbox.json,Sandbox_CustomizableCharacteristics_Advanced,trait,特性,1,可自定义容器高级特性
+Sandbox.json,Sandbox_DisableFakeDead,zombie,丧尸,1,假死丧尸复活
+Sandbox.json,Sandbox_DisableFakeDead_option1,zombie,丧尸,1,世界上的一些丧尸会假装死亡
+Sandbox.json,Sandbox_DisableFakeDead_option2,zombie,丧尸,1,"世界上的一些丧尸, 以及你""杀死""的一些僵尸会假死"
+Sandbox.json,Sandbox_DoorsHaveAChance_GuaranteedLockedDoorHP_tooltip,zombie,丧尸,1,"被丧尸攻击时, 已上锁的门生命值低于此百分比则必定开启."
+Sandbox.json,Sandbox_DoorsHaveAChance_GuaranteedUnlockedDoorHP_tooltip,zombie,丧尸,1,"被丧尸攻击时, 生命值低于此百分比则门必定开启."
+Sandbox.json,Sandbox_DoorsHaveAChance_LockedDoorChanceHP_tooltip,zombie,丧尸,1,"被丧尸攻击时, 已上锁的门生命值低于此百分比则触发开启概率."
+Sandbox.json,Sandbox_DoorsHaveAChance_LockedDoorChance_tooltip,zombie,丧尸,1,被丧尸攻击时已上锁的门开启的概率.
+Sandbox.json,Sandbox_DoorsHaveAChance_UnlockedDoorChanceHP_tooltip,zombie,丧尸,1,"被丧尸攻击时, 生命值低于此百分比则触发门的开启概率."
+Sandbox.json,Sandbox_DoorsHaveAChance_UnlockedDoorChance_tooltip,zombie,丧尸,1,被丧尸攻击时门开启的概率.
+Sandbox.json,Sandbox_DynamicGearRattling_ZombiesCanHearNoiseMultiplier,zombie,丧尸,1,丧尸听到装备晃动声 (噪音倍率)
+Sandbox.json,Sandbox_DynamicHordeEvents_CataclysmAttractionRadius,zombie,丧尸,1,灾变尸潮丧尸吸引半径
+Sandbox.json,Sandbox_DynamicHordeEvents_CataclysmPursuitHours_tooltip,zombie,丧尸,2,"灾变丧尸持续直接追击指定玩家的游戏小时数. 超过该时长后, 将不再继续向目标增援丧尸. "
+Sandbox.json,Sandbox_DynamicHordeEvents_EnableCataclysmPursuit_tooltip,zombie,丧尸,1,"启用后, 灾变尸潮刷新的丧尸会强制直接追击选定玩家, 同时会播放灾变吸引音效. "
+Sandbox.json,Sandbox_DynamicTrading.ZombieThreatMult,zombie,丧尸,1,丧尸威胁倍率
+Sandbox.json,Sandbox_DynamicTrading.ZombieThreatMult_tooltip,zombie,丧尸,1,缩放派系模拟所使用的丧尸压力.
+Sandbox.json,Sandbox_EnableImprovisedHotwire_tooltip,trait,特性,1,"在缺乏电工/机械技能或""窃贼""特性时, 使用螺丝刀进行点火启动"
+Sandbox.json,Sandbox_EnableStopDropRoll_tooltip,trait,特性,2,"当身上着火时, 右键菜单会出现""躺倒滚动""选项以扑灭火焰. 该过程会损坏衣物. ""幸运""特性提高成功率, ""不幸""特性降低成功率"
+Sandbox.json,Sandbox_EnduranceBase_Name_tooltip,zombie,丧尸,1,"体格计算开始前消耗的基础耐力量. (建议不要高于0.05, 因为耐力从1降至0, 基础值过高时冲进大群丧尸会非常快地耗尽耐力)"
+Sandbox.json,Sandbox_EnduranceOnSuccess_Name_tooltip,zombie,丧尸,1,"决定耐力消耗是在玩家尝试推倒丧尸时发生 (关闭), 还是只在成功时发生 (开启)."
+Sandbox.json,Sandbox_GlobalStorageSiK_DebugCatCapacityBonus,trait,特性,1,   >> 容量加成 (整齐/特性)
+Sandbox.json,Sandbox_GlobalStorageSiK_DebugCatCapacityBonus_tooltip,trait,特性,1,"需要开启调试模式. 记录为请求玩家检测到的每个容器的个人容量加成 (例如整齐特性), 实时读取自原版 getEffectiveCapacity(character) API - 与游戏用于判断存入是否放得下的同一 API."
+Sandbox.json,Sandbox_HordeSpawner_AttractionRadius_tooltip,zombie,丧尸,1,引导丧尸走向玩家的音效作用半径. 必须大于最大生成距离. 默认: 1500.
+Sandbox.json,Sandbox_HordeSpawner_AttractionVolume_tooltip,zombie,丧尸,1,"吸引音效的强度. 数值越高, 引来的丧尸越多. 默认: 1500."
+Sandbox.json,Sandbox_HordeSpawner_AvoidIndoorSpawn_tooltip,zombie,丧尸,1,丧尸只在室外生成. 建议开启.
+Sandbox.json,Sandbox_HordeSpawner_CrescendoBaseSize_tooltip,zombie,丧尸,1,"第1波的丧尸数量. 之后的每一波都乘以倍率. 比如: 基数=5 x2 就是 5, 10, 20, 40. 默认: 5."
+Sandbox.json,Sandbox_HordeSpawner_CrescendoDistMin_tooltip,zombie,丧尸,1,每一波丧尸的最小生成距离. 每波从不同的随机方向袭来. 默认: 15.
+Sandbox.json,Sandbox_HordeSpawner_CrescendoEnabled_tooltip,zombie,丧尸,2,"渐强尸潮会定期发送多波丧尸, 一波比一波大. 玩家波间无法喘息－－上一波没杀完的丧尸会和新波一起堆上来."
+Sandbox.json,Sandbox_HordeSpawner_GroupSizeMax_tooltip,zombie,丧尸,1,普通尸潮的最大丧尸数量 (缩放前). 硬上限: 500.
+Sandbox.json,Sandbox_HordeSpawner_GroupSizeMin_tooltip,zombie,丧尸,1,普通尸潮的最小丧尸数量 (缩放前).
+Sandbox.json,Sandbox_HordeSpawner_MPAttractionDelaySeconds_tooltip,zombie,丧尸,2,"在多人模式下, 发送丧尸吸引信号前的延迟秒数. 太短 = 丧尸收不到信号. 默认: 10."
+Sandbox.json,Sandbox_HordeSpawner_MPSpawnClamp_tooltip,zombie,丧尸,1,"仅限多人模式. 把生成半径限制在已加载区域内. 如果丧尸一刷出来就消失, 把这个值调小. 默认: 75."
+Sandbox.json,Sandbox_HordeSpawner_PincerDistMin_tooltip,zombie,丧尸,1,两群丧尸各自距离玩家刷出的最小距离. 两群分别在相反方向按这个距离同时刷新.
+Sandbox.json,Sandbox_HordeSpawner_PincerEnabled_tooltip,zombie,丧尸,1,"钳形尸潮会在两个相反方向同时生成两群丧尸 (比如北边和南边). 玩家被夹在中间, 必须突破其中一线或者从侧面逃出去."
+Sandbox.json,Sandbox_HordeSpawner_PincerGroupMax_tooltip,zombie,丧尸,1,两群丧尸加起来的最多数量. 默认: 30.
+Sandbox.json,Sandbox_HordeSpawner_PincerGroupMin_tooltip,zombie,丧尸,1,两群丧尸加起来的最少数量. 每群大约各一半. 默认: 10.
+Sandbox.json,Sandbox_HordeSpawner_ScalingPercent_tooltip,zombie,丧尸,1,每次递增多加多少丧尸. 比如: 20 = 每14天+20%%.
+Sandbox.json,Sandbox_HordeSpawner_SpawnDistMax_tooltip,zombie,丧尸,1,丧尸刷出的最大距离. 多人游戏中受 MP 限制值约束.
+Sandbox.json,Sandbox_HordeSpawner_SpawnDistMin_tooltip,zombie,丧尸,2,丧尸刷出的最小距离. 太小 = 丧尸直接刷在玩家视野里.
+Sandbox.json,Sandbox_HordeSpawner_SpecialZombieChance,zombie,丧尸,1,"特殊丧尸概率 (%%, 每只)"
+Sandbox.json,Sandbox_HordeSpawner_SpecialZombieChance_tooltip,zombie,丧尸,3,"每只生成的丧尸有概率穿上特殊制服而非普通外观. 一波50只的尸潮按6%%算, 大约3只会是特殊丧尸. 如果有特殊丧尸被发现, 玩家会收到通知. 默认: 6%%."
+Sandbox.json,Sandbox_HordeSpawner_SpecialZombieEnabled,zombie,丧尸,1,启用特殊丧尸
+Sandbox.json,Sandbox_HordeSpawner_SpecialZombieEnabled_tooltip,zombie,丧尸,2,"每波尸潮中会有一小部分丧尸穿着特殊制服 (军人、警察、医生、消防员、护林员、防化服...). 这些丧尸身上带着有意思的可搜刮装备, 算是你战后翻尸体的奖励."
+Sandbox.json,Sandbox_HordeSpawner_SprinterDistMin_tooltip,zombie,丧尸,1,"最小生成距离. 跟普通差不多, 因为疾跑丧尸逼近得很快. 默认: 15."
+Sandbox.json,Sandbox_HordeSpawner_SprinterEnabled_tooltip,zombie,丧尸,2,"疾跑尸潮会生成一小群冲刺丧尸. 默认概率极低, 因为这玩意儿极其危险. 使用 B42 的 doSprinter() API 强制丧尸加速."
+Sandbox.json,Sandbox_HordeSpawner_SprinterGroupMax_tooltip,zombie,丧尸,1,最多疾跑丧尸数. 超过8只基本没法玩. 默认: 8.
+Sandbox.json,Sandbox_HordeSpawner_SprinterGroupMin_tooltip,zombie,丧尸,2,最少疾跑丧尸数. 别设太多－－3只疾跑丧尸已经很要命了. 默认: 3.
+Sandbox.json,Sandbox_HordeSpawner_SurroundChance_tooltip,zombie,丧尸,1,第二步: 尸潮被判定为“包围型”(丧尸围成一个完整圆形) 的概率. 如果包围尸潮被禁用则忽略此项. 3种类型加起来最好正好100.
+Sandbox.json,Sandbox_HordeSpawner_SurroundDistMax_tooltip,zombie,丧尸,2,"每只丧尸距玩家的最大距离. 每只丧尸有±15度随机偏移, 形成自然的包围圈."
+Sandbox.json,Sandbox_HordeSpawner_SurroundDistMin_tooltip,zombie,丧尸,1,每只丧尸距玩家的最小距离. 建议至少25格.
+Sandbox.json,Sandbox_HordeSpawner_SurroundEnabled_tooltip,zombie,丧尸,1,"丧尸在玩家周围生成一个完整的圆形, 没有明显的突破口."
+Sandbox.json,Sandbox_HordeSpawner_SurroundGroupMax_tooltip,zombie,丧尸,1,最多丧尸数. 越多包围圈越密.
+Sandbox.json,Sandbox_HordeSpawner_SurroundGroupMin_tooltip,zombie,丧尸,1,最少丧尸数. 8只的话包围圈会有缺口.
+Sandbox.json,Sandbox_HordeSpawner_WanderingGroupMax_tooltip,zombie,丧尸,1,游荡尸潮的最大丧尸数量. 默认: 40.
+Sandbox.json,Sandbox_HordeSpawner_WanderingGroupMin_tooltip,zombie,丧尸,1,游荡尸潮的最小丧尸数量.
+Sandbox.json,Sandbox_HordeSpawner_WanderingSpread_tooltip,zombie,丧尸,1,4组丧尸阵型的宽度. 越大越难躲. 默认: 18.
+Sandbox.json,Sandbox_HordeSpawner_ZombieToothChance_tooltip,zombie,丧尸,1,尸潮中每只丧尸携带僵尸牙齿的概率. 默认: 10%%.
+Sandbox.json,Sandbox_HordeSpawner_ZombieToothEnabled_tooltip,zombie,丧尸,1,"尸潮中的丧尸有一定概率在物品栏里携带一颗僵尸牙齿, 击杀后可从尸体上搜刮获得."
+Sandbox.json,Sandbox_JQ_ProxInvZombieOnly,zombie,丧尸,1,周边物品 - 仅限丧尸
+Sandbox.json,Sandbox_JQ_ProxInvZombieOnly_tooltip,zombie,丧尸,1,"启用后, '周边物品' 选项卡仅显示来自丧尸尸体的物品, 而不显示来自世界容器 (如箱子和货架) 的物品."
+Sandbox.json,Sandbox_JZ_CorpseRecovery_tooltip,zombie,丧尸,2,"开启 (默认): 在保护区内死亡的玩家可以拾取自己的尸体, 并从地上捡起掉落的武器, 即使容器访问被阻止. 丧尸尸体保持锁定状态, 因此引诱一群丧尸进来让交易者守卫杀死并掠夺其物品仍然行不通. 关闭: 旧行为 - 在无容器访问权限的区域内, 包括你自己的死亡物品在内, 任何东西都不能被拾取."
+Sandbox.json,Sandbox_JordanalSpawns.Flecktarn_UnitChance_General_tooltip,zombie,丧尸,1,"此为百分比值, 但此概率与其他服装共享, 因此设为100时也并非所有丧尸都穿着此服装."
+Sandbox.json,Sandbox_JordanalSpawns.Flecktarn_UnitChance_tooltip,zombie,丧尸,1,"此为百分比值, 但此概率与其他服装共享, 因此设为100时也并非所有丧尸都穿着此服装."
+Sandbox.json,Sandbox_KnoxPacks_NamedBagChance_tooltip,trait,特性,1,"生成的背包有概率成为稀有的名牌背包, 自带两种额外特性."
+Sandbox.json,Sandbox_LiveToFight_DeafTrait_tooltip,trait,特性,2,"在角色进入房子前赋予其失聪特性, 使它听不到任何真实声响. 之后设定的音效会通过界面频道播放, 该频道可能会或不会绕过这一特性. 除非开启后设定的音效仍能为你播放, 否则请保持关闭."
+Sandbox.json,Sandbox_LiveWire_InverterNoiseRadius_tooltip,zombie,丧尸,1,丧尸能听到嗡嗡声的半径 (格). 0 = 无声.
+Sandbox.json,Sandbox_LockPickingskill_BurglarBonus_tooltip,trait,特性,1,"降低拥有窃贼特性玩家的失败几率, 提高撬锁可靠性."
+Sandbox.json,Sandbox_Moodles_SixthSenseWorksOnZombies,zombie,丧尸,1,第六感特质对丧尸生效
+Sandbox.json,Sandbox_NaturesCall_ZombieSmellRangeMult,zombie,丧尸,1,丧尸气味吸引范围
+Sandbox.json,Sandbox_NaturesCall_ZombieSmellRangeMult_tooltip,zombie,丧尸,1,"玩家脏污状态, 丢弃脏物, 外露排泄物及污秽厕所产生的丧尸气味吸引范围倍率, 设为 0 可关闭气味吸引效果"
+Sandbox.json,Sandbox_NeedSprint_Name_tooltip,zombie,丧尸,1,决定玩家是否必须冲刺才能触发推倒丧尸的几率.
+Sandbox.json,Sandbox_NnC_NarcoticsZombie,zombie,丧尸,1,丧尸携带药物与毒品
+Sandbox.json,Sandbox_NnC_NarcoticsZombie_tooltip,zombie,丧尸,1,丧尸携带药物与毒品的频率。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_NnC_PlayerDrugSpawn_tooltip,trait,特性,2,有药物相关特性的新角色是否自带对应药品。例如，有“可卡因成瘾”特性时，初始携带可卡因。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_NnC_SpawnBenzos_tooltip,zombie,丧尸,1,关闭后，此类药物不会出现在世界容器、丧尸或车辆中。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_NnC_SpawnOpioids_tooltip,zombie,丧尸,1,关闭后，此类药物不会出现在世界容器、丧尸或车辆中。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_NnC_SpawnPsychedelics_tooltip,zombie,丧尸,1,关闭后，此类药物不会出现在世界容器、丧尸或车辆中。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_NnC_SpawnSteroids_tooltip,zombie,丧尸,1,关闭后，此类药物不会出现在世界容器、丧尸或车辆中。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_NnC_SpawnStimulants_tooltip,zombie,丧尸,1,关闭后，此类药物不会出现在世界容器、丧尸或车辆中。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_NnC_SpawnWeed_tooltip,zombie,丧尸,1,关闭后，此类药物不会出现在世界容器、丧尸或车辆中。<br>修改后需要重启游戏
+Sandbox.json,Sandbox_PhunSprinters_VersionKey_tooltip,zombie,丧尸,1,高级设置. 修改此值可视需要重置丧尸的 ModData
+Sandbox.json,Sandbox_PhunZones_ZedUpdateFrequency,zombie,丧尸,1,丧尸检查频率
+Sandbox.json,Sandbox_PhunZones_ZedUpdateFrequency_tooltip,zombie,丧尸,2,"更新丧尸区域信息的间隔秒数, 用于移除丧尸及供其他模组使用. 数值越高, 资源消耗越低"
+Sandbox.json,Sandbox_PivotMod_MovementTurnSpeed_tooltip,trait,特性,1,"仅在'基于灵活特性的转向'关闭时使用.<br>角色在走路时的转向速度( 非瞄准状态) . 在慢跑和冲刺时角色将以正常速度转向( 引擎不允许mod进行此项修改) .<br>转向分正常速度到瞬间转向, 从中您可以选择一个更平缓、更稳定的速度"
+Sandbox.json,Sandbox_PivotMod_NimbleSystem,trait,特性,1,基于灵活特性的转向
+Sandbox.json,Sandbox_ProjectALife.WeaponJamChance_tooltip,trait,特性,1,"非左轮手枪类NPC枪械每次扣动扳机的基本卡壳概率. 即使该特性已启用, 0也会禁用卡壳."
+Sandbox.json,Sandbox_ReactiveSEBehavior_PassiveStyleDays_tooltip,zombie,丧尸,1,"判定玩家为保守风格所需的, 连续无丧尸击杀天数"
+Sandbox.json,Sandbox_ReactiveSEEvents_EnableZombieEvents,zombie,丧尸,1,启用丧尸相关事件
+Sandbox.json,Sandbox_ReactiveSEEvents_EnableZombieEvents_tooltip,zombie,丧尸,1,远处传来的丧尸声响
+Sandbox.json,Sandbox_ReactiveSEScenes_EnableZombieScene,zombie,丧尸,1,启用丧尸场景生成
+Sandbox.json,Sandbox_ReactiveSEScenes_EnableZombieScene_tooltip,zombie,丧尸,2,"当检测到丧尸声响时, 生成丧尸群"
+Sandbox.json,Sandbox_ReactiveSEScenes_ScreamZombieCount,zombie,丧尸,1,尖叫场景丧尸最大生成数
+Sandbox.json,Sandbox_ReactiveSEScenes_ScreamZombieCount_tooltip,zombie,丧尸,1,尖叫场景中可生成的丧尸最大数量 (设为0则禁用)
+Sandbox.json,Sandbox_ReactiveSEScenes_ZombieSceneMax,zombie,丧尸,1,丧尸场景最大生成数
+Sandbox.json,Sandbox_ReactiveSEScenes_ZombieSceneMax_tooltip,zombie,丧尸,2,丧尸事件场景中生成丧尸的最大数量
+Sandbox.json,Sandbox_ReactiveSEScenes_ZombieSceneMin,zombie,丧尸,1,丧尸场景最小生成数
+Sandbox.json,Sandbox_ReactiveSEScenes_ZombieSceneMin_tooltip,zombie,丧尸,2,丧尸事件场景中生成丧尸的最小数量
+Sandbox.json,Sandbox_ReactiveSE_EnableZombieHearing,zombie,丧尸,1,启用丧尸听觉
+Sandbox.json,Sandbox_ReactiveSE_EnableZombieHearing_tooltip,zombie,丧尸,1,允许丧尸对声音事件做出反应
+Sandbox.json,Sandbox_Respawn_KeepKills_tooltip,zombie,丧尸,1,保留丧尸和幸存者的击杀数.
+Sandbox.json,Sandbox_SCP.AdrenalSurgeLootChance_tooltip,zombie,丧尸,1,丧尸掉落肾上腺素注射器的百分比概率. 
+Sandbox.json,Sandbox_SCP.EmptyInjectorLootChance_tooltip,zombie,丧尸,1,丧尸掉落空注射器的百分比概率. 
+Sandbox.json,Sandbox_SCP.EnableInjectorZombieDrops,zombie,丧尸,1,启用丧尸掉落血清注射器
+Sandbox.json,Sandbox_SCP.EnableInjectorZombieDrops_tooltip,zombie,丧尸,1,"开启后, 丧尸有概率掉落空注射器. 空注射器可装填 SCP 各类血清获得不同效果. "
+Sandbox.json,Sandbox_SCP.HemovitaLootChance_tooltip,zombie,丧尸,1,丧尸掉落活血注射器的百分比概率. 
+Sandbox.json,Sandbox_SZ_OpenDoorChance_tooltip,trait,特性,1,"具有感知能力的僵尸中会转动门把手而非猛力捶门的百分比. 每只僵尸判定一次.
+上锁和设置路障的门一律照常被捶打, 因此锁门依然是真正有效的防御.
+此设置独立于原版“开门”僵尸特性设置 -- 若两者都大于零, 两者同时生效."
+Sandbox.json,Sandbox_SignatureWeapons_PerkAttackSpeed,trait,特性,1,特性: 攻击 / 装填速度
+Sandbox.json,Sandbox_SignatureWeapons_PerkCritChance,trait,特性,1,特性: 暴击几率加成
+Sandbox.json,Sandbox_SignatureWeapons_PerkRangeBonus,trait,特性,1,特性: 攻击距离加成
+Sandbox.json,Sandbox_SoapZ_EnableOdorAttraction,zombie,丧尸,1,体味会吸引丧尸
+Sandbox.json,Sandbox_SoapZ_EnableOdorAttraction_tooltip,zombie,丧尸,1,"启用后, 身上非常脏或沾满血迹的角色可能会因随风传播的体味而吸引丧尸. 肥皂可降低体味暴露程度."
+Sandbox.json,Sandbox_StrengthCoef_Name_tooltip,zombie,丧尸,1,决定每点力量技能对提高推倒丧尸几率的贡献.
+Sandbox.json,Sandbox_TLOU_OneShotClickers_tooltip,trait,特性,1,"循声者会一击杀死你, 这绝对是最严苛的一项特性."
+Sandbox.json,Sandbox_TSAnomalies_DisableMonolithSprinters,zombie,丧尸,1,禁用方尖碑疾行丧尸
+Sandbox.json,Sandbox_TSAnomalies_DisableMonolithSprinters_tooltip,zombie,丧尸,2,强制将巨型方尖碑25%%血量阈值刷新的丧尸波设为普通蹒跚丧尸.
+Sandbox.json,Sandbox_TSAnomalies_WaveSize25,zombie,丧尸,1,核心25%%血量时的丧尸波规模
+Sandbox.json,Sandbox_TSAnomalies_WaveSize25_tooltip,zombie,丧尸,1,核心血量降至25%%阈值时刷新的丧尸数量.
+Sandbox.json,Sandbox_TSAnomalies_WaveSize50,zombie,丧尸,1,核心50%%血量时的丧尸波规模
+Sandbox.json,Sandbox_TSAnomalies_WaveSize50_tooltip,zombie,丧尸,1,核心血量降至50%%阈值时刷新的丧尸数量.
+Sandbox.json,Sandbox_TSAnomalies_WaveSize75,zombie,丧尸,1,核心75%%血量时的丧尸波规模
+Sandbox.json,Sandbox_TSAnomalies_WaveSize75_tooltip,zombie,丧尸,1,核心血量降至75%%阈值时刷新的丧尸数量.
+Sandbox.json,Sandbox_TigerNeedShovel,zombie,丧尸,1,坦克/直升机需装推土铲才能碾过丧尸与树木
+Sandbox.json,Sandbox_TigerNeedShovel_Tooltip,zombie,丧尸,1,"启用后, 坦克需要推土铲才能碾过丧尸与树木."
+Sandbox.json,Sandbox_TrueMusicRadio_TMRRadiosAttractZombies,zombie,丧尸,1,启用电台音乐吸引丧尸
+Sandbox.json,Sandbox_UndeadWildlife,zombie,丧尸,1,丧尸野生动物
+Sandbox.json,Sandbox_UndeadWildlife_Enabled,zombie,丧尸,1,启用丧尸野生动物
+Sandbox.json,Sandbox_UndeadWildlife_Enabled_tooltip,zombie,丧尸,1,控制丧尸动物生成、转化及敌对行为的总开关.
+Sandbox.json,Sandbox_UndeadWildlife_EncountersEnabled_tooltip,zombie,丧尸,1,定期尝试在每位活跃的户外幸存者附近生成一只随机的非公牛丧尸动物. 室内幸存者不会触发此效果.
+Sandbox.json,Sandbox_UndeadWildlife_HealthLossMultiplier_tooltip,zombie,丧尸,1,"每点武器伤害造成的生命值损失. 数值越低, 丧尸野生动物越耐打."
+Sandbox.json,Sandbox_UndeadWildlife_KnockdownChance_tooltip,zombie,丧尸,1,大型丧尸动物攻击时将幸存者击倒的几率.
+Sandbox.json,Sandbox_UndeadWildlife_PopulationSpawnChance_tooltip,zombie,丧尸,1,每次预定遭遇检查时生成丧尸野生动物的初始几率.
+Sandbox.json,Sandbox_UndeadWildlife_PushEnabled_tooltip,zombie,丧尸,1,允许徒手推搡使丧尸野生动物踉跄并后退. 体型较大的动物抵抗移动的效果更强.
+Sandbox.json,Sandbox_UndeadWildlife_ZombiesHuntAnimals_tooltip,zombie,丧尸,1,允许空闲的僵尸追逐并显式攻击原版的活体动物. 丧尸野生动物永远不会被视为猎物.
+Sandbox.json,Sandbox_VFE_MilitaryWeapons,zombie,丧尸,1,军用丧尸武器
+Sandbox.json,Sandbox_VFE_MilitaryWeapons_tooltip,zombie,丧尸,1,武器生成于军用丧尸身上. (不仅限于 VFE 武器)
+Sandbox.json,Sandbox_VFE_OtherWeapons,zombie,丧尸,1,其他丧尸武器
+Sandbox.json,Sandbox_VFE_OtherWeapons_tooltip,zombie,丧尸,1,"武器生成于其他丧尸身上, 如摩托车手. (不仅限于 VFE 武器)"
+Sandbox.json,Sandbox_VFE_PeriodCorrect_tooltip,zombie,丧尸,1,"1993 年以后才首次生产的枪械 (AK-104, AK-105, Bizon, HK-416, MK23, MP-153, Saiga-12, SV98, UMP-45, USP-45, Vityaz)、只有这些枪能用的弹匣, 以及手枪用反射式瞄准器将不再生成: 包括容器内、车辆内和丧尸身上. 世界中已存在的枪械会保留. 关闭 = 完整的 MOD 内容. 同时对 M1911, CZ-75, M9"
+Sandbox.json,Sandbox_VFE_PoliceWeapons,zombie,丧尸,1,警察丧尸武器
+Sandbox.json,Sandbox_VFE_PoliceWeapons_tooltip,zombie,丧尸,1,VFE 武器生成于警察丧尸身上.
+Sandbox.json,Sandbox_VFE_RemoveVanillaGuns_tooltip,zombie,丧尸,1,"原版专属枪械 (JS14, L92, L94, MSR7T, Trapper Carbine, JS3T) 以及 M1911 和两款小型转轮手枪不再出现在 VFE 填充的容器中. 它们仍会生成在丧尸身上, 车辆内和其他所有原版战利品列表中."
+Sandbox.json,Sandbox_VFE_SurvivorWeapons,zombie,丧尸,1,幸存者丧尸武器
+Sandbox.json,Sandbox_VFE_SurvivorWeapons_tooltip,zombie,丧尸,1,武器生成于幸存者丧尸身上. (不仅限于 VFE 武器)
+Sandbox.json,Sandbox_VorpallySauced_EnableTraitEffects,trait,特性,1,武器特性效果
+Sandbox.json,Sandbox_VorpallySauced_EnableTraitEffects_tooltip,trait,特性,2,"开启后, 武器性格特性 (夜行、贪噬、蛰伏等) 会提供恢复体力、降低恐慌、提高暴击和耐久等实际效果, 并随武器成长而增强. 关闭后, 特性仅用于显示. 默认: 开启."
+Sandbox.json,Sandbox_VorpallySauced_TraitEffectStrength_tooltip,trait,特性,2,"武器特性增益的强度: 1=轻微 (50%%), 2=中等 (75%%), 3=完整 (100%%). 仅在'武器特性效果'开启时生效. 默认: 3 (完整)."
+Sandbox.json,Sandbox_VorpallySauced_TraitNotifications,trait,特性,1,武器特性通知
+Sandbox.json,Sandbox_VorpallySauced_TraitNotifications_tooltip,trait,特性,4,"控制武器性格的浮动文本通知. 0=关闭, 1=仅通知特性变化, 2=通知特性和心境变化. 无论此项如何设置, 武器提示中都会显示特性. 默认: 2 (特性和心境)."
+Sandbox.json,Sandbox_WayMoreCars,trait,特性,1,更多车辆特性 + 生成区域扩展
+Sandbox.json,Sandbox_WayMoreCarsMCF,trait,特性,1,更多车辆特性 (MCF)
+Sandbox.json,Sandbox_ZT_AllowCulling,zombie,丧尸,1,允许剔除远处丧尸
+Sandbox.json,Sandbox_ZT_AllowCulling_tooltip,zombie,丧尸,2,"允许战术家移除远处, 屏幕外, 非战斗状态的丧尸以腾出生成容量. 绝不会影响玩家附近或视线内的丧尸."
+Sandbox.json,Sandbox_ZT_AllowLures_tooltip,zombie,丧尸,4,"关闭时心魔不会引诱现有丧尸或将其重定向至玩家位置 (引诱现有丧尸 / 重定向丧尸). 无论是否开启,均不会生成新丧尸."
+Sandbox.json,Sandbox_ZT_AllowRuntimeSpawns,zombie,丧尸,1,允许运行时生成丧尸
+Sandbox.json,Sandbox_ZT_AllowRuntimeSpawns_tooltip,zombie,丧尸,1,"关闭时,心魔不会生成尸群或发起围攻 (生成尸群 / 围攻阶段). 若运行时生成的丧尸导致专用服务器同步故障，可启用此选项。嘲讽、诱饵、环境氛围和天气功能仍会生效."
+Sandbox.json,Sandbox_ZT_VisualDebug_tooltip,zombie,丧尸,1,"用青色描边心魔生成的丧尸, 并在心魔每次行动时显示简短屏幕提示. 仅用于测试."
+Sandbox.json,Sandbox_ZeroToChad_CureClumsy_tooltip,trait,特性,1,"达成无所畏惧里程碑时, 笨拙特性将被移除.\n战斗经验让你的脚步更加稳健."
+Sandbox.json,Sandbox_ZeroToChad_EnableBrave_tooltip,trait,特性,1,"在其击杀里程碑时授予无所畏惧.\n该里程碑也会以双倍计入降低量, 无论是否拥有该特性."
+Sandbox.json,Sandbox_ZeroToChad_EnablePanicCap_tooltip,trait,特性,1,每个里程碑都会永久降低角色的最大恐慌值.\n禁用后仅保留特性里程碑.
+Sandbox.json,Sandbox_ZombieCoreDropChance,zombie,丧尸,1,丧尸核心掉落几率
+Sandbox.json,Sandbox_ZombieCoreDropChance_tooltip,zombie,丧尸,2,丧尸掉落奇异丧尸核心的几率百分比 (1-100%%).
+Sandbox.json,Sandbox_footballObject_Name_tooltip,zombie,丧尸,1,"决定手持橄榄球对推倒丧尸能力的加成值 (通过加法计算, 可放在主手或副手)."
+Sandbox.json,Sandbox_headOnAmount_Name_tooltip,zombie,丧尸,1,"调整你必须多幺正对丧尸移动才会触发冲撞 (0表示任意方向, 1表示必须几乎正对前方; 数值越低, 影响锥形范围越大)."
+Sandbox.json,Sandbox_playerPushAmount_Name_tooltip,zombie,丧尸,1,橄榄球运动员特质为你击倒丧尸几率增加的数值.
+Sandbox.json,Sandbox_setBaseKnock_Name_tooltip,zombie,丧尸,1,"如果大于0, 击倒丧尸的几率会固定为给定数值, 无视力量或橄榄球运动员职业判定."
+Sandbox.json,Sandbox_sprinterDif_Name_tooltip,zombie,丧尸,1,"将正面向量限制只应用于奔跑者 (保持难度). 未勾选时, 对所有丧尸生效."
+Sandbox.json,Sandbox_sprintingCoef_Name_tooltip,zombie,丧尸,1,控制冲刺时相较普通奔跑更容易击倒丧尸的程度.
+Stash.json,Stash_P4StealthCamoMap4_Text2,zombie,丧尸,1,"只要得到它, 区区低智商丧尸不足为惧."
+Stash.json,Stash_P4StealthCamoMap4_Text3,zombie,丧尸,1,"不论是谁, 请替我给那些夺走我家人的丧尸一点颜色看看..."
+Sunset Lake Town B42 version.json,description,zombie,丧尸,1,落日湖 <LINE> <LINE> 往昔的繁华旅游小镇沦为丧尸的巢穴 <LINE> <LINE> 数个幸存者据点已沦陷，其中的物资正等待你去搜刮 <LINE> <LINE> 开启storyaddon子模组后，可体验全新的剧情体验。
+Tooltip.json,Tooltip_CSR_Util_AimZedsOff,zombie,丧尸,1,瞄准光标丧尸密度显示: 关
+Tooltip.json,Tooltip_CSR_Util_AimZedsOn,zombie,丧尸,1,瞄准光标丧尸密度显示: 开
+Tooltip.json,Tooltip_CSR_Util_SoundZombies,zombie,丧尸,1,切换丧尸的视觉音效提示
+Tooltip.json,Tooltip_KBWVE_Buildable_kbw_vanillaexpanded_containers_others_location_farm_accesories_01_8,zombie,丧尸,1,"丧尸吃掉了罗孚, 所以现在你可以用他的房子来储物了! "
+Tooltip.json,Tooltip_KBWVE_Buildable_kbw_vanillaexpanded_doors_panel_metal_fence_gate,zombie,丧尸,1,"一扇坚固的金属围栏大门, 为抵御丧尸群提供更强的安全性."
+Tooltip.json,Tooltip_KBWVE_Buildable_kbw_vanillaexpanded_doors_security_doors_security_door,zombie,丧尸,1,"一扇带秘密密码的高安全门, 让丧尸摸不着头脑, 让幸存者安然无恙."
+Tooltip.json,Tooltip_LW_SoundproofKit,zombie,丧尸,1,"装在逆变器上: 不再发出嗡嗡声, 丧尸也听不到了. 代价是磨损加快 25%% 且运行温度更高."
+Tooltip.json,Tooltip_MGsMRE_EFTmeldonin,trait,特性,2,"为运动员开发的兴奋剂, 可进行更高强度的训练并更快恢复体力可暂时提升耐力, 同时加速恢复另外还发现一项未记载的特性: 能提高组织对物理冲击的抵抗力这是由于肌肉内部紧绷所致. 正因为这些特性, 后来被军方采用为战斗兴奋剂
+-25 疲劳, +45 耐力"
+Tooltip.json,Tooltip_MGsMRE_MarrowCream,trait,特性,1,"高度浓缩的结构性脂质和骨骼矿物质来源它通过提供顺滑且完全中性的脂肪特性, 绕开了普通猪油的油腻厚重消化并在体温下瞬间液化"
+Tooltip.json,Tooltip_MGsMRE_SaltBalance,trait,特性,1,"小瓶, 设计用于快速正常化血液矿物 - 并提供轻微治疗特性"
+Tooltip.json,Tooltip_Rcheese,trait,特性,1,你可以给它上色以提高其营养特性.
+Tooltip.json,Tooltip_SSLNote21,zombie,丧尸,1,似乎是一个女人打开厕所门后被大量丧尸啃食的场景
+Tooltip.json,Tooltip_SlowBurnPeppermintTea,trait,特性,1,"清爽的薄荷茶, 有温和的冷却特性. 口感宜人."
+Tooltip.json,Tooltip_SlowBurnWillowBark,trait,特性,1,柳树的树皮. 可泡制成具有天然退热特性的茶.
+Tooltip.json,Tooltip_SlowBurnWillowTea,trait,特性,1,用柳树皮制成的热茶. 类似阿司匹林的天然特性有助于退热.
+Tooltip.json,Tooltip_VLZBloodSyringe,zombie,丧尸,1,装有丧尸血液的注射器
+Tooltip.json,Tooltip_VLZSpecimenContainer,zombie,丧尸,1,样本容器 (装有从丧尸身上采集的样本)
+Tooltip.json,Tooltip_WK_FiberFabricRef,trait,特性,1,"按材料类型列出的织物特性与缝份.
+
+训练缝纫"
+UI.json,UI_Aegis_RzNoZombies,zombie,丧尸,1,无丧尸
+UI.json,UI_Aegis_RzTagNoZombies,zombie,丧尸,1,无丧尸
+UI.json,UI_BCR_CatalogNegative,trait,特性,1,可移除的负面特性
+UI.json,UI_BCR_CatalogPositive,trait,特性,1,可获得的正面特性
+UI.json,UI_BCR_Gained,trait,特性,1,获得特性
+UI.json,UI_BCR_Lost,trait,特性,1,移除特性
+UI.json,UI_BCR_NoNegativeTraits,trait,特性,2,未找到负面特性. 角色创建时未选择任何负面特性.
+UI.json,UI_BurdJournals_DebugLoreTagHelper_TraitName,trait,特性,1,"从运行时发现的特性名称中提取. 将这些放在需结合世界观背景的位置, 而不是通用的名词槽中."
+UI.json,UI_BurdJournals_LoreTemplate_BloodyHazmat,zombie,丧尸,2,"在他们承认出事的两天前, 我就看见院子外有穿防护服的人来来往往了. 他们给路面消毒, 把一条狗装进袋子, 还用步枪指着个女人, 因为她不停追问为什么丈夫一咳嗽就有漂白水味. 也就是从那时起{{authorName}} 就不再相信这些 ""安全事故""之类的说辞了.
+
+接下来丧尸登场了, 而恐惧则比丧尸先到一步. 如果你的手比我的稳, 多多利用{{recipeName}}和{{skillName}}相关"
+UI.json,UI_BurdJournals_LoreTemplate_YuletideEvacuation,zombie,丧尸,2,"Ho! Ho! Ho! No. 看看这世道, 以前的路线都废了, 那些电台嘴里也没句实话, 更别提如今诺克斯郡每个房子听起来都像是有丧尸聚在里面等着开饭. 我在{{supplyNoun}}后面找到了{{survivorName}}列的清单, 然后赶在我的雪橇铃声变成凄厉的警报声之前尽量添了点东西.
+
+{{openerName}}, 记住这可不是赠送的. 这可是一本如假包换的丧尸生存指南! 记得在夜"
+UI.json,UI_BurdJournals_StatZombieKills,zombie,丧尸,1,丧尸击杀数
+UI.json,UI_BurdJournals_StatZombieKillsDesc,zombie,丧尸,1,累计丧尸击杀数
+UI.json,UI_CCO_scope_tip,trait,特性,1,每种瞄准镜拥有独立的镜片效果、分划板及晃动特性
+UI.json,UI_CodexNnCCN_Overdose2,zombie,丧尸,1,用药过量，还是被丧尸吃掉……
+UI.json,UI_LSPerk_Art_Max,zombie,丧尸,1,"你现在是真正的艺术大师! 你是能创作出绝美作品的梦想家, 美到连你都相信丧尸会停下脚步驻足凝望. 欢迎加入艺术伟人的殿堂 <LINE>"
+UI.json,UI_Lesson_Axe_Intermediate_P3,zombie,丧尸,1,"攻击头部和颈部可立即使其丧失行动能力. 面对丧尸, 头骨是唯一可靠的目标. 水平挥砍太阳穴容错空间最大. 从头顶向头顶部垂直劈砍威力巨大, 但需要精准瞄准. 避免挥向四肢 - 那只会浪费体力, 却无法阻止威胁."
+UI.json,UI_Lesson_FirstAid_Beginner_P3,trait,特性,1,"出血控制住之后, 用清水彻底清洗伤口. 清除所有可见的异物. 如果有的话, 涂抹消毒剂 － 酒精, 碘酒, 甚至蜂蜜 (蜂蜜具有天然的抗菌特性). 然后用无菌绷带包扎."
+UI.json,UI_Lesson_FirstAid_Beginner_Q3_Prompt,trait,特性,1,哪种天然物质对伤口具有抗菌特性?
+UI.json,UI_Lesson_LongBlunt_Intermediate_P3,zombie,丧尸,1,"面对成群丧尸时, 使用大幅度横扫, 一次挥击就能命中多个目标. 站位时要让威胁呈一条直线逼近, 而不是半圆形包围. 门口、狭窄走廊和车辆之间的空隙会形成天然的瓶颈位, 迫使敌人排成单列进入战斗."
+UI.json,UI_Lesson_LongBlunt_Intermediate_P4,zombie,丧尸,1,"使用重型武器时, 体力管理至关重要. 每次全力挥击都会消耗大量体力. 要穿插短促的捅刺和推搡来拉开空间, 而不至于把自己累垮. 把丧尸推开能为你争取时间, 从容蓄出一记决定性的挥击, 而不是绝望地胡乱挥舞."
+UI.json,UI_Lesson_ShortBlunt_Intermediate_P4,zombie,丧尸,1,"善用环境. 与其只依赖武器, 不如把丧尸的头砸向墙壁, 汽车或地面. 将推搡和绊倒与武器打击结合起来. 倒在地上的对手面对当头落下的锤击, 几乎毫无防御能力."
+UI.json,UI_Lesson_ShortBlunt_Intermediate_Q3_C1,zombie,丧尸,1,它能让附近其他丧尸失去方向感
+UI.json,UI_Lesson_ShortBlunt_Intermediate_Q3_Prompt,zombie,丧尸,1,为什么把丧尸砸向环境物体会很有效?
+UI.json,UI_Lesson_Spear_Intermediate_P2,zombie,丧尸,1,"区域控制意味着让矛尖保持活跃在你与威胁之间的空间里. 小幅度的圆周运动或快速的虚招能打消任何东西靠近的念头. 如果丧尸走进你的区域, 就突刺然后恢复架势. 如果它穿过了矛尖, 你就已经失去了长矛的优势－－此时应切换为更短的备用武器, 或者撤退."
+UI.json,UI_Lesson_Tracking_Advanced_P4,zombie,丧尸,4,追踪丧尸比较简单，但至关重要。丧尸拖行着双脚，留下的是擦痕和拖痕，而不是清晰的脚印。它们朝着最后受到刺激的方向移动－－无论是声音还是视线。一条通向你家基地的丧尸痕迹线意味着你已经被发现了。多条汇聚而来的痕迹线则表明有一大群丧尸正在聚集。读懂这些模式，就能提前预警，加固防御或撤离。
+UI.json,UI_Lesson_Tracking_Advanced_Q4_C1,zombie,丧尸,1,丧尸的足迹更深
+UI.json,UI_Lesson_Tracking_Advanced_Q4_C3,zombie,丧尸,1,丧尸的足迹看不见
+UI.json,UI_Lesson_Tracking_Advanced_Q4_Prompt,zombie,丧尸,1,丧尸的足迹与活人的足迹有什么区别？
+UI.json,UI_Lesson_Tracking_Advanced_Q5_C3,zombie,丧尸,1,丧尸正在季节性迁徙
+UI.json,UI_Lesson_Tracking_Advanced_Q5_C4,zombie,丧尸,1,那个方向上正在聚集一大群丧尸
+UI.json,UI_Lesson_Tracking_Advanced_Q5_Prompt,zombie,丧尸,1,多条丧尸足迹线汇聚向同一地点表明什么？
+UI.json,UI_MD_category_icon_traits,trait,特性,1,特性
+UI.json,UI_MOP_detail_features,trait,特性,1,特性
+UI.json,UI_News_Anim,trait,特性,1,<H1> 欢迎游玩 B41 公开测试版! <BR> <TEXT> <IMAGECENTRE:media/ui/spiffoCarpenter.png> <LINE><LINE> <CENTRE> <SIZE:large> 这是僵毁有史以来最大的代码更新进程. <LINE><LINE> <CENTRE> 游戏中可能会有 Bug 和平衡性问题. 我们目前正在进行优化. <LINE><LINE> <CE
+UI.json,UI_RMMP_TraitHelp,trait,特性,1,特性规则 (鼠标悬停查看详情)
+UI.json,UI_RSE_ModOptions_ColorZombie,zombie,丧尸,1,丧尸
+UI.json,UI_RSE_ModOptions_ColorZombie_tooltip,zombie,丧尸,1,丧尸事件的颜色
+UI.json,UI_ServerOption_ZombieUpdateRadius_tooltip,trait,特性,1,"僵尸批量刷新半径, 设置为 0.0 则使用旧版特性"
+UI.json,UI_SurvivorJournal_Story13_Page2,zombie,丧尸,1,"我妻子的腿愈合得不够快. 我不能就这样把她留在这儿, 可我也不能留在这里. 外面的丧尸太多了."
+UI.json,UI_SurvivorJournal_Story16_Page16,zombie,丧尸,1,"1993 年 7 月 7 日短短时间里要写的事情太多了. 我见过太多人生病. 太多人死于这场病, 然后像什么都没发生一样爬起来. 他们是丧尸. 这是唯一能解释他们的说法. 另外, 我听说两件事. 一, Salvatore 计划坐直升机逃离肯塔基. 二, 他正在和某些官员谈, 他们打算在肯塔基引爆核弹. 我真是完蛋了. 我可以选择去找 Salvatore 报仇, 逃离这鬼地方, 也许还能找到救赎. "
+UI.json,UI_SurvivorJournal_Story16_Page17,zombie,丧尸,1,"－－几乎没有战斗经验的人. 核弹那儿大概会有军队守着, 那些人受训就是为了杀人. 我大概还是去找 Salvatore, 杀了他, 自己坐上那架直升机比较划算. 同时, 也许我已经染上病毒了, 只是还不知道. 我要睡一觉再做决定.
+
+我做了决定. 我要坐那架直升机离开. 不跟军队打交道的话, 我完全不知道去哪儿找核弹的位置. 从我看到的情况来说, 军方现在对人跟丧尸都是格杀勿论. 我又中枪了...."
+UI.json,UI_SurvivorJournal_Story16_Page20,zombie,丧尸,1,"1993 年 7 月 8 日三月岭有很多士兵. 他们一看见人就会杀. 我看见更多丧尸, 还有人在发狂. 看来我得在这儿等 Salvatore."
+UI.json,UI_SurvivorJournal_Story16_Page22,zombie,丧尸,1,"[字迹发抖] 我不知道自己到底是怎么做到的. 但我把核弹拆除了. 原来这东西正在各处蔓延. 受苦的不只是肯塔基. 这种感染能通过空气传播, 这就是为什么会有那么多丧尸那么快冒出来. 像我这样的人对空气传播的感染免疫, 但我们仍可能通过血液和唾液被感染. 我现在要睡了. 今天真是漫长的一天, 也是一场漫长的战斗."
+UI.json,UI_SurvivorJournal_Story16_Page24,zombie,丧尸,1,"说真的, 别放弃希望. 他们也许不会研制解药, 但既然我们走得比丧尸快, 只要我们谨慎计划, 提前思考, 再加上人类历来适应环境的历史, 我们也许真能走出来. 但我们必须团结, 不能放弃希望. 我知道我提过要离开. 我本来还有离开的选择. 但我选择不走. 关于正在发生的事, 还有更多答案等着被发现. 在我心底, 我还有个问题: Salvatore 到底是怎么回事. 是暗杀? 是搞错了? 我毫无头绪"
+UI.json,UI_SurvivorJournal_Story19_Page16,zombie,丧尸,1,"[1993/7/9]
+过去几天里有暴乱, 抗议, 杀戮, 爆炸, 空袭, 还有军队朝人开枪. 我看见有人被感染者活活吃掉. 我干脆就叫他们丧尸吧. Cassy 和我把 Felix 绑了起来, 等解药出来. 至少 Cassy 是这么希望的, 她希望很快能有解药. 从亲眼所见和新闻上来看, 显然没有解药, 政府也封锁了. 从将军说话的方式来看, 似乎不会有什么解药. 我在想干脆杀了 Felix, 让他"
+UI.json,UI_SurvivorJournal_Story1_Page4,zombie,丧尸,1,"第6天: 我意识到我得回西点弄补给.天啊, 我真希望离开前能收拾些东西. 这趟搜刮路上, 我看到一个女人正被那些丧尸围攻. 我设法救下了她, 把她带回了农舍. 她叫 Lisa. 她一个人住, 身上带着一大堆物资. 我可不会眼睁睁看她被那些东西吃掉. 后来她告诉我, 一旦被咬, 你就会变成它们中的一员. 上帝保佑我们."
+UI.json,UI_SurvivorJournal_Story1_Page6,zombie,丧尸,1,"第11天: 我把所有东西都搬到了新房子. 这儿其实比农舍还舒服. 我和 Lisa 有足够的活动空间. 再说, 这一切之前 Lisa 是个园丁, 所以她能在这儿安全地种点吃的! 我看见一架直升机在附近盘旋. 不用应付丧尸, 还有办法逃离这鬼地方, 那感觉一定很好. 这幸运的混蛋!"
+UI.json,UI_SurvivorJournal_Story1_Page8,zombie,丧尸,1,"回程路上, 我跑得有点累, 就坐下来读了那本车辆保养的书. 一只丧尸悄悄摸到我身后, 在我身上划了道很深的口子. 还好没被咬. 第14天: 我今天难受极了. 感觉快要吐了. 发烧. 也许过会儿就好了."
+UI.json,UI_SurvivorJournal_Story1_Page9,zombie,丧尸,1,"第15天: 我今天更难受了. 难受得多. Lisa 说我出现了被丧尸感染的症状. 什么鬼. 我明明没被咬. [字迹抖得厉害] 好吧, 我快死了. 我在想死后会不会还有什么. 也许 Lisa 能继续走下去, 熬过这一切."
+UI.json,UI_SurvivorJournal_Story20_Page2,zombie,丧尸,1,"今天我穿了我最喜欢的牛仔裤, 结果被某个混蛋留下的一个爬行丧尸弄破了! 那个爬行的家伙直接撕穿了我的牛仔裤!"
+UI.json,UI_SurvivorJournal_Story21_Page3,zombie,丧尸,1,"第5天:
+我从一个丧尸嘴里救下了一个孩子. 用掉了几发霰弹. 我问他有没有普朗基. 他说没有. 他给了我一些食物, 但我不想要那个. 我只想要一根普朗基."
+UI.json,UI_SurvivorJournal_Story3_Page2,zombie,丧尸,1,"第2天: 我出去搜刮, 感觉街上那些丧尸比之前更多了. 没错, 肯定比昨天多."
+UI.json,UI_SurvivorJournal_Story3_Page5,zombie,丧尸,1,"第9天: 警笛一直响, 吵得我和其他幸存者夜里都睡不着. 我想把警笛关掉, 可我一靠近卡车就会被吃掉. 我操! 我去看了那辆卡车, 那儿有超多丧尸! 比 4天前多太多了! 这下糟了!"
+UI.json,UI_SurvivorJournal_Story3_Page9,zombie,丧尸,2,"第18天: 我看着那家我留下皮卡的旅馆. 警笛还在响, 还在吸引那些丧尸! 而且数量多了一大堆! 该动手了! 他妈的! 我把一切布置好之后, 有几个丧尸发现了我! 我只能跑, 只能躲! 我觉得它们还在找我! 现在是晚上了. 我想它们放弃我了."
+UI.json,UI_SurvivorJournal_Story8,zombie,丧尸,1,"给读到这些的人. 我被咬了, 决定干脆就当一个丧尸. 请就这样让我待着, 别杀我. 这是我最后的请求."
+UI.json,UI_Symbiosis_TraitColdDesc,trait,特性,1,"血液获得耐寒特性. 共5级, 满级几乎完全抵消寒气侵蚀损耗."
+UI.json,UI_TrueMusicJukebox_options_threeDimensionalAudio_tooltip,trait,特性,1,"默认情况下, 此模组不会应用某些模组所使用的 3D 音频多方向特性. 对某些用户来说, 3D 音频过度偏向左耳或右耳, 因此并不理想; 对另一些用户来说, 它则感觉更真实. 如果您想尝试, 请选择此选项以启用它; 当您意识到 3D 音频在僵尸毁灭工程中表现不佳而想恢复时, 必须在再次禁用后跳过当前曲目. 注意: 您的服务器主机有能力强制此模组使用 3D 声音; 如果您的服务器强制使用 3D 音频,"
+UI.json,UI_Upgrade_AutomaticCorePickup_L1,zombie,丧尸,1,步行时自动拾取 1 格范围内尸体上的丧尸核心.
+UI.json,UI_Upgrade_AutomaticCorePickup_L2,zombie,丧尸,1,将自动拾取丧尸核心的范围提升至 1.5 格.
+UI.json,UI_Upgrade_AutomaticCorePickup_L3,zombie,丧尸,1,将自动拾取丧尸核心的范围提升至 2 格.
+UI.json,UI_options_TelekinesisPushTooltip,zombie,丧尸,1,"若你拥有念力特质, 在击退丧尸时你会收到提示."
+UI.json,UI_profdesc_EHRSurgeon,trait,特性,1,"外科专家. 开局拥有大师级急救, 更强的短刃技能, 全面的疾病知识和手术刀大师特性."
+UI.json,UI_trait_BenzoAddictdesc,trait,特性,2,对苯二氮卓类药物产生依赖。<br>停药后第3天出现中度戒断，第6天严重，第10天轻度。<br>每3天服用一次苯二氮卓类药物，可以在没有戒断反应的情况下失去此特性。<br>18-20天不使用苯二氮卓类药物（阿普唑仑）后会失去此特性。<br>-饥饿、+口渴、+疲劳、-耐力、+恐慌、+压力。
+UI.json,UI_trait_CelerityDesc,zombie,丧尸,1,超凡的速度与反应.<br>更快的战斗与恢复动作.<br>更快的移动与计时动作.<br>有几率闪避丧尸攻击.<br>眼疾手快
+UI.json,UI_trait_CokeHeaddesc,trait,特性,2,对可卡因成瘾。<br>停药后第1天出现中度戒断，第5天严重，第10天轻度。<br>每5天使用一次可卡因，可以在没有2级戒断反应的情况下失去此特性。<br>18-20天不使用可卡因后会失去此特性。<br>+饥饿、+口渴、+疲劳、-耐力、+压力、+头部疼痛。
+UI.json,UI_trait_IndefatigableDesc,zombie,丧尸,1,"你极其难以被杀死.<br>生命垂危或1.5格范围内围拢四个僵尸时, 会恢复你的生命值和耐力, 消除疲劳, 并击倒2.5格范围内的僵尸. 在接下来两分钟的现实中, 疼痛和伤口带来的移动惩罚会被压制.<br>这不会愈合伤口, 也不能治愈丧尸化."
+UI.json,UI_trait_MDMAAddictdesc,trait,特性,2,对MDMA情有独钟。<br>停药后第3天出现中度戒断，第6天严重，第10天轻度。<br>每5天使用一次MDMA，可以在没有2级戒断反应的情况下失去此特性。<br>18-20天不使用MDMA后会失去此特性。<br>-饥饿、+口渴、+疲劳、-耐力、+压力、+头部疼痛。
+UI.json,UI_trait_MethHeaddesc,trait,特性,2,对冰毒成瘾。<br>停药后第1天出现中度戒断，第5天严重，第10天轻度。<br>每5天使用一次冰毒，可以在没有2级戒断反应的情况下失去此特性。<br>18-20天不使用冰毒后会失去此特性。<br>+饥饿、+口渴、+疲劳、-耐力、+压力、+头部疼痛。
+UI.json,UI_trait_OhMudaDesc,trait,特性,1,"[这是《JOJO》的梗吗?!!] ~ 稀有的彩蛋特性！对僵尸按\""Z\""键释放7页的木大！<LINE><CENTRE> | (赋予特殊徒手能力. 15 秒冷却时间) | </CENTER>"
+UI.json,UI_trait_OhTimelessDesc,zombie,丧尸,1,"[砸瓦鲁多!] ~ 冻结! 在双持攻击动画期间, 你前方的丧尸将被暂时冻结在原地 <LINE><CENTRE> | (赋予特殊被动能力. 在双持攻击动画时触发) | </CENTER>"
+UI.json,UI_trait_OnePunchDesc,zombie,丧尸,2,一拳下去. 万物皆灭.<br>一次徒手攻击即可摧毁门、树木、丧尸和丧尸群.
+UI.json,UI_trait_OpioidAddictdesc,trait,特性,2,对阿片类药物产生依赖。<br>停药后第1天出现中度戒断，第5天严重，第10天轻度。<br>每5天使用一次阿片类药物，可以在没有2级戒断反应的情况下失去此特性。<br>18-20天不使用阿片类药物后会失去此特性。<br>+疲劳、-耐力、+压力、+头部疼痛。
+UI.json,UI_trait_ParanoidUserdesc,trait,特性,1,药效持续期间会一直恐慌。<br>无法失去此特性。
+UI.json,UI_trait_PeacefulDesc,zombie,丧尸,1,"每一次击杀丧尸都会带来一阵不安, 让你更不快乐, 压力更大. <br>万一他们还活着, 只是被困在自己的脑海里呢?"
+UI.json,UI_trait_PotHeaddesc,trait,特性,1,热爱大麻，但体能等级较低。<br>18-20天不使用大麻后会失去此特性。
+UI.json,UI_trait_SteroidAddictdesc,trait,特性,1,对合成代谢类固醇成瘾。<br>停药后第1天出现中度戒断，第5天严重，第10天轻度。<br>18-20天不使用类固醇后会失去此特性。<br>药效期间+耐力，药效消退后-耐力。
+UI.json,UI_trait_SusceptibleDesc,trait,特性,1,"当暴露图标激活时, 更容易受到空气传播感染 (旧版特性; 可选)."
+UI.json,UI_trait_TelekinesisDesc,zombie,丧尸,1,被动地用念力护盾推开丧尸.<br>呐喊以释放毁灭性的念力冲击波.<br>消耗耐力; 过度疲劳时会失效.
+UI.json,UI_trait_footballplayerdesc,zombie,丧尸,3,在奔跑或冲刺撞向丧尸时降低绊倒几率.<br>提高在奔跑或冲刺撞向丧尸时击倒丧尸的几率.<br>移除所有与服装相关的不适.
+UI.json,UI_trait_moredesc_chanceofbeingspottedbyazombie,zombie,丧尸,1,%1%% 被丧尸发现的几率
+UI.json,UI_trait_moredesc_chanceofnotbeinginjuredbyzombies,zombie,丧尸,1,%1%% 几率不被丧尸所伤
+UI.json,UI_trait_moredesc_chancetotripfromlunge,zombie,丧尸,1,%1%% 几率在被扑击的丧尸攻击时绊倒
+UI.json,UI_trait_moredesc_chancetotripvaultingfence,zombie,丧尸,1,%1%% 几率在奔跑/冲刺翻越矮栅栏或被扑击的丧尸攻击时绊倒
+UI.json,UI_trait_moredesc_decreasedchanceoffallwhenbumping,zombie,丧尸,1,撞到丧尸或幸存者时更不容易摔倒
+UI.json,UI_trait_moredesc_decreasedchancetotripfromlunge,zombie,丧尸,1,被扑击的丧尸攻击时更不容易绊倒
+UI.json,UI_trait_moredesc_doesntpanicfromzombiereanimating,zombie,丧尸,1,不会因丧尸复活而恐慌
+UI.json,UI_trait_moredesc_increasedchanceoffallwhenbumping,zombie,丧尸,1,撞到丧尸或幸存者时摔倒的几率略有提高
+UI.json,UI_trait_moredesc_zombiesbehindvisibleearlier,zombie,丧尸,1,从背后接近的丧尸会提前很多被发现
+UI.json,UI_trait_moredesc_zombiesbehindvisiblelater,zombie,丧尸,1,从背后接近的丧尸会更晚被发现
+UI.json,UI_trait_moredesc_zombificationspeed,zombie,丧尸,1,%1%% 丧尸化速度

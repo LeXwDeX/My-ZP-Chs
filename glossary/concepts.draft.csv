@@ -1,0 +1,11 @@
+concept_id,english,preferred_zh,pos,domain,scope,status,definition,notes
+unhappy,Unhappy / Unhappiness,忧郁,adj,Moodle,global,draft,游戏内负面情绪,与 depression 分开；待用户确认
+depression,Depression,抑郁,n,Medical,global,draft,医学/心理状态,抗抑郁药保持
+zombie,Zombie,僵尸,n,Entity,global,draft,游戏中的僵尸,不再使用「丧尸」
+backpack,Backpack,背包,n,Item,global,draft,角色背负容器,与 container 区分
+container,Container,容器,n,UI,global,draft,泛指储物容器,与 backpack 区分
+skill,Skill,技能,n,UI,global,draft,角色技能,与 trait 区分
+trait,Trait,特质,n,UI,global,draft,角色特质,与 skill 区分
+infection,Infection,感染,n,Medical,global,draft,伤口/疾病感染,与 poison 等区分
+bandage,Bandage,绷带,n,Item,global,draft,医疗用品,保持物品名
+antibiotics,Antibiotics,抗生素,n,Item,global,draft,医疗物品,保持物品名

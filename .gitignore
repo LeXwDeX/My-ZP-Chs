@@ -1,0 +1,22 @@
+# 本地大型资产：保留在工作区，不入 Git
+mods/
+sources/
+
+# 本地备份和临时文件
+AGENTS.md.bak-*
+*.bak-*
+*.tmp-*
+*.tmp
+*.zip
+*.tar.gz
+*.tar.zst
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# 操作系统/编辑器
+.DS_Store
+Thumbs.db
+*.swp
