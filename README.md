@@ -20,6 +20,7 @@ ServerCN/
   SOURCES.md      官方文档、Wiki、开发文档、接口 URL 与来源规则
   TESTING.md      构建、客户端、服务端验证矩阵
   ASSETS.md       大型资产与 Git 边界说明
+  ROBUSTNESS.md   公共鲁棒性层的吸收模式、API、性能不变量
   TASKS.md        分阶段任务、输入输出、验收标准、当前状态
   INVENTORY.md    来源包/字体/原型/术语表/报告的详细盘点
   README.md       本文件

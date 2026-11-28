@@ -167,6 +167,8 @@ def main() -> int:
         "42/media/lua/shared",
         "42/media/lua/shared/Translate",
         "42/media/lua/shared/Translate/CN",
+        "42/media/lua/shared/ServerCN",
+        "42/media/lua/shared/ServerCN/Robust",
     }
     if set(dirs) != expected_dirs:
         unexpected = [
@@ -186,6 +188,10 @@ def main() -> int:
         and os.path.basename(p) not in {"README.md", "mod.info"}
         and "/Translate/CN/" not in p.replace(os.sep, "/")
         and "/media/fonts/" not in p.replace(os.sep, "/")
+        and not (
+            p.endswith(".lua")
+            and os.path.relpath(p, MOD).startswith("42/media/lua/shared/ServerCN/Robust/")
+        )
     ]
     if extra_files:
         fail(f"unexpected non-text files: {extra_files}")
