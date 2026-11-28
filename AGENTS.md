@@ -371,6 +371,16 @@ cd /home/suntao/projects/ServerCN
 
 ## 9. Pi / 子代理的文件边界
 
+### 9.1 代码必须由 Pi Agent 实施
+
+- 所有代码改动（`build/`、`mods/**/*.lua`、`tests/`、新增 Python/Lua 脚本）必须交给 Pi Agent 生成或修改。
+- Hermes 只负责需求、审阅、独立验证、Git 提交和结果报告；**不得用 `patch`/`write_file` 直接改代码文件**。
+- 发现 Pi 产出有缺陷时，写修正 prompt 让 Pi 修；不要 Hermes 自己上手改。
+- 纯文档、CSV 术语数据、prompt 文件和 Git 元数据可由 Hermes 直接处理；无法判断时按代码处理。
+- Pi 完成后必须由 Hermes 重跑验证；Pi 的自述不能作为完成证据。
+
+### 9.2 文件边界
+
 默认允许：
 
 - 读取项目内任何文件。
@@ -530,6 +540,79 @@ MOD/翻译更新后，最容易造成 LongTick 的不是内容多少，而是**�
 - `--strict` 发现 `%d`/`%s`/`%f` 或非法 token 时返回非 0。
 - 当前原型里仍存在历史 `%d`/`%s`，在最终构建前必须清零或有明确 white-list；不能把当前 prototype 当成最终通过。
 - 测试报告必须贴出审计命令和结果，不能只说“检查过了”。
+
+## 15. 鲁棒性层（公共、抽象、独立）
+
+### 15.1 定位
+
+鲁棒性层不是翻译数据的一部分，也不是某个具体 MOD 的补丁集合。它是 **ServerCN 及后续 MOD 共用的公共运行时基础**，决定本 MOD 的性能、稳定性和实际效果。
+
+- **公共**：对外暴露稳定 API，任何本项目 MOD 都可以使用。
+- **抽象**：只处理“如何安全调用、如何只安装一次、如何缓存/限流、如何记录诊断”等通用问题，不包含任何具体 MOD 的业务逻辑。
+- **独立**：不 `require` 其他 MOD，不依赖 CatLang/B42Trans/Codex 的全局变量；只依赖 PZ 基础 API，并全部做特性检测。
+- **可降级**：任何外部 API 缺失或行为变化时，层本身不报错、不阻断游戏，回退到原版行为并只记录一次诊断。
+- **性能优先**：热路径零全表扫描、零逐帧日志、零重复 `require`、零重复 hook；缓存和限流是默认能力。
+
+### 15.2 吸收来源（只吸收模式，不复制代码）
+
+从以下 MOD 中提取可复用的鲁棒性模式，重写为本项目自己的实现：
+
+| 来源 | 吸收的模式 |
+|---|---|
+| `Codex_XFDynamicRecordGuard` | API 特性检测、安装一次、失败回退原版、一次性迁移、避免每帧判断 |
+| `PinyinSafeCompat` | `pcall(require)`、`warnOnce`、弱表缓存、包装函数去重、热路径不重复解析 |
+| `InventoryTransferPerformance` | `loaded` 幂等守卫、fail-open、刷新合并、统计计数、避免逐帧重活 |
+| `CatLangVersion_Flx` | 动态读取 `mod.info` 版本、`pcall`、日志只用 ASCII |
+| `MapStreets_Flx` / `ISUsersList_Flx` | 原始函数保存、`pcall` 包裹、缺失 API 时禁用而非崩溃、一次性日志 |
+| `SuQingRecipeInputGuard` | 启动时一次性校验、失败明确报告、不修改原始数据 |
+
+**禁止**直接复制原 MOD 文件、全局名、业务逻辑或版权代码；只重写模式，并使用本项目命名空间。
+
+### 15.3 模块与职责
+
+代码位于：
+
+```text
+mods/ServerCN/42/media/lua/shared/ServerCN/Robust/
+  Core.lua      命名空间、版本、配置、状态
+  Log.lua       一次性/限流日志，ASCII 安全
+  Safe.lua      pcall 包装、安全 require、特性检测
+  Hooks.lua     hook/函数包装的幂等安装与失败隔离
+  Cache.lua     弱表缓存、memo、失效
+  Throttle.lua  时间/事件限流，禁止隐式 OnTick 轮询
+  Text.lua      占位符/格式串安全处理
+  Diag.lua      一次性诊断、统计快照
+  init.lua      只装配，不执行重活
+```
+
+公开命名空间：`ServerCN.Robust`。模块可以单独 `require`；`init.lua` 只负责加载和装配，不在加载时注册事件或扫描数据。
+
+### 15.4 架构不变量
+
+1. 加载阶段只建表、建缓存；不注册 `OnTick`、不扫描物品/玩家/翻译表。
+2. 所有外部 API 调用必须经过特性检测或 `Safe`；缺失时 fail-open。
+3. 所有 hook/包装安装必须幂等：同一 `key` 只能安装一次。
+4. 热路径不得 `print`；错误日志必须 `warnOnce`/限流，且只用 ASCII。
+5. 缓存必须可失效、可观测；不得无限增长。
+6. 不修改原函数以外的全局状态；包装必须保留原函数返回值。
+7. 任何异常不得穿透到游戏循环；但必须留下一次性诊断，不能 `pcall` 后静默吞掉。
+8. 不引入 Lua 5.2+ 语法；适配 PZ 42.22 的 Kahlua/Lua 5.1 环境。
+9. 不依赖任何第三方 MOD；不得在层内 `require` 来源包。
+10. 新增 API 必须先写入本节，再让 Pi 实现。
+
+### 15.5 验收
+
+- `luac -p` 全部通过。
+- `tests/robustness_spec.lua` 用 `lua5.1` 通过，覆盖：safe 失败隔离、warnOnce、hook 去重、wrap 返回值、memo 缓存、throttle、text token 保护。
+- 静态检查无 `OnTick`、无加载期 `print`、无来源 MOD 名/全局名。
+- `build/verify_servercn.py` 允许这组 Lua 文件，不把框架误报为额外文件。
+- 客户端/服务端行为不变；框架未启用具体业务 hook 时，不产生额外日志或 tick 负担。
+
+### 15.6 实施约束
+
+- 代码必须由 Pi Agent 编写；Hermes 只审阅、运行验证、提交。
+- 每次改动只扩展一个模块或一个不变量，保持可回滚。
+- 任何性能/效果回退都停止后续扩展，先修层本身。
 
 ## 附录 A：架构设计全文
 
