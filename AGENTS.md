@@ -322,7 +322,10 @@ cd /home/suntao/projects/ServerCN
 # 2) 全量构建（会写 mods/ServerCN/42/media/lua/shared/Translate/CN）
 /home/suntao/.venvs/cn-merge/bin/python build/build_servercn.py
 
-# 3) 校验
+# 3) 占位符/LongTick 审计（--strict 有可疑 token 即失败）
+/home/suntao/.venvs/cn-merge/bin/python build/check_placeholders.py --strict
+
+# 4) 校验
 /home/suntao/.venvs/cn-merge/bin/python build/verify_servercn.py
 ```
 
@@ -482,6 +485,51 @@ cd /home/suntao/projects/ServerCN
 ### 13.3 正式服门
 
 只有 T0–T5 通过、术语表关键概念 `approved`、锁定表确认、回滚点就绪，并且用户明确批准停服/重启/部署，才允许进入 T6。部署后必须核对启动日志、RCON、客户端进服和存档状态。
+
+## 14. LongTick 与占位符防护（硬规则）
+
+### 14.1 已知坑
+
+MOD/翻译更新后，最容易造成 LongTick 的不是内容多少，而是**运行时每帧/每次 UI 绘制都失败**：
+
+- 翻译占位符写错：游戏要求 `%1`–`%9`，译文里却是 `%d`、`%s`、`%f`，界面会显示符号并每帧写 console 错误。
+- MOD 更新后 key/参数数量变化：旧译文的占位符数量与新代码不匹配，`string.format`/`getText` 反复失败。
+- Lua 在 `OnTick`/`OnPlayerUpdate`/UI 绘制里反复 `require` 失败、nil 访问、抛异常或重复写日志。
+- 每帧遍历大表、重复 `getText`、重复字符串拼接、反复重建 UI。
+- 一个错误只发生一次不致命；**每帧重复发生**才会把 tick 拖长。
+
+### 14.2 强制规则
+
+1. **构建期校验占位符**：所有输出 value 必须通过与源值对照的占位符检查；`%d`/`%s`/`%f` 默认视为错误，除非有明确 white-list 和原因。
+2. **不允许运行时翻译/格式化兜底**：ServerCN 只输出静态 JSON；不得在 Lua 运行时做全表替换或每帧查词典。
+3. **不允许每帧日志**：任何新 Lua/Java 代码不得在 tick/绘制循环里重复打印同一错误；错误必须 fail-fast 或一次性限流。
+4. **事件驱动**：新增代码优先用事件/缓存；禁止每帧扫描全部物品、容器、玩家或翻译表。
+5. **MOD 更新后重新对表**：任何目标 MOD 更新后，必须重跑 key/占位符差异扫描，不能假设旧译文仍然匹配。
+6. **格式化字符串不可动态拼接**：不得用未校验的译文值作为 `string.format` 的格式串；需要格式化时使用固定格式串 + 参数。
+7. **构建失败即失败**：占位符不匹配、禁用 token、源/输出 key 不一致时必须让构建失败，不允许静默跳过或把错误降级为 warning。
+8. **LongTick 证据**：客户端/服务端验收必须检查 `console.txt`/`server-console.txt` 是否出现重复错误；仅看“能启动”不算通过。
+
+### 14.3 具体防护点
+
+- 译文 token 只允许 PZ 支持的 `%1`–`%9`、`%%`，以及明确登记的其他 token。
+- `<RGB:...>`、`<LINE>`、`<br>` 等标签必须原样保留；不得被术语替换破坏。
+- 术语替换后再次扫描 `%d`/`%s`，防止变体替换把格式串改坏。
+- 术语表/构建脚本中的异常必须立即失败；不得 `try/except: pass` 后继续生成。
+- 新增 Lua 代码必须给出 tick 预算：正常帧不产生持续日志、不遍历全表、不重复创建对象。
+- 目标 MOD 更新后检查：key 是否存在、参数个数是否变化、占位符类型是否变化、译文是否仍匹配。
+- 任何 LongTick 复现必须记录：场景、MOD 版本、日志频率、tick/帧时间、触发 key 或代码路径。
+
+### 14.4 占位符审计
+
+构建/校验必须包含：
+
+```bash
+/home/suntao/.venvs/cn-merge/bin/python build/check_placeholders.py --strict
+```
+
+- `--strict` 发现 `%d`/`%s`/`%f` 或非法 token 时返回非 0。
+- 当前原型里仍存在历史 `%d`/`%s`，在最终构建前必须清零或有明确 white-list；不能把当前 prototype 当成最终通过。
+- 测试报告必须贴出审计命令和结果，不能只说“检查过了”。
 
 ## 附录 A：架构设计全文
 

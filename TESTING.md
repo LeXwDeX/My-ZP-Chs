@@ -38,6 +38,7 @@ cd /home/suntao/projects/ServerCN
 - 无重复 key，key 排序，UTF-8 无 BOM，末尾换行
 - 不包含 `$schema`、`_comment`、`___note_to_translators`、`_*_comment_N`
 - 不出现 `%d`/`%s` 丢失或新增；`%1`–`%9` 数量与源值一致
+- `build/check_placeholders.py --strict` 通过；可疑 token 必须清零或有明确 white-list
 - 不含传统中文专用字形；`zhconv` 二次转换幂等
 - 输出目录不含来源名泄漏
 - 字体目录存在，`fonts.txt` 可解析；缺失基础字体有明确结论

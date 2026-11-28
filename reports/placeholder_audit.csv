@@ -1,0 +1,1331 @@
+file,key,bad_tokens,count,value_sample
+ContextMenu.json,ContextMenu_AHS_CUTreatmentMode,%s,1,CU 治疗: %s
+ContextMenu.json,ContextMenu_AHS_KitActionWithItem,%s,2,%s (%s)
+ContextMenu.json,ContextMenu_CSR_PowerBarChargerEntry,%d,3,"插线板位于 (%d, %d) －%d 格电缆"
+ContextMenu.json,ContextMenu_ICLPropaneRemaining,%d,1,丙烷: %d%%
+ContextMenu.json,ContextMenu_SowingGrassSeedsRequirement,%d,1,播种草籽需要%d粒草籽
+ContextMenu_EN.json,ContextMenu_AHS_KitActionWithItem,%s,2,%s (%s)
+DynamicRadio.json,AEBS_MassiveFallout_3,%s,1,<嘶嘶> 避免户外暴露. 危险持续时间大约为 %s 小时. 
+IG_UI.json,IGUI_3DP_CoolingDown,%s,1,冷却中 - %s小时后可用
+IG_UI.json,IGUI_3DP_Filter_TierValue,%s,1,等级 %s
+IG_UI.json,IGUI_3DP_Msg_RepairCondition,%s,1,只能在耐久度低于 %s%% 时修理.
+IG_UI.json,IGUI_3DP_Msg_RepairSkill,%s,1,需要电工等级 %s.
+IG_UI.json,IGUI_3DP_Tooltip_BlueprintRequired,%s,1,需要蓝图 (%s)
+IG_UI.json,IGUI_3DP_Tooltip_BlueprintRequiredMulti,%s,1,需要蓝图 (%s)
+IG_UI.json,IGUI_3DP_Tooltip_CoolingDown,%s,1,冷却中 (%s小时后可用)
+IG_UI.json,IGUI_3DP_Tooltip_TierRequired,%s,1,需要技术等级 %s
+IG_UI.json,IGUI_AHS_Item_KitUsesRemaining,%d,2,剩余使用次数: %d/%d
+IG_UI.json,IGUI_AHS_Warn_OverloadPost,%s,1,"我长时间负重过度, 导致骨折了 (%s)."
+IG_UI.json,IGUI_AirdropRadio_Distance,%d,1,你距离空投区 %d 个区格 (cell).
+IG_UI.json,IGUI_AirdropRadio_Schedule_Time_1,%s,1,下次投放将在%s后.
+IG_UI.json,IGUI_AirdropRadio_Schedule_Time_2,%s,1,预计下次空投在%s后.
+IG_UI.json,IGUI_AirdropRadio_Schedule_Time_3,%s,1,货物将在%s后到达.
+IG_UI.json,IGUI_AirdropRadio_Schedule_Time_4,%s,1,预计送达时间: %s.
+IG_UI.json,IGUI_AirdropRadio_Schedule_Time_5,%s,1,下次空投计划在%s后.
+IG_UI.json,IGUI_BookTracker_UI_confirmHotkeyBody,%s,1,你确定要将 %s 键分配为打开菜单的按键吗?
+IG_UI.json,IGUI_CO_MenuDisableSatellite,%s,2,禁用周边感染点: %s / %s
+IG_UI.json,IGUI_CO_MenuEnableSatellite,%s,2,启用周边感染点: %s / %s
+IG_UI.json,IGUI_CO_MenuSatelliteQuotaReached,%s,1,已达上限 %s
+IG_UI.json,IGUI_CSR_EVConvertSkill,%d,2,需要机械 %d 和电工 %d.
+IG_UI.json,IGUI_CSR_FilterCategories,%s,1,分类: %s
+IG_UI.json,IGUI_CSR_OutfitSets_DeletePrompt,%s,1,"删除服装 ""%s""?"
+IG_UI.json,IGUI_CSR_OutfitSets_MissingN,%d,1,缺少 %d 件服装物品.
+IG_UI.json,IGUI_CodexNnC_RecoveryValue,%d,1,%d / 2592–2879
+IG_UI.json,IGUI_CodexNnC_WithdrawalNext,%s,2,下一阶段 %s · 约 %s
+IG_UI.json,IGUI_CodexNnC_WithdrawalProgress,%s,3,%s · %s · 恢复 %s
+IG_UI.json,IGUI_CombatStims_MinRemaining,%d,1,游戏时间剩余 %d 分钟
+IG_UI.json,IGUI_ComputerMod_SP_Board_Secret_1,%s,1,"公共镜像站纷纷失效, 但位于 %s 的旧档案库仍有回应. 趁它还在线, 把需要的东西保存下来."
+IG_UI.json,IGUI_ComputerMod_SP_Board_Secret_2,%s,1,"有人在无线电里提到了 %s. 看起来已经荒废, 但下载还能用."
+IG_UI.json,IGUI_ComputerMod_SP_Board_Secret_3,%s,1,"如果你在找那些缺失的手册, 趁中继站断线前试试 %s."
+IG_UI.json,IGUI_ComputerMod_SP_Board_Secret_4,%s,1,%s 的留言板还能连上. 别浪费带宽把所有东西都下载下来.
+IG_UI.json,IGUI_ComputerMod_SP_Board_Secret_5,%s,1,"我在 %s 找到了有用的扫描件. 把地址写在这里, 以防我再也连不上网."
+IG_UI.json,IGUI_ComputerMod_UI_Press_s_when_the_marker_crosses_the_green_window,%s,1,当标记经过绿色区间时按下 %s.
+IG_UI.json,IGUI_CovoBR_Capturas,%d,2,捕获了 %d 只蟹和 %d 只龙虾!
+IG_UI.json,IGUI_GGS_GLSelectedMessage,%s,1,GL -> %s
+IG_UI.json,IGUI_GGS_GLStatusEmpty,%s,1,GL: 空膛室: %s
+IG_UI.json,IGUI_GGS_GLStatusLoaded,%s,2,"GL: 已装填
+%s
+膛室: %s"
+IG_UI.json,IGUI_HGR_CLEAN_SUCCESS_FMT,%d,2,清洁成功: +%d%% (上限 %d%%)
+IG_UI.json,IGUI_HGR_ERR_TOO_CLEAN_FMT,%d %s,2,%s过于干净 (上限 %d%%)
+IG_UI.json,IGUI_HGR_TIP_CLEAN_KIT_FMT,%d,2,使用清洁套装: \n成功率: 保证\n提升: +%d%%\n最大: %d%%
+IG_UI.json,IGUI_HGR_TIP_CLEAN_TCS_FMT,%d,3,使用工具+布+溶剂: \n成功率: %d%%\n提升: +%d%%\n最大: %d%%
+IG_UI.json,IGUI_HGR_TIP_CLEAN_TC_FMT,%d,3,使用工具+布: \n成功率: %d%%\n提升: +%d%%\n最大: %d%%
+IG_UI.json,IGUI_HGR_TIP_DESTROY_FMT,%d,1,销毁可获得约%d个废金属
+IG_UI.json,IGUI_HGR_TIP_REASM_USE_SCREW_FMT,%d,1,使用螺丝刀: \n最大惩罚: %d%%
+IG_UI.json,IGUI_HGR_TIP_REPAIR_KIT_FMT,%d,1,使用修理套装: \n成功率: 保证\n提升: +%d%%
+IG_UI.json,IGUI_HGR_TIP_REPAIR_SCREW_FMT,%d,2,使用螺丝刀: \n成功率: %d%%\n提升: +%d%%
+IG_UI.json,IGUI_HMR_NeedScrapCount,%d,1,至少需要 %d 个废料
+IG_UI.json,IGUI_HMR_RepairBladeScrap,%d,1,用 %dx 废金属修理刀刃
+IG_UI.json,IGUI_HMR_RepairBladeScrapTool,%d %s,2,用 %dx 废料和 %s 修理刀刃
+IG_UI.json,IGUI_HMR_Req_ScrapMetal,%d,1,"需要: 
+- %dx 废金属"
+IG_UI.json,IGUI_HMR_Req_ScrapTool,%d %s,2,"需要: 
+- %s
+- %dx 废金属"
+IG_UI.json,IGUI_Inspect_AmmoBox_Count,%s,1,盒内大约有 %s 发子弹.
+IG_UI.json,IGUI_Inspect_AmmoBox_Description,%s,1,适用于兼容枪械的 %s 口径弹药盒.
+IG_UI.json,IGUI_Inspect_AmmoCarton_Count,%s,1,大约包含 %s 盒.
+IG_UI.json,IGUI_Inspect_AmmoCarton_Description,%s,1,内含多盒 %s 口径弹药的大包装箱.
+IG_UI.json,IGUI_Inspect_Ammo_Description_Caliber,%s,1,口径: %s.
+IG_UI.json,IGUI_Inspect_Ammo_Description_Count,%s,1,盒内大约有 %s 发子弹.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_AccuracyMult,%s,1,精度修正: %s 倍.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_Caliber,%s,1,口径: %s.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_DamageMult,%s,1,伤害修正: %s 倍.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_Grain,%s,1,弹头重量: %s 格令.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_NoiseMult,%s,1,噪音修正: %s 倍.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_Penetration,%s,1,穿透等级: %s.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_ProjectileType,%s,1,弹头类型: %s.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_RangeMult,%s,1,射程修正: %s 倍.
+IG_UI.json,IGUI_Inspect_Ammo_Stat_RecoilMult,%s,1,后坐力修正: %s 倍.
+IG_UI.json,IGUI_Inspect_Book_Description_Pages,%s,1,大约包含 %s 页.
+IG_UI.json,IGUI_Inspect_Book_Description_PagesLeft,%s,2,大约包含 %s 页; 约有 %s 页未读.
+IG_UI.json,IGUI_Inspect_Book_Description_Skill,%s,1,相关技能: %s.
+IG_UI.json,IGUI_Inspect_Clothing_Description_Bite,%s,1,咬伤防御约 %s.
+IG_UI.json,IGUI_Inspect_Clothing_Description_Insulation,%s,1,提供约 %s 的寒冷隔热.
+IG_UI.json,IGUI_Inspect_Clothing_Description_Layer,%s,1,设计为穿在身体上的 %s 层.
+IG_UI.json,IGUI_Inspect_Clothing_Description_RunSpeed,%s,1,奔跑速度修正: %s.
+IG_UI.json,IGUI_Inspect_Clothing_Description_Scratch,%s,1,抓伤防御约 %s.
+IG_UI.json,IGUI_Inspect_Clothing_Description_WaterRes,%s,1,防水性约 %s%%.
+IG_UI.json,IGUI_Inspect_Clothing_Description_WindRes,%s,1,防风性约 %s%%.
+IG_UI.json,IGUI_Inspect_Clothing_Stat_Bite,%s,1,咬伤防护: %s%%.
+IG_UI.json,IGUI_Inspect_Clothing_Stat_Insulation,%s,1,提供约 %s 的热绝缘.
+IG_UI.json,IGUI_Inspect_Clothing_Stat_RunSpeed,%s,1,奔跑速度修正: %s.
+IG_UI.json,IGUI_Inspect_Clothing_Stat_Scratch,%s,1,抓伤防护: %s%%.
+IG_UI.json,IGUI_Inspect_Clothing_Stat_WaterRes,%s,1,提供约 %s%% 的防水性.
+IG_UI.json,IGUI_Inspect_Clothing_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Clothing_Stat_WindRes,%s,1,阻挡约 %s%% 的风.
+IG_UI.json,IGUI_Inspect_CorpsePart_Base_Line1,%s,1,来自 %s 的动物部位.
+IG_UI.json,IGUI_Inspect_Corpse_Base_Line1,%s,1,"%s 的尸体, 最近死亡."
+IG_UI.json,IGUI_Inspect_Corpse_DeadAnimal_Base,%s,1,"%s 的尸体, 最近死亡."
+IG_UI.json,IGUI_Inspect_Elec_Battery_Uses,%s,1,大约剩余 %s 次充电循环.
+IG_UI.json,IGUI_Inspect_Elec_Ent_Uses,%s,1,大约还能使用 %s 次才会磨损.
+IG_UI.json,IGUI_Inspect_Elec_Generator_Uses,%s,1,大约使用 %s 次或运行一段时间后需要补充燃料.
+IG_UI.json,IGUI_Inspect_Elec_LightBulb_Uses,%s,1,大约还能开关 %s 次才会烧坏.
+IG_UI.json,IGUI_Inspect_Elec_Radio_Uses,%s,1,在电力充足的情况下大约可运行 %s 小时.
+IG_UI.json,IGUI_Inspect_Elec_Tool_Uses,%s,1,大约还能使用 %s 次.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_AudioGain,%s,1,音频增益: %s 分贝.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_BatteryDrainRate,%s,1,电池消耗速率: %s 单位/小时.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_BeamDistance,%s,1,有效光束距离: %s 米.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_ChannelCount,%s,1,支持的频道: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_Condition,%s,1,运行状况: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_FrequencySupport,%s,1,支持的频率范围: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_HeatOutput,%s,1,热量输出: %s 摄氏度.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_Lumens,%s,1,光输出当量: %s 流明.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_MemoryCapacity,%s,1,内存容量: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_NoiseFilter,%s,1,噪声过滤等级: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_PowerConsumption,%s,1,功耗: %s 瓦.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_PowerOutput,%s,1,输出功率: %s 瓦.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_RiskRating,%s,1,操作风险等级: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_SignalClarity,%s,1,信号清晰度等级: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_SignalRange,%s,1,信号范围: %s 米.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_UsesLeft,%s,1,大约剩余次数: %s.
+IG_UI.json,IGUI_Inspect_Electronics_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Equip_Backpack_Capacity,%s,1,提供大约 %s 单位的存储容量.
+IG_UI.json,IGUI_Inspect_Equip_Backpack_WR,%s,1,携带时提供约 %s 的重量减轻.
+IG_UI.json,IGUI_Inspect_Equip_Camping_Uses,%s,1,大约还能使用 %s 次才会磨损.
+IG_UI.json,IGUI_Inspect_Equip_Container_Capacity,%s,1,提供大约 %s 单位的内部存储空间.
+IG_UI.json,IGUI_Inspect_Equip_Paint_Uses,%s,1,大约可使用 %s 次才会用完.
+IG_UI.json,IGUI_Inspect_Equip_Toolbox_Capacity,%s,1,可携带大约 %s 单位的工具和设备.
+IG_UI.json,IGUI_Inspect_Equipment_Stat_Capacity,%s,1,存储容量: %s 单位.
+IG_UI.json,IGUI_Inspect_Equipment_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Equipment_Stat_Liters,%s,1,液体容量: %s 升.
+IG_UI.json,IGUI_Inspect_Equipment_Stat_UsesLeft,%s,1,剩余次数: %s.
+IG_UI.json,IGUI_Inspect_Equipment_Stat_WaterCapacity,%s,1,水容量: %s 单位.
+IG_UI.json,IGUI_Inspect_Equipment_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Explosive_Description_Damage,%s,1,预估爆炸伤害: %s.
+IG_UI.json,IGUI_Inspect_Explosive_Description_Noise,%s,1,引爆噪音半径: %s.
+IG_UI.json,IGUI_Inspect_Explosive_Description_Range,%s,1,有效爆炸半径: %s.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Capacity,%s,1,容量: %s 单位.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Energy,%s,1,能量水平: %s.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Fluid,%s,1,流体容量: %s 单位.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Integrity,%s,1,结构完整性: %s%%.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Radiation,%s,1,辐射水平: %s.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Signal,%s,1,信号强度: %s.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Temperature,%s,1,温度: %s 摄氏度.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Uses,%s,1,剩余次数: %s.
+IG_UI.json,IGUI_Inspect_Fallback_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Firearm_Description_Accuracy,%s,1,整体精度修正: %s.
+IG_UI.json,IGUI_Inspect_Firearm_Description_Base,%s,1,使用 %s 弹药的枪械.
+IG_UI.json,IGUI_Inspect_Firearm_Description_Condition,%s,1,当前状况: %s.
+IG_UI.json,IGUI_Inspect_Firearm_Description_Crit,%s,1,预估暴击几率: %s.
+IG_UI.json,IGUI_Inspect_Firearm_Description_Damage,%s,1,近似伤害: %s.
+IG_UI.json,IGUI_Inspect_Firearm_Description_Noise,%s,1,射击在约 %s 格半径内产生噪音.
+IG_UI.json,IGUI_Inspect_Firearm_Description_Range,%s,1,有效射程: %s.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Accuracy,%s,1,提供 %s 的精度评级.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Aim,%s,1,瞄准大约需要 %s 秒.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Damage,%s,1,造成约 %s 伤害.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_FireMode,%s,1,支持 %s 射击模式.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Magazine,%s,1,每个弹匣最多可装填 %s 发子弹.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Noise,%s,1,产生 %s 的噪音水平.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Range,%s,1,有效射程约为 %s 米.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Recoil,%s,1,产生 %s 的后坐力强度.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Reload,%s,1,装填大约需要 %s 秒.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Spread,%s,1,子弹散布值为 %s.
+IG_UI.json,IGUI_Inspect_Firearm_Stat_Weight,%s,1,重量约为 %s 单位.
+IG_UI.json,IGUI_Inspect_Fluid_Description_Capacity,%s,1,最多可容纳大约 %s 单位的液体.
+IG_UI.json,IGUI_Inspect_Fluid_Description_Uses,%s,1,大约还能使用 %s 次才会耗尽.
+IG_UI.json,IGUI_Inspect_Fluid_Stat_Capacity,%s,1,大约可容纳 %s 单位的液体.
+IG_UI.json,IGUI_Inspect_Fluid_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Fluid_Stat_Rain,%s,1,"可以收集雨水, 效率因子约为 %s."
+IG_UI.json,IGUI_Inspect_Fluid_Stat_Uses,%s,1,大约分为 %s 个独立用途或分量.
+IG_UI.json,IGUI_Inspect_Fluid_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Food_Description_Calories,%s,1,提供约 %s 卡路里.
+IG_UI.json,IGUI_Inspect_Food_Description_Carbs,%s,1,含有约 %s 克碳水化合物.
+IG_UI.json,IGUI_Inspect_Food_Description_Fat,%s,1,含有约 %s 克脂肪.
+IG_UI.json,IGUI_Inspect_Food_Description_Fresh,%s,1,可保持新鲜约 %s 天.
+IG_UI.json,IGUI_Inspect_Food_Description_FreshRot,%s,2,"可保持新鲜约 %s 天, 大约 %s 天后变质."
+IG_UI.json,IGUI_Inspect_Food_Description_Hunger,%s,1,减少约 %s 饥饿值.
+IG_UI.json,IGUI_Inspect_Food_Description_Proteins,%s,1,含有约 %s 克蛋白质.
+IG_UI.json,IGUI_Inspect_Food_Description_Rot,%s,1,大约 %s 天后完全变质.
+IG_UI.json,IGUI_Inspect_Food_Description_Thirst,%s,1,减少约 %s 口渴值.
+IG_UI.json,IGUI_Inspect_Freshness_Days,%s,1,"如果储存得当, 可再保持新鲜约 %s 天."
+IG_UI.json,IGUI_Inspect_Light_Description_Distance,%s,1,光线可到达约 %s 格外.
+IG_UI.json,IGUI_Inspect_Light_Description_Strength,%s,1,在其区域内提供约 %s 亮度.
+IG_UI.json,IGUI_Inspect_Light_Description_Uses,%s,1,能量源允许大约使用 %s 次才需补充燃料或充电.
+IG_UI.json,IGUI_Inspect_Lit_Magazine_Pages,%s,1,大约包含 %s 页.
+IG_UI.json,IGUI_Inspect_Lit_Magazine_Skill,%s,1,相关技能: %s.
+IG_UI.json,IGUI_Inspect_LooseRound_Description,%s,1,适用于兼容枪械的散装 %s 口径子弹.
+IG_UI.json,IGUI_Inspect_Mag_Capacity,%s,2,容量: %s 发. 当前装填: %s.
+IG_UI.json,IGUI_Inspect_Mag_Description,%s,1,适用于使用 %s 弹药枪械的可拆卸弹匣.
+IG_UI.json,IGUI_Inspect_Mag_Stat_AmmoType,%s,1,与 %s 弹药兼容.
+IG_UI.json,IGUI_Inspect_Mag_Stat_Capacity,%s,1,容量: %s 发.
+IG_UI.json,IGUI_Inspect_Mag_Stat_Count,%s,1,内含 %s 发子弹.
+IG_UI.json,IGUI_Inspect_Mat_Book_Pages,%s,1,大约包含 %s 页.
+IG_UI.json,IGUI_Inspect_Mat_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Mat_Stat_Fuel,%s,1,燃料容量: %s 单位.
+IG_UI.json,IGUI_Inspect_Mat_Stat_Uses,%s,1,剩余次数: %s.
+IG_UI.json,IGUI_Inspect_Mat_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Med_Stat_Calming,%s,1,镇静效果: %s.
+IG_UI.json,IGUI_Inspect_Med_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Med_Stat_Healing,%s,1,治疗强度: %s.
+IG_UI.json,IGUI_Inspect_Med_Stat_InfectionReduction,%s,1,感染减少: %s%%.
+IG_UI.json,IGUI_Inspect_Med_Stat_PainReduction,%s,1,疼痛减轻: %s%%.
+IG_UI.json,IGUI_Inspect_Med_Stat_Purification,%s,1,净化强度: %s.
+IG_UI.json,IGUI_Inspect_Med_Stat_Uses,%s,1,剩余次数: %s.
+IG_UI.json,IGUI_Inspect_Med_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Melee_Description_Accuracy,%s,1,整体命中几率修正: %s.
+IG_UI.json,IGUI_Inspect_Melee_Description_Condition,%s,1,当前状况: %s.
+IG_UI.json,IGUI_Inspect_Melee_Description_Crit,%s,1,预估暴击几率: %s.
+IG_UI.json,IGUI_Inspect_Melee_Description_Damage,%s,1,近似近战伤害: %s.
+IG_UI.json,IGUI_Inspect_Melee_Description_Knockback,%s,1,提供约 %s 击退.
+IG_UI.json,IGUI_Inspect_Melee_Description_Noise,%s,1,攻击在大约 %s 格半径内产生噪音.
+IG_UI.json,IGUI_Inspect_Melee_Description_Range,%s,1,有效范围: %s.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Accuracy,%s,1,整体命中几率修正: %s.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Crit,%s,1,暴击几率约为 %s%%.
+IG_UI.json,IGUI_Inspect_Melee_Stat_CritMult,%s,1,暴击造成 %s 倍伤害.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Damage,%s,1,造成约 %s 伤害.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Knockdown,%s,1,击倒几率约为 %s%%.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Range,%s,1,提供约 %s 米的有效范围.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Recovery,%s,1,挥击之间需要约 %s 秒恢复.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Swing,%s,1,挥动时间约为 %s 秒.
+IG_UI.json,IGUI_Inspect_Melee_Stat_Weight,%s,1,重量约为 %s 单位.
+IG_UI.json,IGUI_Inspect_Moveable_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Moveable_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_Tool_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_Tool_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_Inspect_WeaponUtil_Stat_Condition,%s,1,状况: %s.
+IG_UI.json,IGUI_Inspect_WeaponUtil_Stat_Crit,%s,1,暴击几率: %s%%.
+IG_UI.json,IGUI_Inspect_WeaponUtil_Stat_Damage,%s,1,基础伤害: %s.
+IG_UI.json,IGUI_Inspect_WeaponUtil_Stat_Range,%s,1,有效范围: %s 米.
+IG_UI.json,IGUI_Inspect_WeaponUtil_Stat_SwingTime,%s,1,挥动时间: %s 秒.
+IG_UI.json,IGUI_Inspect_WeaponUtil_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI.json,IGUI_LGN3_Distance_Direction,%s,2,大约在%s格外的%s方向.
+IG_UI.json,IGUI_LGN3_ItemStolen,%s,1,哪个混蛋偷了我的%s!
+IG_UI.json,IGUI_LGN3_ItemTooFar,%s,1,%s太远了!
+IG_UI.json,IGUI_LGN3_NearHouse,%s,2,房屋附近 (%s %s)
+IG_UI.json,IGUI_LGN3_NotEnoughRoom,%s,1,%s里空间不足!
+IG_UI.json,IGUI_LGN3_PendingSummary,%s,3,%s个待恢复物品   %s个位置   %s个超出范围/未关联
+IG_UI.json,IGUI_LGN3_Position,%s,3,"坐标: %s, %s, %s"
+IG_UI.json,IGUI_LGN3_RoomID,%s,1,房间ID: %s
+IG_UI.json,IGUI_LGN3_WhoMovedMyItem,%s,1,谁动了我的%s?
+IG_UI.json,IGUI_LootTracker_Options_ZoomExample,%d,1,当缩放到级别 %d 或更近时将显示计数.
+IG_UI.json,IGUI_MIBNote,%s,1, <H1> 先进武器部门 <LINE> <TEXT> <CENTRE> 星光计划 <LINE> <CENTRE> 实地测试报告 #042 <LINE> <LINE> <FIELD> 测试对象: <VALUE> “X-01”紧凑型能量原型机 (机密) <LINE> <FIELD> 地点: <VALUE> 地下靶场 - Bravo 区 <SECTION> 测试摘要 <LINE> 首次动态实弹测试使用的是从异常体回收的紧凑型能量机壳. 主要目的是评估高功率手枪供近身防卫人员使用的可
+IG_UI.json,IGUI_MIBNoteB,%s,1, <H1> 逆向工程部 <LINE> <TEXT> <CENTRE> 星光计划 - 技术会议 <LINE> <CENTRE> 器物评估报告 #109 <LINE> <LINE> <FIELD> 分析对象: <SPACE> <VALUE> 先进电子存储机壳“A-02” <LINE> <FIELD> 密级: <SPACE> <VALUE> 绝密 - 4 级限制访问 <LINE> <SECTION> 技术规格 <LINE> 从现场回收的未知合金容器已完成热测试. 这是一具采用先进技
+IG_UI.json,IGUI_NPCFW_SafehouseSummary_Line,%10 %11 %12 %13 %14 %15 %16,7,"%1 owner=%2 tiles=%3 areas=%4 lumberArea=%5 farmingAreas=%6 corpseZone=%7 storages=%8 waterSources=%9 assignedBeds=%10 bounds=(%11,%12,%13)-(%14,%15,%16)"
+IG_UI.json,IGUI_OverloadedPartial,%s,2,仅 %s 个可放入 (共 %s 个)
+IG_UI.json,IGUI_PSRComputerPanel_MoreDevices,%d,1,...以及%d个其他设备
+IG_UI.json,IGUI_PZLinux_Betting_BlackjackBetRange,%s,2,此牌桌的下注范围为 $%s-$%s
+IG_UI.json,IGUI_PZLinux_Betting_BlackjackShoe,%s,2,"牌靴: %s副牌, 剩余%s张"
+IG_UI.json,IGUI_PZLinux_Betting_BlackjackShoeIdle,%s,1,牌靴: %s副牌
+IG_UI.json,IGUI_PZLinux_Betting_RaceBetLimit,%d,1,最大投注额: $%d
+IG_UI.json,IGUI_PZLinux_Betting_RaceJackpot,%d,1,头奖 +$%d
+IG_UI.json,IGUI_PZLinux_Betting_RacePool,%d,3,%d 名投注者 | 奖池 $%d | 最大投注 $%d
+IG_UI.json,IGUI_PZLinux_Betting_RaceResultLose,%d,1,损失 $%d
+IG_UI.json,IGUI_PZLinux_Betting_RaceResultWin,%d,1,赢取 +$%d
+IG_UI.json,IGUI_PZLinux_Betting_RaceTicket,%d,2,投注 $%d 于 #%d
+IG_UI.json,IGUI_PZLinux_Betting_RaceWinner,%s,1,%s 获胜!
+IG_UI.json,IGUI_PZLinux_Contracts_AtmRefill_Amount,%s,1,你需要从自己的账户取出 $%s 并携带至那里.
+IG_UI.json,IGUI_PZLinux_Contracts_CompletionAmount,%s,1,总收入: $%s
+IG_UI.json,IGUI_PZLinux_Contracts_CompletionZombies,%s,1,击杀僵尸总数: %s
+IG_UI.json,IGUI_PZLinux_Contracts_InsufficientFunds,%s,1,你的银行账户中至少需要有 $%s 才能接受此合约.
+IG_UI.json,IGUI_PZLinux_Contracts_PreviewError,%s,1,合约不可用 (%s).
+IG_UI.json,IGUI_PZLinux_DarkWeb_Stock,%s,1,库存: %s
+IG_UI.json,IGUI_PZLinux_MailAds_1,%s,2,"你好, %s,
+还在用破铜烂铁对抗僵尸吗?
+立刻升级我们的末日幸存套装吧.
+电池附赠. 良知恕不提供.
+今天下单. 明天活下去.
+趁我们还没被吃掉, 快点点击.
+- %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_10,%s,1,"食物是暂时的.
+弹药是有限的.
+知识就是力量.
+今天订阅.
+永不退订.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_11,%s,1,"你好, 幸运的幸存者!
+你赢得了一份免费生存奖励!
+立即回复即可领取.
+抓紧时间, 僵尸跑得比邮件快.
+－ 奖励团队*
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_12,%s,2,"你好, %s, 你的名字被随机选中了.*
+你赢得了稀有装备和现金!
+请在 24 小时内领取.
+逾期不候, 我们就自己留下了.
+*非常随机.
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_13,%s,1,"难以置信的消息!
+你中了我们的末日彩票.
+奖品包括装备、现金或神秘箱子.
+回复“领取”继续.
+祝你好运. 你会需要的.
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_14,%s,1,"你好, 数据库中的名字[893]! 你没看错.
+不需要努力. 不需要技巧. Lorem Ipsum!
+纯靠运气.
+现在就领取你的奖励.
+趁别人还没动手.
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_15,%s,2,"嗨, %s. 我们感谢像你这样忠诚的幸存者.
+享受这份专属奖励.
+点击领取你的奖品.
+恕不退款. 恕无幸存者.
+－ 客户服务部
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_16,%s,1,"你被选中参加一场秘密赠品活动.
+极少幸存者够格参加.
+也极少幸存者能活下来.
+立即领取.
+建议保密.
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_17,%s,1,"1 名幸存者.
+1000 只僵尸.
+而 YOU 赢得了奖品.
+别问怎么做到的.
+只管收下.
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_18,%s,2,"你好, USER_0001, %s
+我们的系统检测到一次胜利事件.
+奖品: ???
+地点: 未知仍要继续吗? 是/否
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_19,%s,1,"你好, 诺克斯县,
+你已被选中参加 SELECT * FROM rewards;
+如果错误持续, 请怪罪末日.
+请勿回复.
+其实, 请回复.
+- %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_2,%s,2,"你好, %s,
+基地太冷?
+发电机太吵?
+快来试试我们的静音技术方案!
+末日之后恕不保修.
+库存有限. 生命更有限.
+
+此致,
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_20,%s,1,"没有什么比诺克斯 2 假期更棒, 现在每人可省 50 英镑.
+四口之家立省 200 英镑. 我们还有数百万个免费儿童假期名额, 包含 22kg 行李额.
+立即预订诺克斯 2 假期. 值得信赖的度假套餐!
+- %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_3,%s,1,"医生们讨厌这一招!
+破解, 交易, 比其他人更聪明地活下去.
+坐在碉堡里就能赚钱!
+100%% 合法*
+*差不多合法.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_4,%s,2,"%s!
+有本事? 有胆量?
+我们有一些别人不愿干的“活”.
+高风险. 道德存疑.
+报酬丰厚.
+速回复.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_5,%s,2,"你好, 幸存者, %s
+厌倦收到我们的邮件了?
+要退订, 只需回复你的密码和基地位置.
+简单. 快捷. 绝对安全.*
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_6,%s,2,"%s, 发电机终会罢工. 朋友终会背叛.
+但我们的装备绝不会让你失望.*
+现在购买. 后悔留到以后.
+或者后悔到死.
+你自己选.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_7,%s,1,"这不是垃圾邮件.
+这是一个机遇.
+错过它, 别人就会变得更富有.
+回复“是”继续.
+回复“否”继续贫穷.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_8,%s,1,"你已被选中获得一个非常合法的商业机会.
+高利润. 少问题.
+无需道德罗盘.
+午夜前报名.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAds_9,%s,2,"放轻松, %s. 我们不会评判你.
+事实上, 我们为此付钱.
+现在就有隐秘的活计.
+读完请删除这条消息.
+不删也行. 我们已经备份了.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailAmmo_1,%s,5,"你好, %s,
+数周以来, 我们一直面临无休止的僵尸潮, 弹药补给已严重不足. 如果袭击继续以这种速度持续下去, 我们恐怕撑不了多久了. 这些补给可能决定我们是守住阵地还是被彻底淹没. 请务必送来弹药.
+
+数量: %s
+物品: %s
+地点: %s
+
+保重, 感谢你考虑我们的请求.
+
+此致,
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAmmo_2,%s,5,"你好, %s,
+我们联系你是因为这里的情况已变得万分危急. 几位幸存者对你评价很高, 我们希望他们没有看错人. 我们地区的僵尸活动急剧增加, 弹药也几乎耗尽. 如果你能把弹药送到下面的地点, 你拯救的生命可能远超你的想象.
+
+数量: %s
+物品: %s
+地点: %s
+
+我们知道这很危险. 无论你作何决定, 都感谢你阅读这封信.
+
+此致,
+%s
+"
+IG_UI.json,IGUI_PZLinux_MailAmmo_3,%s,5,"你好, %s,
+我们不知道还能守住这个地方多久, 但有人告诉我们你或许愿意帮忙. 每天晚上, 死者都靠得更近; 每一天, 弹药都在减少. 我们已竭尽全力, 但光靠这些已经不够了. 请尽快把它们送到下面的地点:
+
+数量: %s
+物品: %s
+地点: %s
+
+无论你的答复如何, 我们都感谢你抽出时间读完这封信.
+在外面多加保重.
+
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailMedical_1,%s,5,"你好, %s,
+我们的医疗物资即将耗尽, 情况每小时都在恶化. 伤口不断感染, 高烧不退, 我们撑不了太久来维持伤员的稳定. 如果你能帮忙, 请尽快把以下物品送到这个地点:
+
+数量: %s
+物品: %s
+地点: %s
+
+无论你作何决定, 都感谢你阅读这封信.
+在外面多加保重.
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailMedical_2,%s,5,"你好, %s,
+我双手颤抖地写下这封信. 我们这里有幸存者 - 有的受伤, 有的生病 - 而我们的物资几乎见底了. 如果你有多余的药物, 请尽快送来. 哪怕只是一点点, 也可能救下几条命.
+
+数量: %s
+物品: %s
+地点: %s
+
+我们欠你一份人情, 即使你无法赶来.
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_MailMedical_3,%s,5,"你好, %s,
+我们曾以为靠绷带和运气就能撑过去. 我们错了. 疼痛日夜不停, 感染不断扩散, 而我们已没有像样的药物. 如果你还在外面且力所能及, 请送来:
+
+数量: %s
+物品: %s
+地点: %s
+
+别给自己太大压力 - 只是... 一线希望.
+－ %s
+"
+IG_UI.json,IGUI_PZLinux_Mail_FloorAbove,%s,1,%s 楼
+IG_UI.json,IGUI_PZLinux_Mail_FloorBelow,%s,1,地下 %s 层
+IG_UI.json,IGUI_PZLinux_Main_Welcome,%s,1,欢迎使用 PZLinux %s.
+IG_UI.json,IGUI_PZLinux_Reputation_CancelPenalty,%s,1,取消合约: -%s
+IG_UI.json,IGUI_PZLinux_Reputation_CompletionGain,%s,1,完成合约或邮件任务: +%s
+IG_UI.json,IGUI_PZLinux_Reputation_MailFrequency,%s,1,邮件频率: %s
+IG_UI.json,IGUI_PZLinux_Reputation_NextStatus,%s,2,下一等级: %s (%s 点)
+IG_UI.json,IGUI_PZLinux_Reputation_PriceModifier,%s,1,购买价格: %s
+IG_UI.json,IGUI_PZLinux_Reputation_Score,%s,3,分数: %s (范围 %s 至 %s)
+IG_UI.json,IGUI_PZLinux_Reputation_Status,%s,1,状态: %s
+IG_UI.json,IGUI_PZLinux_Request_Balance,%s,1,银行余额: $%s
+IG_UI.json,IGUI_PZLinux_Request_LookingFor,%s,1,你在找 %s 吗?
+IG_UI.json,IGUI_PZLinux_Request_SellerItemOffer,%s,1,"是的, 我可以卖给你 %s 件物品."
+IG_UI.json,IGUI_PZLinux_Request_SellerVehicleOffer,%s,2,"是的, 我可以卖给你 %s %s."
+IG_UI.json,IGUI_PZLinux_Request_Total,%s,1,总计: $%s
+IG_UI.json,IGUI_PZLinux_Request_UserJoined,%s,1,新用户 %s 已加入频道.
+IG_UI.json,IGUI_PZLinux_Request_VehicleLocation,%s,1,位置: %s
+IG_UI.json,IGUI_PZLinux_Sell_BuyersToday,%s,1,今天的买家在寻找 %s 件物品.
+IG_UI.json,IGUI_PZLinux_Sell_GreatDeal,%s,1,超值! 以 $%s 售出
+IG_UI.json,IGUI_PZLinux_Sell_NegotiateSuccess,%s,1,买家同意了! 新报价: $%s
+IG_UI.json,IGUI_PZLinux_Sell_Owned,%s,2,你拥有: %s/%s
+IG_UI.json,IGUI_PZLinux_Sell_Sold,%s,1,以 $%s 售出
+IG_UI.json,IGUI_PagerMod_BroadcastSent,%d,1,广播已发送至 %d 个寻呼机.
+IG_UI.json,IGUI_PagerMod_ChannelSent,%d %s,2,频道 %s 已传呼 (%d 个寻呼机).
+IG_UI.json,IGUI_PagerMod_Cooldown,%d,1,请稍等 - 等待 %d 秒后才能再次传呼.
+IG_UI.json,IGUI_PagerMod_GlobalSent,%d,1,已发布到全局聊天 (送达 %d 台).
+IG_UI.json,IGUI_PagerMod_GotNumberFrom,%s,1,已保存新联系人: %s
+IG_UI.json,IGUI_PagerMod_ReadReceipt,%s,1,%s 已阅读你的传呼.
+IG_UI.json,IGUI_PagerMod_SOSSent,%d,1,SOS 已广播至 %d 个寻呼机!
+IG_UI.json,IGUI_PagerMod_SayNumber,%s,1,我的寻呼机号码是 %s.
+IG_UI.json,IGUI_PagerMod_SharedNearby,%d,1,已将你的号码分享给附近的 %d 个寻呼机.
+IG_UI.json,IGUI_PagerMod_SigTowerOn,%d,1,信号: 塔 #%d
+IG_UI.json,IGUI_PagerMod_TowerLimitHit,%d,1,你一次只能设置 %d 个寻呼机塔.
+IG_UI.json,IGUI_PagerMod_TowerRenamed,%s,1,寻呼机塔已重命名为 %s.
+IG_UI.json,IGUI_PagerMod_TowerUpPoweredN,%s,1,寻呼机塔 %s 在线 - 它有电力.
+IG_UI.json,IGUI_PagerMod_TowerUpUnpoweredN,%s,1,"寻呼机塔 %s 已设置, 但它没有电力. 在附近运行发电机."
+IG_UI.json,IGUI_PhunZones_Profile_DeleteConfirm,%s,1,删除配置方案“%s”? 此操作无法撤销.
+IG_UI.json,IGUI_PoolTables_GroupAssigned,%s,1,你属于 %s
+IG_UI.json,IGUI_PoolTables_InviteDeclined,%s,1,%s 拒绝了.
+IG_UI.json,IGUI_PoolTables_InviteGot,%s,1,%s 邀请你打台球. 加入吗?
+IG_UI.json,IGUI_PoolTables_InviteSent,%s,1,已向 %s 发送邀请.
+IG_UI.json,IGUI_PoolTables_LobbyWaiting,%d,1,球台旁有 %d 名玩家
+IG_UI.json,IGUI_PoolTables_OpponentTurn,%s,1,%s 正在击球
+IG_UI.json,IGUI_PoolTables_Score,%d,1,得分: %d
+IG_UI.json,IGUI_PoolTables_SeatN,%d,1,玩家 %d
+IG_UI.json,IGUI_PoolTables_SpectatorCount,%d,1,%d 人正在观战
+IG_UI.json,IGUI_PoolTables_TeamsBalanced,%d,2,队伍: %d 对 %d
+IG_UI.json,IGUI_PoolTables_TeamsUneven,%d,2,队伍人数不均 (%d 对 %d) - 建议改用进球最多模式
+IG_UI.json,IGUI_PoolTables_WaitingFor,%d,2,正在等待玩家 (%d/%d)...
+IG_UI.json,IGUI_PoolTables_WinnerIs,%s,1,%s 获胜!
+IG_UI.json,IGUI_VCS_AvailabilityFormat,%s,2,车辆 %s | 模组 %s
+IG_UI.json,IGUI_VCS_Summary,%s,1,可用数量: %s
+IG_UI.json,IGUI_VFF_JournalSpeciesProgress,%d,2,已发现鱼种: %d / %d
+IG_UI.json,IGUI_VFF_RecordGap,%s,1,你距离服务器纪录只差 %s 千克.
+IG_UI.json,IGUI_WAS_TeleportingToDDD,%d,3,"正在传送到%d, %d, %d"
+IG_UI.json,IGUI_WAT_CopiedDD,%d,2,"已复制%d, %d"
+IG_UI.json,IGUI_WAT_TeleportedToDDD,%d,3,"已传送到%d, %d, %d"
+IG_UI.json,IGUI_WAT_YouAreAtDDD,%d,3,"你位于%d, %d, %d"
+IG_UI.json,IGUI_Wounds_ALifeBloodLevel,%s,1,血量: %s%%
+IG_UI.json,IGUI_Wounds_ALifeGroupIs1,%s,1,我是 %s 型.
+IG_UI.json,IGUI_Wounds_ALifeGroupIs2,%s,1,应该是 %s 型吧.
+IG_UI.json,IGUI_Wounds_ALifeGroupIs3,%s,1,%s 型. 以前卡片上写过.
+IG_UI.json,IGUI_Wounds_ALifeSaysGroup,%s,1,自称 %s 型
+IG_UI.json,IGUI_Wounds_ALifeTellGroup,%s,1,告诉对方: 血型是 %s 型
+IG_UI.json,IGUI_Wounds_ALifeTypedGroup,%s,1,血型 %s (已检验)
+IG_UI.json,IGUI_Wounds_ArrestLeft,%s,1,约剩 %s 分钟
+IG_UI.json,IGUI_Wounds_Blisters,%s,2,"水泡: %s 个完好, %s 个破裂"
+IG_UI.json,IGUI_Wounds_BloodLeft,%s,2,%s%% (%s ml)
+IG_UI.json,IGUI_Wounds_BurnDeadPart,%s,2,坏死组织 - 已切除 %s/%s 块
+IG_UI.json,IGUI_Wounds_CarIn,%s,1,%s 已在车上.
+IG_UI.json,IGUI_Wounds_DebrideOff,%s,2,已剥离 %s/%s 块
+IG_UI.json,IGUI_Wounds_FaintFor,%s,1,已昏迷 %s 分钟
+IG_UI.json,IGUI_Wounds_GlassCount,%s,2,已取出 %s / %s
+IG_UI.json,IGUI_Wounds_KidneyEffect,%s,1,排出效果减弱 %s%%
+IG_UI.json,IGUI_Wounds_LiverEffect,%s,1,药物清除速度减慢 %s 倍
+IG_UI.json,IGUI_Wounds_MenuCarIn,%s,1,放进车里: %s
+IG_UI.json,IGUI_Wounds_MenuCarOut,%s,1,从车里抬出: %s
+IG_UI.json,IGUI_Wounds_MenuDefib,%s,1,除颤器: %s
+IG_UI.json,IGUI_Wounds_MenuLetGo,%s,1,放开: %s
+IG_UI.json,IGUI_Wounds_MenuRevive,%s,1,胸外按压: %s
+IG_UI.json,IGUI_Wounds_MenuRouse,%s,1,唤醒: %s
+IG_UI.json,IGUI_Wounds_MenuTow,%s,1,拖行: %s
+IG_UI.json,IGUI_Wounds_OintDone,%s,1,完成. 烧伤已覆盖 %s.
+IG_UI.json,IGUI_Wounds_OintLeft,%s,2,"已覆盖 %s, 剩余 %s 份"
+IG_UI.json,IGUI_Wounds_PatientPanel,%s,1,检查 - %s
+IG_UI.json,IGUI_Wounds_PracticeExtract,%s,1,取出子弹 (剩 %s 颗)
+IG_UI.json,IGUI_Wounds_StiffRow,%s,1,约 %s 天 - 拉伸有帮助
+IG_UI.json,IGUI_Wounds_StretchSoon,%s,1,不久前刚拉伸过 - 约 %s 小时后可再次拉伸
+IG_UI.json,IGUI_Wounds_SutureDone,%s,1,已缝合. 质量 %s%%
+IG_UI.json,IGUI_Wounds_SutureHolds,%s,1,质量 %s%%
+IG_UI.json,IGUI_Wounds_SutureIn,%s,2,第 %s / %s 针 - 按住标记并向对侧拖拽
+IG_UI.json,IGUI_Wounds_SutureInBlind,%s,2,"第 %s/%s 针 - 没受过训练, 按住一侧边缘并向对侧拖拽"
+IG_UI.json,IGUI_Wounds_TourniquetFor,%s,1,%s 分钟
+IG_UI.json,IGUI_Wounds_TourniquetLong,%s,1,%s 分钟 - 尽快松开
+IG_UI.json,IGUI_Wounds_TowHold,%s,1,你抓住了 %s.
+IG_UI_EN.json,IGUI_3DP_CoolingDown,%s,1,冷却中 - %s小时后可用
+IG_UI_EN.json,IGUI_3DP_Filter_TierValue,%s,1,等级 %s
+IG_UI_EN.json,IGUI_3DP_Msg_RepairCondition,%s,1,只能在耐久度低于 %s%% 时修理.
+IG_UI_EN.json,IGUI_3DP_Msg_RepairSkill,%s,1,需要电工等级 %s.
+IG_UI_EN.json,IGUI_3DP_Tooltip_BlueprintRequired,%s,1,需要蓝图 (%s)
+IG_UI_EN.json,IGUI_3DP_Tooltip_BlueprintRequiredMulti,%s,1,需要蓝图 (%s)
+IG_UI_EN.json,IGUI_3DP_Tooltip_CoolingDown,%s,1,冷却中 (%s小时后可用)
+IG_UI_EN.json,IGUI_3DP_Tooltip_TierRequired,%s,1,需要技术等级 %s
+IG_UI_EN.json,IGUI_AHS_Item_KitUsesRemaining,%d,2,剩余使用次数: %d/%d
+IG_UI_EN.json,IGUI_Inspect_AmmoBox_Count,%s,1,盒内大约有 %s 发子弹.
+IG_UI_EN.json,IGUI_Inspect_AmmoBox_Description,%s,1,适用于兼容枪械的 %s 口径弹药盒.
+IG_UI_EN.json,IGUI_Inspect_AmmoCarton_Count,%s,1,大约包含 %s 盒.
+IG_UI_EN.json,IGUI_Inspect_AmmoCarton_Description,%s,1,内含多盒 %s 口径弹药的大包装箱.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Description_Caliber,%s,1,口径: %s.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Description_Count,%s,1,盒内大约有 %s 发子弹.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_AccuracyMult,%s,1,精度修正: %s 倍.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_Caliber,%s,1,口径: %s.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_DamageMult,%s,1,伤害修正: %s 倍.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_Grain,%s,1,弹头重量: %s 格令.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_NoiseMult,%s,1,噪音修正: %s 倍.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_Penetration,%s,1,穿透等级: %s.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_ProjectileType,%s,1,弹头类型: %s.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_RangeMult,%s,1,射程修正: %s 倍.
+IG_UI_EN.json,IGUI_Inspect_Ammo_Stat_RecoilMult,%s,1,后坐力修正: %s 倍.
+IG_UI_EN.json,IGUI_Inspect_Book_Description_Pages,%s,1,大约包含 %s 页.
+IG_UI_EN.json,IGUI_Inspect_Book_Description_PagesLeft,%s,2,大约包含 %s 页; 约有 %s 页未读.
+IG_UI_EN.json,IGUI_Inspect_Book_Description_Skill,%s,1,相关技能: %s.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Description_Bite,%s,1,咬伤防御约 %s.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Description_Insulation,%s,1,提供约 %s 的寒冷隔热.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Description_Layer,%s,1,设计为穿在身体上的 %s 层.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Description_RunSpeed,%s,1,奔跑速度修正: %s.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Description_Scratch,%s,1,抓伤防御约 %s.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Description_WaterRes,%s,1,防水性约 %s%%.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Description_WindRes,%s,1,防风性约 %s%%.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Stat_Bite,%s,1,咬伤防护: %s%%.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Stat_Insulation,%s,1,提供约 %s 的热绝缘.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Stat_RunSpeed,%s,1,奔跑速度修正: %s.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Stat_Scratch,%s,1,抓伤防护: %s%%.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Stat_WaterRes,%s,1,提供约 %s%% 的防水性.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Clothing_Stat_WindRes,%s,1,阻挡约 %s%% 的风.
+IG_UI_EN.json,IGUI_Inspect_CorpsePart_Base_Line1,%s,1,来自 %s 的动物部位.
+IG_UI_EN.json,IGUI_Inspect_Corpse_Base_Line1,%s,1,"%s 的尸体, 最近死亡."
+IG_UI_EN.json,IGUI_Inspect_Corpse_DeadAnimal_Base,%s,1,"%s 的尸体, 最近死亡."
+IG_UI_EN.json,IGUI_Inspect_Elec_Battery_Uses,%s,1,大约剩余 %s 次充电循环.
+IG_UI_EN.json,IGUI_Inspect_Elec_Ent_Uses,%s,1,大约还能使用 %s 次才会磨损.
+IG_UI_EN.json,IGUI_Inspect_Elec_Generator_Uses,%s,1,大约使用 %s 次或运行一段时间后需要补充燃料.
+IG_UI_EN.json,IGUI_Inspect_Elec_LightBulb_Uses,%s,1,大约还能开关 %s 次才会烧坏.
+IG_UI_EN.json,IGUI_Inspect_Elec_Radio_Uses,%s,1,在电力充足的情况下大约可运行 %s 小时.
+IG_UI_EN.json,IGUI_Inspect_Elec_Tool_Uses,%s,1,大约还能使用 %s 次.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_AudioGain,%s,1,音频增益: %s 分贝.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_BatteryDrainRate,%s,1,电池消耗速率: %s 单位/小时.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_BeamDistance,%s,1,有效光束距离: %s 米.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_ChannelCount,%s,1,支持的频道: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_Condition,%s,1,运行状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_FrequencySupport,%s,1,支持的频率范围: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_HeatOutput,%s,1,热量输出: %s 摄氏度.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_Lumens,%s,1,光输出当量: %s 流明.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_MemoryCapacity,%s,1,内存容量: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_NoiseFilter,%s,1,噪声过滤等级: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_PowerConsumption,%s,1,功耗: %s 瓦.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_PowerOutput,%s,1,输出功率: %s 瓦.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_RiskRating,%s,1,操作风险等级: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_SignalClarity,%s,1,信号清晰度等级: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_SignalRange,%s,1,信号范围: %s 米.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_UsesLeft,%s,1,大约剩余次数: %s.
+IG_UI_EN.json,IGUI_Inspect_Electronics_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Equip_Backpack_Capacity,%s,1,提供大约 %s 单位的存储容量.
+IG_UI_EN.json,IGUI_Inspect_Equip_Backpack_WR,%s,1,携带时提供约 %s 的重量减轻.
+IG_UI_EN.json,IGUI_Inspect_Equip_Camping_Uses,%s,1,大约还能使用 %s 次才会磨损.
+IG_UI_EN.json,IGUI_Inspect_Equip_Container_Capacity,%s,1,提供大约 %s 单位的内部存储空间.
+IG_UI_EN.json,IGUI_Inspect_Equip_Paint_Uses,%s,1,大约可使用 %s 次才会用完.
+IG_UI_EN.json,IGUI_Inspect_Equip_Toolbox_Capacity,%s,1,可携带大约 %s 单位的工具和设备.
+IG_UI_EN.json,IGUI_Inspect_Equipment_Stat_Capacity,%s,1,存储容量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Equipment_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Equipment_Stat_Liters,%s,1,液体容量: %s 升.
+IG_UI_EN.json,IGUI_Inspect_Equipment_Stat_UsesLeft,%s,1,剩余次数: %s.
+IG_UI_EN.json,IGUI_Inspect_Equipment_Stat_WaterCapacity,%s,1,水容量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Equipment_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Explosive_Description_Damage,%s,1,预估爆炸伤害: %s.
+IG_UI_EN.json,IGUI_Inspect_Explosive_Description_Noise,%s,1,引爆噪音半径: %s.
+IG_UI_EN.json,IGUI_Inspect_Explosive_Description_Range,%s,1,有效爆炸半径: %s.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Capacity,%s,1,容量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Energy,%s,1,能量水平: %s.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Fluid,%s,1,流体容量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Integrity,%s,1,结构完整性: %s%%.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Radiation,%s,1,辐射水平: %s.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Signal,%s,1,信号强度: %s.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Temperature,%s,1,温度: %s 摄氏度.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Uses,%s,1,剩余次数: %s.
+IG_UI_EN.json,IGUI_Inspect_Fallback_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Description_Accuracy,%s,1,整体精度修正: %s.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Description_Base,%s,1,使用 %s 弹药的枪械.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Description_Condition,%s,1,当前状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Description_Crit,%s,1,预估暴击几率: %s.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Description_Damage,%s,1,近似伤害: %s.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Description_Noise,%s,1,射击在约 %s 格半径内产生噪音.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Description_Range,%s,1,有效射程: %s.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Accuracy,%s,1,提供 %s 的精度评级.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Aim,%s,1,瞄准大约需要 %s 秒.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Damage,%s,1,造成约 %s 伤害.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_FireMode,%s,1,支持 %s 射击模式.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Magazine,%s,1,每个弹匣最多可装填 %s 发子弹.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Noise,%s,1,产生 %s 的噪音水平.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Range,%s,1,有效射程约为 %s 米.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Recoil,%s,1,产生 %s 的后坐力强度.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Reload,%s,1,装填大约需要 %s 秒.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Spread,%s,1,子弹散布值为 %s.
+IG_UI_EN.json,IGUI_Inspect_Firearm_Stat_Weight,%s,1,重量约为 %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Fluid_Description_Capacity,%s,1,最多可容纳大约 %s 单位的液体.
+IG_UI_EN.json,IGUI_Inspect_Fluid_Description_Uses,%s,1,大约还能使用 %s 次才会耗尽.
+IG_UI_EN.json,IGUI_Inspect_Fluid_Stat_Capacity,%s,1,大约可容纳 %s 单位的液体.
+IG_UI_EN.json,IGUI_Inspect_Fluid_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Fluid_Stat_Rain,%s,1,"可以收集雨水, 效率因子约为 %s."
+IG_UI_EN.json,IGUI_Inspect_Fluid_Stat_Uses,%s,1,大约分为 %s 个独立用途或分量.
+IG_UI_EN.json,IGUI_Inspect_Fluid_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Calories,%s,1,提供约 %s 卡路里.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Carbs,%s,1,含有约 %s 克碳水化合物.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Fat,%s,1,含有约 %s 克脂肪.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Fresh,%s,1,可保持新鲜约 %s 天.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_FreshRot,%s,2,"可保持新鲜约 %s 天, 大约 %s 天后变质."
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Hunger,%s,1,减少约 %s 饥饿值.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Proteins,%s,1,含有约 %s 克蛋白质.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Rot,%s,1,大约 %s 天后完全变质.
+IG_UI_EN.json,IGUI_Inspect_Food_Description_Thirst,%s,1,减少约 %s 口渴值.
+IG_UI_EN.json,IGUI_Inspect_Freshness_Days,%s,1,"如果储存得当, 可再保持新鲜约 %s 天."
+IG_UI_EN.json,IGUI_Inspect_Light_Description_Distance,%s,1,光线可到达约 %s 格外.
+IG_UI_EN.json,IGUI_Inspect_Light_Description_Strength,%s,1,在其区域内提供约 %s 亮度.
+IG_UI_EN.json,IGUI_Inspect_Light_Description_Uses,%s,1,能量源允许大约使用 %s 次才需补充燃料或充电.
+IG_UI_EN.json,IGUI_Inspect_Lit_Magazine_Pages,%s,1,大约包含 %s 页.
+IG_UI_EN.json,IGUI_Inspect_Lit_Magazine_Skill,%s,1,相关技能: %s.
+IG_UI_EN.json,IGUI_Inspect_LooseRound_Description,%s,1,适用于兼容枪械的散装 %s 口径子弹.
+IG_UI_EN.json,IGUI_Inspect_Mag_Capacity,%s,2,容量: %s 发. 当前装填: %s.
+IG_UI_EN.json,IGUI_Inspect_Mag_Description,%s,1,适用于使用 %s 弹药枪械的可拆卸弹匣.
+IG_UI_EN.json,IGUI_Inspect_Mag_Stat_AmmoType,%s,1,与 %s 弹药兼容.
+IG_UI_EN.json,IGUI_Inspect_Mag_Stat_Capacity,%s,1,容量: %s 发.
+IG_UI_EN.json,IGUI_Inspect_Mag_Stat_Count,%s,1,内含 %s 发子弹.
+IG_UI_EN.json,IGUI_Inspect_Mat_Book_Pages,%s,1,大约包含 %s 页.
+IG_UI_EN.json,IGUI_Inspect_Mat_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Mat_Stat_Fuel,%s,1,燃料容量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Mat_Stat_Uses,%s,1,剩余次数: %s.
+IG_UI_EN.json,IGUI_Inspect_Mat_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_Calming,%s,1,镇静效果: %s.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_Healing,%s,1,治疗强度: %s.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_InfectionReduction,%s,1,感染减少: %s%%.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_PainReduction,%s,1,疼痛减轻: %s%%.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_Purification,%s,1,净化强度: %s.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_Uses,%s,1,剩余次数: %s.
+IG_UI_EN.json,IGUI_Inspect_Med_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Melee_Description_Accuracy,%s,1,整体命中几率修正: %s.
+IG_UI_EN.json,IGUI_Inspect_Melee_Description_Condition,%s,1,当前状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Melee_Description_Crit,%s,1,预估暴击几率: %s.
+IG_UI_EN.json,IGUI_Inspect_Melee_Description_Damage,%s,1,近似近战伤害: %s.
+IG_UI_EN.json,IGUI_Inspect_Melee_Description_Knockback,%s,1,提供约 %s 击退.
+IG_UI_EN.json,IGUI_Inspect_Melee_Description_Noise,%s,1,攻击在大约 %s 格半径内产生噪音.
+IG_UI_EN.json,IGUI_Inspect_Melee_Description_Range,%s,1,有效范围: %s.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Accuracy,%s,1,整体命中几率修正: %s.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Crit,%s,1,暴击几率约为 %s%%.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_CritMult,%s,1,暴击造成 %s 倍伤害.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Damage,%s,1,造成约 %s 伤害.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Knockdown,%s,1,击倒几率约为 %s%%.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Range,%s,1,提供约 %s 米的有效范围.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Recovery,%s,1,挥击之间需要约 %s 秒恢复.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Swing,%s,1,挥动时间约为 %s 秒.
+IG_UI_EN.json,IGUI_Inspect_Melee_Stat_Weight,%s,1,重量约为 %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Moveable_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Moveable_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_Tool_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_Tool_Stat_Weight,%s,1,重量: %s 单位.
+IG_UI_EN.json,IGUI_Inspect_WeaponUtil_Stat_Condition,%s,1,状况: %s.
+IG_UI_EN.json,IGUI_Inspect_WeaponUtil_Stat_Crit,%s,1,暴击几率: %s%%.
+IG_UI_EN.json,IGUI_Inspect_WeaponUtil_Stat_Damage,%s,1,基础伤害: %s.
+IG_UI_EN.json,IGUI_Inspect_WeaponUtil_Stat_Range,%s,1,有效范围: %s 米.
+IG_UI_EN.json,IGUI_Inspect_WeaponUtil_Stat_SwingTime,%s,1,挥动时间: %s 秒.
+IG_UI_EN.json,IGUI_Inspect_WeaponUtil_Stat_Weight,%s,1,重量: %s 单位.
+PZTrainer_UI.json,UI_PZT_Animals_Detail_Behavior,%s,2,压力 %s 接纳度 %s
+PZTrainer_UI.json,UI_PZT_Animals_Detail_Milk,%s,2,奶量 %s/%s
+PZTrainer_UI.json,UI_PZT_Animals_Detail_Vitals,%s,3,生命 %s 饥饿 %s 口渴 %s
+PZTrainer_UI.json,UI_PZT_Animals_Detail_Wool,%s,2,羊毛 %s/%s
+PZTrainer_UI.json,UI_PZT_Confirm_SpawnZoneStory,%s,1,在此区域生成 %s?
+PZTrainer_UI.json,UI_PZT_Default_Location,%d,1,位置 %d
+PZTrainer_UI.json,UI_PZT_DisableAll_Result_Failed_Body,%d %s,2,已禁用作弊: %d. 原因: %s.
+PZTrainer_UI.json,UI_PZT_DisableAll_Result_Ok_Body,%d,1,已禁用作弊: %d.
+PZTrainer_UI.json,UI_PZT_HUD_Tag_CarryWeight,%s,1,CW:%s
+PZTrainer_UI.json,UI_PZT_Help_Footer,%s,1,%s 切换使用手册 · 拖动 HUD 可调整位置
+PZTrainer_UI.json,UI_PZT_ItemFavorite_Result_Body,%d %s,2,影响: %d. 原因: %s.
+PZTrainer_UI.json,UI_PZT_ItemSpawn_Result_Body,%d %s,3,已生成: %d/%d. 原因: %s.
+PZTrainer_UI.json,UI_PZT_Items_Preview_Category,%s,1,类别: %s
+PZTrainer_UI.json,UI_PZT_Items_Preview_Metadata,%s,2,类型: %s | 类别: %s
+PZTrainer_UI.json,UI_PZT_Items_Preview_Type,%s,1,类型: %s
+PZTrainer_UI.json,UI_PZT_Items_ResultCount,%d,1,结果: %d
+PZTrainer_UI.json,UI_PZT_Legacy_Knowledge,%d,3,配方: %d | 已读书籍: %d | 页面记录: %d
+PZTrainer_UI.json,UI_PZT_Legacy_Media,%d,2,文学作品: %d | 印刷媒体: %d
+PZTrainer_UI.json,UI_PZT_Legacy_Result_Body,%d %s,3,已应用: %d | 已跳过: %d | 原因: %s
+PZTrainer_UI.json,UI_PZT_Legacy_Result_Skipped,%s,1,跳过的类别: %s
+PZTrainer_UI.json,UI_PZT_Legacy_Skills,%d,1,技能: %d
+PZTrainer_UI.json,UI_PZT_Legacy_Skipped_Multipliers,%d,1,倍率 %d
+PZTrainer_UI.json,UI_PZT_Legacy_Skipped_ReadBooks,%d,1,书籍 %d
+PZTrainer_UI.json,UI_PZT_Legacy_Skipped_ReadLiterature,%d,1,文学作品 %d
+PZTrainer_UI.json,UI_PZT_Legacy_Skipped_ReadPages,%d,1,页面 %d
+PZTrainer_UI.json,UI_PZT_Legacy_Skipped_ReadPrintMedia,%d,1,印刷媒体 %d
+PZTrainer_UI.json,UI_PZT_Legacy_Skipped_Recipes,%d,1,配方 %d
+PZTrainer_UI.json,UI_PZT_Legacy_Skipped_Skills,%d,1,技能 %d
+PZTrainer_UI.json,UI_PZT_Legacy_Source,%s,2,幸存者: %s | 职业: %s
+PZTrainer_UI.json,UI_PZT_Legacy_Survival,%d,2,"存活: %d 天, %d 小时"
+PZTrainer_UI.json,UI_PZT_Recipes_Buildables_Result_Body,%d %s,3,已添加: %d | 已跳过: %d | 原因: %s
+PZTrainer_UI.json,UI_PZT_Recipes_Detail,%s,2,%s [%s]
+PZTrainer_UI.json,UI_PZT_Recipes_Metadata,%s,3,模块: %s | 类型: %s | 状态: %s
+PZTrainer_UI.json,UI_PZT_Recipes_Result_Body,%d %s,2,影响: %d | 原因: %s
+PZTrainer_UI.json,UI_PZT_Recipes_Row,%s,3,%s %s [%s]
+PZTrainer_UI.json,UI_PZT_Result_Detail,%s,2,%s | 详情: %s
+PZTrainer_UI.json,UI_PZT_Shortcut_Conflict_Body,%s,2,%s 也已被 %s 使用:\n\n仍要使用吗?
+PZTrainer_UI.json,UI_PZT_Shortcut_Conflict_Suffix,%s,1,已知冲突: %s
+PZTrainer_UI.json,UI_PZT_Skill_Level_Format,%d %s,2,%s 等级 %d
+PZTrainer_UI.json,UI_PZT_Teleport_Result_Failed_Body,%s,1,原因: %s.
+PZTrainer_UI.json,UI_PZT_Teleport_Result_Ok_Body,%s,3,"已移动到 X %s, Y %s, Z %s."
+PZTrainer_UI.json,UI_PZT_UnlockDoors_Result_Failed_Body,%d,2,已解锁: %d | 原本已解锁: %d | 附近区域不可用.
+PZTrainer_UI.json,UI_PZT_UnlockDoors_Result_Ok_Body,%d,2,已解锁: %d | 原本已解锁: %d
+PZTrainer_UI.json,UI_PZT_UnlockDoors_Result_Partial_Body,%d,2,已解锁: %d | 原本已解锁: %d | 已跳过部分不兼容对象.
+PZTrainer_UI.json,UI_PZT_VehicleFavorite_Result_Body,%d %s,2,受影响: %d. 原因: %s.
+PZTrainer_UI.json,UI_PZT_VehicleKey_Result_Body,%d %s,2,已添加钥匙: %d. 原因: %s.
+PZTrainer_UI.json,UI_PZT_VehicleSpawn_Result_Body,%d %s,4,已生成: %d/%d. 钥匙: %d. 原因: %s.
+PZTrainer_UI.json,UI_PZT_Weather_Result_Failed_Body,%s,1,无法激活 %s.
+PZTrainer_UI.json,UI_PZT_Weather_Result_Ok_Body,%s,1,%s 现已生效.
+PZTrainer_UI.json,UI_PZT_ZombieKill_Result_Body,%d %s,2,已击杀: %d. 原因: %s.
+PZTrainer_UI.json,UI_PZT_ZombieSpawn_Result_Body,%d %s,3,已生成: %d/%d. 原因: %s.
+Tooltip.json,Tooltip_AHS_Item_ChargesRemaining,%d,2,剩余电量: %d/%d
+Tooltip.json,Tooltip_AHS_Item_KitUsesRemaining,%d,2,剩余使用次数: %d/%d
+Tooltip.json,Tooltip_CSR_EVMissing,%d %s,2,缺少零件: %d x %s
+Tooltip.json,Tooltip_CSR_EVNeedSkill,%d,2,需要机械 %d 级和电工 %d 级
+Tooltip.json,Tooltip_CSR_PowerBarAddWire,%d,2,范围 %d / %d 格
+Tooltip.json,Tooltip_CSR_PowerBarCableConnected,%d,1,电缆铺设: %d 格. 充电器已通电
+Tooltip.json,Tooltip_CSR_PowerBarConnectEntry,%d,5,"将电缆连接到位于 (%d, %d) 的插线板, 距离 %d 格. 已用范围: %d / %d"
+Tooltip.json,Tooltip_CSR_PowerBarMaxReach,%d,1,已达到最大范围 (%d)
+Tooltip.json,Tooltip_CSR_PowerBarPlaced,%d,1,插线板已放置. 电缆范围: %d 格
+Tooltip.json,Tooltip_CSR_PowerBarPlugIn,%d,2,在此处放置插线板. 物品栏中每根电线将电缆范围扩展 1 格 (最大 %d). 范围: %d 格
+Tooltip.json,Tooltip_CSR_PowerBarReach,%d,2,插线板范围: %d / %d 格
+Tooltip.json,Tooltip_CSR_PowerBarTooFar,%d,2,"超出范围. 距离 %d, 插线板范围 %d"
+Tooltip.json,Tooltip_CSR_PowerBarUnplug,%d,1,回收插线板和约 %d%% 的已投入电线
+Tooltip.json,Tooltip_CS_CantPryOpenRDoor,%s,1,"这扇门太坚固了, 你撬不开. 需要力量等级 %s."
+Tooltip.json,Tooltip_ProjectExile_EffectiveSkillLevelDescription,%s,1,"为%s技能提供+1级有效等级, 不消耗经验值且不突破正常上限."
+Tooltip.json,Tooltip_ProjectExile_GiftedSkillDescription,%s,1,增加%s的经验值获取.
+Tooltip.json,Tooltip_RequireSkill,%d,1,需要: 电工 %d
+Tooltip.json,Tooltip_SWSP_BreakChance,%s,2,损坏几率: 1/ (%s + %s)
+Tooltip.json,Tooltip_SWSP_Condition,%s,2,耐久: %s/%s
+Tooltip.json,Tooltip_SWSP_Damage,%d %s,3,伤害: %s- %s (+%d%%)
+Tooltip.json,Tooltip_SWSP_EnduranceMod,%s,1,耐力消耗: %s
+Tooltip.json,Tooltip_SWSP_GunMisc,%s,3,瞄准/装填/后坐力时间: %s/%s/%s
+Tooltip.json,Tooltip_SWSP_GunNoise,%s,2,噪音半径/音量: %s/%s
+Tooltip.json,Tooltip_SWSP_GunRange,%s,3,射程: %s - %s (+%s%%)
+Tooltip.json,Tooltip_SWSP_HeadCondition,%s,2,头部耐久: %s/%s
+Tooltip.json,Tooltip_SWSP_MaxHit,%s,1,最大命中: %s
+Tooltip.json,Tooltip_SWSP_Range,%s,2,攻击范围: %s - %s
+Tooltip.json,Tooltip_SWSP_SwingTime,%s,1,攻击速度: %s
+Tooltip.json,Tooltip_SWSP_TreeBreakChance,%s,1,砍倒树木几率: 1/%s
+Tooltip_EN.json,Tooltip_AHS_Item_ChargesRemaining,%d,2,剩余电量: %d/%d
+Tooltip_EN.json,Tooltip_AHS_Item_KitUsesRemaining,%d,2,剩余使用次数: %d/%d
+UI.json,Tooltip_RequireSkill,%d,1,需要: 电工 %d 级
+UI.json,UI_AHS_Diagnosis_Label_Observed,%s,1,评估 - %s
+UI.json,UI_AHS_Observed_Advanced_Probable,%s,1,对方似乎患有%s. 
+UI.json,UI_AHS_Observed_Expert_Confirmed,%s,1,对方表现出%s的症状. 
+UI.json,UI_AHS_Observed_Expert_Phase,%s,1,处于%s阶段. 
+UI.json,UI_AHS_Observed_Intermediate_Suspect,%s,1,我认为这可能是%s. 
+UI.json,UI_AHS_Observed_WindowTitle,%s,1,高级健康评估 - %s
+UI.json,UI_AHS_Report_Advanced_Probable,%s,1,感觉像是%s. 
+UI.json,UI_AHS_Report_Detail_Advanced,%d %s,4,"模式: %s, %s, 发生于%s前后. 可信度约为%d%%, 故应监测其演变趋势, 而非视为已解决."
+UI.json,UI_AHS_Report_Detail_Basic,%s,1,"最强信号在%s附近, 但尚无法判断这是病因还是仅感知部位. "
+UI.json,UI_AHS_Report_Detail_Expert,%d %s,5,"临床解读: %s位于%s, %s, 确定性%d%%. 继发性劳损可能向%s放射."
+UI.json,UI_AHS_Report_Detail_Intermediate,%d %s,2,"症状主要指向%s, 可信度约为%d%%. 需将此与休息, 补液, 进食及应激状态进行鉴别."
+UI.json,UI_AHS_Report_Expert_Confirmed,%s,1,我被自己确诊为%s. 
+UI.json,UI_AHS_Report_Expert_Phase,%s,1,处于%s阶段.
+UI.json,UI_AHS_Report_Intermediate_Suspect,%s,1,我认为这可能是%s.
+UI.json,UI_AHS_Report_Line_Advanced,%s,4,"%s (%s): %s, %s. "
+UI.json,UI_AHS_Report_Line_Basic,%s,2,%s: %s. 
+UI.json,UI_AHS_Report_Line_Expert,%s,5,"%s (%s): %s, %s,%s"
+UI.json,UI_AHS_Report_Line_Intermediate,%s,4,%s: %s. %s.%s
+UI.json,UI_AHS_Report_Load_Advanced,%d %s,2,"总体身体负荷读数%s, 约为%d/100. "
+UI.json,UI_AHS_Report_Load_Basic,%s,1,"总体而言, 我感觉身体负荷%s. "
+UI.json,UI_AHS_Report_Load_Expert,%d %s,2,"总体身体负荷读数%s, 加权活动性发作后约为%d/100. "
+UI.json,UI_AHS_Report_Load_Intermediate,%s,1,总体身体负荷读数%s. 
+UI.json,UI_AHS_Report_Scope_Advanced,%d,2,"急救技能%d:我可以区分可能病因、身体区域、阶段和趋势, 基于%d个活动体征. "
+UI.json,UI_AHS_Report_Scope_Basic,%d,1,"急救技能%d:我只能解读粗略的身体信号, 因此这只是粗略的自我检查. "
+UI.json,UI_AHS_Report_Scope_Expert,%d,2,"急救技能%d:我可以对病因、阶段、确定性和可能进展进行结构化解读, 基于%d个活动体征. "
+UI.json,UI_AHS_Report_Scope_Intermediate,%d,2,"急救技能%d:我可以比较症状并缩小范围, 但这仍然是基于%d个活动体征的现场评估. "
+UI.json,UI_AHS_Warn_combined_high_1,%s,1,%s...难怪我感觉这样.
+UI.json,UI_AHS_Warn_combined_high_2,%s,1,%s...难怪身体在为此付出代价.
+UI.json,UI_AHS_Warn_combined_high_3,%s,1,%s...需要立即纠正.
+UI.json,UI_AHS_Warn_combined_medium_1,%s,1,%s...难怪我感觉这样.
+UI.json,UI_AHS_Warn_combined_medium_2,%s,1,%s...难怪身体在为此付出代价.
+UI.json,UI_AHS_Warn_combined_medium_3,%s,1,%s...需要立即纠正.
+UI.json,UI_Achievement_Hidden,%d,1,剩余 %d 个隐藏成就|解锁后会显示每个成就的详情
+UI.json,UI_BTI_Med_HistoryEntry,%s,2,%s - %s小时前
+UI.json,UI_BTI_Med_Taken,%s,1,已服用药物: %s
+UI.json,UI_BTI_Med_Until,%s,1,剩余阻断时间: %s小时
+UI.json,UI_BTI_Mod_AttackSpeed,%s,1,攻击速度+%s%%
+UI.json,UI_BTI_Mod_Depression,%s,1,抑郁 (等级%s)
+UI.json,UI_BTI_Mod_DmgTaken,%s,1,受到的伤害-%s%%
+UI.json,UI_BTI_Mod_Hydrophobia,%s,1,恐水症 (强度%s%%)
+UI.json,UI_BTI_Mod_Madness,%s,1,疯狂 (等级%s)
+UI.json,UI_BTI_Mod_PainTolerance,%s,1,疼痛耐受+%s%%
+UI.json,UI_BTI_Mod_RawMeatNeed,%s,1,生肉渴望+%s%%
+UI.json,UI_BTI_Mod_Speed,%s,1,移动速度+%s%%
+UI.json,UI_BTI_Mod_Strength,%s,1,近战伤害+%s%%
+UI.json,UI_BTI_Mod_Stress,%s,1,压力+%s%%
+UI.json,UI_BTI_Mod_Tireless,%s,1,耐力恢复+%s%%
+UI.json,UI_BTI_Notif_Hydrophobia,%s,1,饮水会让你生病 (强度%s%%) - 你害怕喝水
+UI.json,UI_BTI_Notif_QuarterDown,%s,1,感染已回落至第%s阶段
+UI.json,UI_BTI_Notif_QuarterUp,%s,1,感染已推进至第%s阶段
+UI.json,UI_BTI_SE_Endurance,%s,1,耐力-%s%%
+UI.json,UI_BTI_SE_Fatigue,%s,1,疲劳+%s%%
+UI.json,UI_BTI_SE_From,%s,1,来源: %s
+UI.json,UI_BTI_SE_Sickness,%s,1,疾病+%s%%
+UI.json,UI_BTI_SE_Stress,%s,1,压力+%s%%
+UI.json,UI_BTI_SE_Unhappy,%s,1,忧郁+%s
+UI.json,UI_BTI_SE_Until,%s,1,剩余: %s小时
+UI.json,UI_BTI_Status_CravingActive,%s,1,生肉渴望: 发作中 (饥饿+%s%%/小时)
+UI.json,UI_BTI_Status_CravingSatisfied,%s,1,生肉渴望: 已满足 (剩余%s小时)
+UI.json,UI_BTI_Status_DmgRed,%s,1,受到的伤害: -%s%%
+UI.json,UI_BTI_Status_Hydrophobia,%s,1,恐水症: 饮水会让你生病 (强度%s%%)
+UI.json,UI_BTI_Stopped_Until,%s,1,"已停止, 剩余%s小时"
+UI.json,UI_CFN_Home_SearchSpeech1,%d,1,我记得我已经收集了 %d 个该物品. 
+UI.json,UI_EHR_Compact_DrugInteractions,%s,1,! %s 种药物相互作用
+UI.json,UI_EHR_Compact_HealingSlowed,%s,1,愈合: 减缓 (%s)
+UI.json,UI_EHR_Context_TooFarDesc,%s,1,你需要在 %s 格内才能检查该玩家.
+UI.json,UI_EHR_DiseaseDetail_StageTimeRest,%d,1,阶段 %d 需要时间和休息
+UI.json,UI_EHR_Examine_BloodDetailed,%s,2,血容量约为 %s%%. %s
+UI.json,UI_EHR_Examine_DiseaseDetailed,%s,3,"诊断: %s, 阶段 %s. 严重程度: %s/5."
+UI.json,UI_EHR_Examine_DiseaseIdentified,%s,1,我相信我得了 %s.
+UI.json,UI_EHR_Examine_DiseasesIdentified,%s,1,我可以识别: %s.
+UI.json,UI_EHR_Examine_SepsisDetailed,%s,1,"确认败血症, 阶段 %s. 需要立即静脉注射抗生素!"
+UI.json,UI_EHR_Examining,%s,1,正在检查: %s
+UI.json,UI_EHR_Journal_ExamResult,%s,1,自我检查: %s
+UI.json,UI_EHR_Line_00FF1A35,%d %s,2,药物过量 - 重复非计划服用 %s (%d 次提前服药)
+UI.json,UI_EHR_Line_013857CB,%d %s,2,"%d个伤口, 最坏: %s"
+UI.json,UI_EHR_Line_0672E8A7,%d,2,"昏黑触发-强制睡眠 %d 小时, 唤醒时间 %.1f, 下一个昏黑可能在 %d 小时后"
+UI.json,UI_EHR_Line_07829F8D,%s,2,"寒冷暴露: 冻结=%.2f, 浸湿=%.2f (温度=%.1f, 湿度=%.2f, 倍率=%.2f, 冻结潮湿=%s, 浸湿风险=%s)"
+UI.json,UI_EHR_Line_1E97BCFF,%s,1,"高温暴露: %.2f 小时 (环境温度=%.1f, 倍率=%.2f, 劳累=%s, 口渴=%.2f)"
+UI.json,UI_EHR_Line_1F3F534F,%d,2,恢复血液: %d -> %d 毫升 (传统)
+UI.json,UI_EHR_Line_25144ECC,%s,1,洗手 (%s): 效果=%.0f%%
+UI.json,UI_EHR_Line_273F4B94,%s,1,败血症死亡: %s
+UI.json,UI_EHR_Line_391F14BA,%s,2,"BodyTemp: 热衰竭检查 - 概率=%.1f%%, 时间=%.2fh, 温度=%.1f°C, 脱水=%s, 剧烈活动=%s"
+UI.json,UI_EHR_Line_40C9E4A5,%d %s,3,"感染 %s! 潜伏期: %d小时, 持续时间: %d小时, 严重程度: %.2f"
+UI.json,UI_EHR_Line_46391B27,%s,1,"手部污染: %s +%.2f (血=%.2f, 脏=%.2f, 肉=%.2f)"
+UI.json,UI_EHR_Line_47020B48,%s,2,"输血: 包=%s, 玩家=%s"
+UI.json,UI_EHR_Line_4E979544,%s,3,治疗了 %s 处的感染: %s -> %s
+UI.json,UI_EHR_Line_4FD55F06,%d %s,2,败血症器官衰竭 (阶段 %d-%s) -全身性血感染导致的多器官功能衰竭
+UI.json,UI_EHR_Line_565D61B3,%s,1,"败血症治愈后, %s 处的感染性伤口已降级为严重伤口"
+UI.json,UI_EHR_Line_56E73670,%s,2,尸体病触发器 (%s): 暴露=%.1f 当前=%.1f 原始=%.1f 时间=%.2fh 尸体=%%.d 新鲜=%%.d 腐烂=%%.d 腐烂=%%.d 排放=%.2f 环境=%.2f 保护=%.2f 原始信号=%s
+UI.json,UI_EHR_Line_60AFB02E,%d,1,我还需要再来 %d 剂
+UI.json,UI_EHR_Line_754C8E93,%s,1,"疾病判定: %s - 基础=%.0f%%, 免疫=%.2f, 特异=%.2f, 实际=%.0f%%, 掷骰=%.2f"
+UI.json,UI_EHR_Line_7D22139D,%d %s,2,"播放疼痛声音: 等级 %d, 伤口类型: %s"
+UI.json,UI_EHR_Line_8764239F,%s,1,"  %s: 伤害=%.0f, 伤口=%.2f, 身体=%.1f, 丢失=%.2f mL/刻"
+UI.json,UI_EHR_Line_8AB0E6FA,%d %s,3,败血症死亡 (阶段%d-%s) -%s
+UI.json,UI_EHR_Line_8BC8EAA1,%s,1,"脑震荡 %s 伤害检测: 健康损失 %.2f, 部位健康损失 %.2f, 头痛获得 %.2f, 部位疼痛获得 %.2f, 伤口 +%.0f, 严重 +%.0f"
+UI.json,UI_EHR_Line_8F6119F8,%d,1,失温-第%d阶段核心体温崩溃
+UI.json,UI_EHR_Line_91B684D6,%d,1,BodyTemp: 低温症温度阶段 %d (%.1fC)
+UI.json,UI_EHR_Line_921ED57B,%s,1,抑制原版感冒: 已同步疾病值 %.3f/%.3f -> %.3f (模组呼吸道疾病活跃%s)
+UI.json,UI_EHR_Line_98384671,%d,2,剂量 %d/%d
+UI.json,UI_EHR_Line_A03B7EE1,%d,1,恢复血液: 添加了 %d 毫升通过 API
+UI.json,UI_EHR_Line_A3D34922,%d %s,3,%s: %s%d%%
+UI.json,UI_EHR_Line_A4B4BC26,%d %s,2,败血症 (阶段%d-%s) -未治疗的血液感染进展到终期阶段
+UI.json,UI_EHR_Line_A5C7717D,%s,1,败血症触发! 来源: %s
+UI.json,UI_EHR_Line_ACFE4D6E,%s,1,愈合: 减缓 (%s)
+UI.json,UI_EHR_Line_AFEE21E7,%d,3,"静脉注射抗生素: %d/%d 剂, 用于第 %d 阶"
+UI.json,UI_EHR_Line_B6971FC3,%s,2,"寒冷检测: 室内=%s, 体温=%.2f, 气温=%.1f, 保暖=%s"
+UI.json,UI_EHR_Line_C0059995,%s,1,1个伤口: %s
+UI.json,UI_EHR_Line_C32A2E54,%d,1,! %d 种药物相互作用
+UI.json,UI_EHR_Line_C9B0CA6F,%d,2,血液阶段变化: %d -> %d (%.1f%%)
+UI.json,UI_EHR_Line_CD39AC65,%d,2,败血症进展: 阶段 %d -> %d
+UI.json,UI_EHR_Line_D0210ACC,%s,1,饮用了受污染的水: %s (%.0f%% 风险)
+UI.json,UI_EHR_Line_DE053E3E,%d,2,需要至少 %d%% 血液 (当前 %d%%)
+UI.json,UI_EHR_Line_E4054442,%d %s,2,"血液: %.0f/%.0f mL (%.1f%%) - %s 从 %d 部位, 丢失=%.2f mL/刻"
+UI.json,UI_EHR_Line_E407B89E,%d %s,3,败血症: %s (%d/%d 剂)
+UI.json,UI_EHR_Line_E778F288,%d %s,3,%s %s%d%%
+UI.json,UI_EHR_Line_F2BA1139,%s,3,伤口 %s 处的感染进展: %s -> %s
+UI.json,UI_EHR_Line_F6932814,%d,3,"僵尸吸引范围: 半径 %d 块, 位于 (%d, %d)"
+UI.json,UI_EHR_Med_TreatmentComplete,%s,1,治疗完成. %s 治好了你的病状.
+UI.json,UI_EHR_Sepsis_MoreDoses,%d,1,我还需要更多 %d 剂...
+UI.json,UI_EHR_StageSeverity,%d,1,阶段 %d 严重程度 %.1f/5
+UI.json,UI_EPR_Action_Repairing,%s,1,正在维修 %s...
+UI.json,UI_EPR_Building_Skill,%s,1,需要电工%s级
+UI.json,UI_EPR_Denied_ComponentBusy,%s,1,%s正在修理这个部件
+UI.json,UI_EPR_Dialogue_Locked,%s,1,%s锁定了这些控制.
+UI.json,UI_EPR_Menu_ComesFrom,%s,1,来自%s
+UI.json,UI_EPR_Menu_ComponentNoRepair,%s,1,%s - 无需修理
+UI.json,UI_EPR_Menu_ComponentNotDamaged,%s,1,%s - 未损坏
+UI.json,UI_EPR_Menu_ComponentScanFirst,%s,1,%s - 查看状态以扫描
+UI.json,UI_EPR_Menu_ComponentsNeedRepair,%s,1,%s 个组件需要修理
+UI.json,UI_EPR_Menu_ContinueRepair,%d,1,继续修理 (%d%%)
+UI.json,UI_EPR_Menu_Distance,%d,1,距离: %d 格
+UI.json,UI_EPR_Menu_Load,%s,1,承载%s栋建筑
+UI.json,UI_EPR_Menu_LockedBy,%s,1,控制由%s锁定.
+UI.json,UI_EPR_Menu_Strain,%s,1,需求: 超额-%s
+UI.json,UI_EPR_Notify_BreakdownWarning,%s,1,警告: %s 健康度危急!
+UI.json,UI_EPR_Notify_FacilityOffline,%s,1,%s 已离线!
+UI.json,UI_EPR_Notify_FacilityOnline,%s,1,%s 现已上线!
+UI.json,UI_EPR_Notify_StageComplete,%s,2,%s 完成！下一步：%s
+UI.json,UI_EPR_Panel_LockedBy,%s,1,由%s锁定.
+UI.json,UI_EPR_Panel_Needs,%s,1,需要%s
+UI.json,UI_EPR_SpriteGen_ConditionPct,%d,1,状态: %d%%
+UI.json,UI_EPR_SpriteGen_FuelPct,%d,1,燃料: %d%%
+UI.json,UI_LGN3_EquipQuestion,%s,1,装备%s?
+UI.json,UI_LGN3_StatusAdded,%s,1,已添加%s
+UI.json,UI_LGN3_StatusEquippedScope,%s,3,已装备: %s/%s件物品 (%s)
+UI.json,UI_LGN3_StatusRemoved,%s,1,已移除%s
+UI.json,UI_LGN3_StatusRestoredScope,%s,2,已恢复: %s/%s件物品
+UI.json,UI_MPOptim_CompatList_Count,%s,2,已读取在线列表 (%s): 有%s个额外模组不受降速.
+UI.json,UI_MPOptim_CompatList_Empty,%s,1,已读取在线列表 (%s): 目前没有额外的模组需要豁免.
+UI.json,UI_MPOptim_Exempt_RecDone,%d,1,已勾选 %d 个推荐的模组.
+UI.json,UI_MPOptim_Exempt_Row,%d,1,豁免的模组 (%d)
+UI.json,UI_MPOptim_JitExcl_Row,%d,1,排除的模组 (%d)
+UI.json,UI_MPOptim_MapExcl_Row,%d,1,立即运行的模组 (%d)
+UI.json,UI_MPOptim_Prof_DxSmartCap,%s,1,更平稳的帧率: %s FPS
+UI.json,UI_MPOptim_Prof_DxSmartCapEv,%s,3,"大部分时间以%s FPS运行, 但能稳定保持的是%s FPS. 将上限设为%s FPS可以让它保持平稳."
+UI.json,UI_MPOptim_Prof_DxSmartCapHitch,%s,2,%s次上限无法解决的停顿 (共%s秒). 其他发现会说明它们的成因.
+UI.json,UI_MPOptim_Prof_FixSmartCap,%s,1,"根据本次录制的测量结果, 将帧率上限设为%s FPS."
+UI.json,UI_MPOptim_SmartCap_DaysAgo,%s,1,%s天前
+UI.json,UI_MPOptim_SmartCap_Held,%s,1,"那次录制受到游戏自身%s FPS上限的限制. 请将游戏的“锁定帧率”设为“不设上限”后重新录制, 才能测出更高的数值."
+UI.json,UI_MPOptim_SmartCap_IsOn,%s,1,智能FPS上限已开启: %s FPS.
+UI.json,UI_MPOptim_SmartCap_PromptReady,%s,3,你的录制显示游戏在%s FPS和能稳定保持的%s FPS之间来回波动. 将上限设为%s FPS可以让它保持平稳.
+UI.json,UI_MPOptim_SmartCap_Status,%s,3,测得的上限: %s FPS. 你的电脑稳定保持%s FPS (%s的录制).
+UI.json,UI_MPOptim_V2_BugBundleDone,%s,1,已保存 %s 并打开其所在文件夹. 请将它拖到 issue 中.
+UI.json,UI_MPOptim_V2_NieEngine,%d,1,你开启的 %d 项设置需要 Java 引擎
+UI.json,UI_MPOptim_V2_RecommendedApplied,%d,1,已将%d项设置改为此电脑的推荐值.
+UI.json,UI_MPOptim_V2_StoodDown,%s,1,已被%s关闭
+UI.json,UI_MPOptim_V2_VerdictValue,%s,1,推荐: %s
+UI.json,UI_MPOptim_V2_VpMode,%s,1,模式: %s
+UI.json,UI_MSG_CleanRags_Cycle_WorkingInfo,%d,1,机器清洁了 %d 个物品.
+UI.json,UI_MSG_CleanRags_Cycle_WorkingInfoWithBonus,%d,1,"使用清洁液, 机器清洁了 %d 个物品."
+UI.json,UI_MSG_SterilizeRags_Cycle_WorkingInfo,%d,1,机器消毒了 %d 个物品.
+UI.json,UI_MarkXI_CALL_SUIT_EMERGENCY_COOLDOWN,%s,1,马克XI: 无电力 - 紧急召回将在%s后可用
+UI.json,UI_MarkXI_LIFE_USED_HYDRATION,%s,2,水分: 已充满 (剩余%s/%s次使用)
+UI.json,UI_MarkXI_LIFE_USED_MEDICAL,%s,2,医疗系统: 完全恢复 (剩余%s/%s次使用)
+UI.json,UI_MarkXI_LIFE_USED_NUTRIENT,%s,2,营养: 已充满 (剩余%s/%s次使用)
+UI.json,UI_MarkXI_LIFE_USE_HYDRATION,%s,2,使用水分块 (%s/%s)
+UI.json,UI_MarkXI_LIFE_USE_MEDICAL,%s,2,使用医疗模块 (%s/%s)
+UI.json,UI_MarkXI_LIFE_USE_NUTRIENT,%s,2,使用营养块 (%s/%s)
+UI.json,UI_MarkXI_MISSILE_AMMO,%s,1,马克XI导弹: %s / 10
+UI.json,UI_MarkXI_MISSILE_SALVO_AMMO,%s,1,马克XI导弹齐射: %s / 5
+UI.json,UI_MarkXI_POWER_HOMEMADE_TOOLTIP,%s,1,电量: %s%%
+UI.json,UI_MarkXI_POWER_REACTOR_TOOLTIP,%s,1,电量: %s%%
+UI.json,UI_MyCustomFirearm_MENU_Upgrade,%s,1,升级%s
+UI.json,UI_MyCustomFirearm_MSG_Assembly_Success,%s,1,完成组装%s! 维护经验+%.2f
+UI.json,UI_MyCustomFirearm_MSG_Disassembly_Fail,%s,1,%s拆解失败! 维护经验+%.2f
+UI.json,UI_MyCustomFirearm_MSG_Disassembly_Success,%d %s,2,"完成拆解%s! 获得%d个武器零件, 维护经验+%.2f"
+UI.json,UI_MyCustomFirearm_MSG_Repair_Success,%s,1,完成维修%s! 维护经验+%.2f
+UI.json,UI_MyCustomFirearm_MSG_ToolDamaged,%s,1,%s损坏!
+UI.json,UI_MyCustomFirearm_MSG_Upgrade_Success,%s,1,完成%s改装! 维护经验+%.2f
+UI.json,UI_MyCustomFirearm_UI_WINDOW_TITLE,%s,1,定制武器[%s]
+UI.json,UI_MyCustomFirearm_UpgradedWeapon_Sulfix,%d,1, (已改装+%d级)
+UI.json,UI_MyCustomFirearm_WINFO_CanGetUpTo,%d,1,最多可获得%d个零件
+UI.json,UI_MyCustomFirearm_WINFO_DoAssemble,%s,1,组装%s
+UI.json,UI_MyCustomFirearm_WINFO_NOTENOUGHPARTS,%d,2,"零件不足, 只有%d的%d"
+UI.json,UI_MyCustomFirearm_WINFO_PARTSNEEDED,%d,1,需要%d零件
+UI.json,UI_MyCustomFirearm_WINFO_PartsNeededToRepair,%d,1,需要%d个零件用于维修
+UI.json,UI_MyCustomFirearm_WINFO_PartsNeededToRepair_2,%d,2,维修所需零件: 已有 %d / %d 个
+UI.json,UI_MyCustomFirearm_WINFO_QTDRANGE,%d,2,%d/%d
+UI.json,UI_MyCustomFirearm_WINFO_VALUECHANGE,%s,2,%s ￫ %s
+UI.json,UI_MyCustomFirearm_WINFO_WILLNEED,%d,1,将会需要%d个零件
+UI.json,UI_MyCustomFirearm_WINFO_Working,%s,1,正在研究: %s!
+UI.json,UI_NM_DebugFmt,%s,1,NM 调试: %s
+UI.json,UI_NM_MediaFmt,%s,1,媒体: %s
+UI.json,UI_NM_MuteStateFmt,%s,1,静音: %s
+UI.json,UI_NM_SongFmt,%s,1,歌曲: %s
+UI.json,UI_NM_StatusPowerPlayFmt,%s,2,电源: %s | 播放: %s
+UI.json,UI_NM_VolumeFmt,%d,1,音量: %d%%
+UI.json,UI_NM_WindowTitleFmt,%s,1,新音乐 - %s
+UI.json,UI_OGRIMMACHINES_MENU_ENTRY_REPAIR_WITH_FMT,%s,1,使用 %s 修复
+UI.json,UI_OGRIMMACHINES_MENU_ENTRY_REQUIRED_ITEM_QTY_FMT,%d %s,2,需要 %s %d
+UI.json,UI_OGRIMMACHINES_UI_EQUIPPABLE_PART_EDITOR_ADD_EQUIPPABLE_PARTS_PROMPT,%s,1,将 %s 添加到缝纫机!
+UI.json,UI_OGRIMMACHINES_UI_EQUIPPABLE_PART_EDITOR_EQUIPPABLE_PART_LABEL,%s,1,%s:
+UI.json,UI_OGRIMMACHINES_UI_EQUIPPABLE_PART_EDITOR_NO_EQUIPPABLE_PART,%s,1,无 %s
+UI.json,UI_OGRIMMACHINES_UI_MSG_CHANCE_DAMAGE_EQUIPPABLE_PARTS_FMT,%s,1,有 %.2f%% 几率损坏 %s.
+UI.json,UI_OGRIMMACHINES_UI_MSG_CHANCE_DAMAGE_MACHINE_FMT,%s,1,%s有 %.2f%% 几率损坏机器.
+UI.json,UI_OGRIMMACHINES_UI_MSG_EQUIPPABLE_PARTS_DAMAGED,%s,1,%s 损坏!
+UI.json,UI_OGRIMMACHINES_UI_MSG_GAIN_XP_FMT,%s,1,获得 %.2f %s 经验值.
+UI.json,UI_OGRIMMACHINES_UI_MSG_ITEM_BLUNTED_FMT,%s,1,%s 变钝了!
+UI.json,UI_OGRIMMACHINES_UI_MSG_ITEM_DAMAGED_FMT,%s,1,%s 损坏了!
+UI.json,UI_OGRIMMACHINES_UI_MSG_NEEDS_EQUIPPABLE_PARTS,%s,1,机器需要 %s 才能操作!
+UI.json,UI_OGRIMMACHINES_UI_MSG_REQUIRES_LEVEL_FMT,%d %s,2,需要 %s 技能等级 %d 才能操作!
+UI.json,UI_OGRIMMACHINES_UI_STATUS_TAB_CANNOT_OPERATE_WITH_LEVEL_FMT,%d %s,2,无法以 %s 等级 %d 操作!
+UI.json,UI_OGRIMMACHINES_UI_STATUS_TAB_CAN_OPERATE_WITH_LEVEL_FMT,%d %s,2,%s 等级达到 %d 即可操作!
+UI.json,UI_OGRIMMACHINES_UI_WINDOW_TITLE,%s,1,机器信息 [%s]
+UI.json,UI_PZT_Animals_Detail_Behavior,%s,2,压力 %s 接纳度 %s
+UI.json,UI_PZT_Animals_Detail_Milk,%s,2,奶量 %s/%s
+UI.json,UI_PZT_Animals_Detail_Vitals,%s,3,生命 %s 饥饿 %s 口渴 %s
+UI.json,UI_PZT_Animals_Detail_Wool,%s,2,羊毛 %s/%s
+UI.json,UI_PZT_Cleanup_Confirm,%d %s,2,要从所选区域永久移除 %d %s 吗?
+UI.json,UI_PZT_Cleanup_Instructions,%s,1,目标: %s. 请在当前楼层选择两个世界角点.
+UI.json,UI_PZT_Cleanup_NearbyCorpses_Confirm,%d,1,要永久移除此幸存者周围 %d 格内的僵尸尸体吗?
+UI.json,UI_PZT_Cleanup_Result,%d %s,3,受影响: %d  已跳过: %d  状态: %s
+UI.json,UI_PZT_Confirm_SpawnZoneStory,%s,1,在此区域生成 %s?
+UI.json,UI_PZT_CorpseCleanup_Result_Body,%d %s,3,已移除: %d. 已跳过: %d. 原因: %s.
+UI.json,UI_PZT_CorpseCleanup_Result_Partial_Body,%d,2,已移除: %d. 已跳过: %d. 部分尸体或格子无法处理.
+UI.json,UI_PZT_Default_Location,%d,1,位置 %d
+UI.json,UI_PZT_DisableAll_Result_Failed_Body,%d %s,2,已禁用作弊: %d. 原因: %s.
+UI.json,UI_PZT_DisableAll_Result_Ok_Body,%d,1,已禁用作弊: %d.
+UI.json,UI_PZT_HUD_Tag_CarryWeight,%s,1,CW:%s
+UI.json,UI_PZT_Help_Footer,%s,1,%s 切换使用手册 · 拖动 HUD 可调整位置
+UI.json,UI_PZT_Identity_Profession_Confirm,%s,1,要将此幸存者的职业更改为 %s 吗?
+UI.json,UI_PZT_Identity_RemoveTrait_Confirm,%s,1,要从此幸存者移除 %s 特质吗?
+UI.json,UI_PZT_Identity_TraitBlocked,%s,1,不可用: %s
+UI.json,UI_PZT_Identity_TraitConflicts,%s,1,冲突: %s
+UI.json,UI_PZT_Identity_TraitCost,%d,1,点数消耗: %d
+UI.json,UI_PZT_Identity_TraitGrants,%s,1,授予: %s
+UI.json,UI_PZT_Identity_TraitSources,%s,1,需求来源: %s
+UI.json,UI_PZT_Identity_TraitStatus,%s,1,状态: %s
+UI.json,UI_PZT_Identity_TraitXP,%s,1,技能加成: %s
+UI.json,UI_PZT_ItemFavorite_Result_Body,%d %s,2,影响: %d. 原因: %s.
+UI.json,UI_PZT_ItemSpawn_Result_Body,%d %s,3,已生成: %d/%d. 原因: %s.
+UI.json,UI_PZT_Items_Preview_Category,%s,1,类别: %s
+UI.json,UI_PZT_Items_Preview_Metadata,%s,2,类型: %s | 类别: %s
+UI.json,UI_PZT_Items_Preview_Type,%s,1,类型: %s
+UI.json,UI_PZT_Items_ResultCount,%d,1,结果: %d
+UI.json,UI_PZT_Legacy_Knowledge,%d,3,配方: %d | 已读书籍: %d | 页面记录: %d
+UI.json,UI_PZT_Legacy_Media,%d,2,文学作品: %d | 印刷媒体: %d
+UI.json,UI_PZT_Legacy_Result_Body,%d %s,3,已应用: %d | 已跳过: %d | 原因: %s
+UI.json,UI_PZT_Legacy_Result_Skipped,%s,1,跳过的类别: %s
+UI.json,UI_PZT_Legacy_Skills,%d,1,技能: %d
+UI.json,UI_PZT_Legacy_Skipped_Multipliers,%d,1,倍率 %d
+UI.json,UI_PZT_Legacy_Skipped_ReadBooks,%d,1,书籍 %d
+UI.json,UI_PZT_Legacy_Skipped_ReadLiterature,%d,1,文学作品 %d
+UI.json,UI_PZT_Legacy_Skipped_ReadPages,%d,1,页面 %d
+UI.json,UI_PZT_Legacy_Skipped_ReadPrintMedia,%d,1,印刷媒体 %d
+UI.json,UI_PZT_Legacy_Skipped_Recipes,%d,1,配方 %d
+UI.json,UI_PZT_Legacy_Skipped_Skills,%d,1,技能 %d
+UI.json,UI_PZT_Legacy_Source,%s,2,幸存者: %s | 职业: %s
+UI.json,UI_PZT_Legacy_Survival,%d,2,"存活: %d 天, %d 小时"
+UI.json,UI_PZT_Profiles_Confirm_Delete,%s,1,要永久删除 %s 角色档案吗?
+UI.json,UI_PZT_Profiles_Confirm_Load,%s,1,"要加载 %s 吗? 职业, 当前特质与精确的技能经验将被替换; 技能经验可能减少. 配方与阅读知识会被添加."
+UI.json,UI_PZT_Profiles_Confirm_Overwrite,%s,1,已存在名为 %s 的角色档案. 要覆盖吗?
+UI.json,UI_PZT_Profiles_Counts,%d,2,特质: %d · 技能: %d
+UI.json,UI_PZT_Profiles_Knowledge,%d,5,"知识: %d 个配方, %d 本书, %d 条页数记录, %d 份读物, %d 个媒体"
+UI.json,UI_PZT_Profiles_Result_Body,%d %s,2,已应用: %d · 状态: %s
+UI.json,UI_PZT_Profiles_Result_Detail,%s,1,详情: %s
+UI.json,UI_PZT_Profiles_Result_Missing,%s,1,缺少内容: %s.
+UI.json,UI_PZT_Profiles_Result_MissingMore,%d,1,另有 %d 个缺少的 ID.
+UI.json,UI_PZT_Profiles_Result_Rollback,%d,3,回溯失败: %d · 残留: %d · 未知: %d.
+UI.json,UI_PZT_Profiles_Row,%s,2,%s － %s
+UI.json,UI_PZT_Profiles_Source,%s,2,来源: %s · 职业: %s
+UI.json,UI_PZT_Profiles_Survival,%d,2,"已存活: %d 天, %d 小时"
+UI.json,UI_PZT_Recipes_Buildables_Result_Body,%d %s,3,已添加: %d | 已跳过: %d | 原因: %s
+UI.json,UI_PZT_Recipes_Detail,%s,2,%s [%s]
+UI.json,UI_PZT_Recipes_Metadata,%s,3,模块: %s | 类型: %s | 状态: %s
+UI.json,UI_PZT_Recipes_Result_Body,%d %s,2,影响: %d | 原因: %s
+UI.json,UI_PZT_Recipes_Row,%s,3,%s %s [%s]
+UI.json,UI_PZT_Result_Detail,%s,2,%s | 详情: %s
+UI.json,UI_PZT_Shortcut_Conflict_Body,%s,2,%s 也已被 %s 使用:\n\n仍要使用吗?
+UI.json,UI_PZT_Shortcut_Conflict_Suffix,%s,1,已知冲突: %s
+UI.json,UI_PZT_Skill_Level_Format,%d %s,2,%s 等级 %d
+UI.json,UI_PZT_Teleport_Result_Failed_Body,%s,1,原因: %s.
+UI.json,UI_PZT_Teleport_Result_Ok_Body,%s,3,"已移动到 X %s, Y %s, Z %s."
+UI.json,UI_PZT_UnlockDoors_Result_Failed_Body,%d,2,已解锁: %d | 原本已解锁: %d | 附近区域不可用.
+UI.json,UI_PZT_UnlockDoors_Result_Ok_Body,%d,2,已解锁: %d | 原本已解锁: %d
+UI.json,UI_PZT_UnlockDoors_Result_Partial_Body,%d,2,已解锁: %d | 原本已解锁: %d | 已跳过部分不兼容对象.
+UI.json,UI_PZT_VehicleFavorite_Result_Body,%d %s,2,受影响: %d. 原因: %s.
+UI.json,UI_PZT_VehicleKey_Result_Body,%d %s,2,已添加钥匙: %d. 原因: %s.
+UI.json,UI_PZT_VehicleSpawn_Result_Body,%d %s,4,已生成: %d/%d. 钥匙: %d. 原因: %s.
+UI.json,UI_PZT_Weather_Result_Failed_Body,%s,1,无法激活 %s.
+UI.json,UI_PZT_Weather_Result_Ok_Body,%s,1,%s 现已生效.
+UI.json,UI_PZT_ZombieKill_Result_Body,%d %s,2,已击杀: %d. 原因: %s.
+UI.json,UI_PZT_ZombieSpawn_Result_Body,%d %s,3,已生成: %d/%d. 原因: %s.
+UI.json,UI_ProjectExile_ItemNameIdentified,%s,3,%s%s之%s
+UI.json,UI_ProjectExile_ItemNameUnidentified,%s,2,%s%s
+UI.json,UI_QSystem_Trade_Multiple,%d,1,"""每件物品价值 %d."""
+UI.json,UI_QSystem_Trade_Single,%d,1,"""此物品价值 %d."""
+UI.json,UI_RAKS_LastSaveFormat,%d,3,第%d天 %d时 %d分
+UI.json,UI_RAX_TuningResult,%d,2,已改部件: %d; 失败: %d
+UI.json,UI_RMMP_CoordMouse,%s,2,"鼠标: (%s, %s)"
+UI.json,UI_RMMP_CoordPoint1,%s,2,"点1: (%s, %s)"
+UI.json,UI_RMMP_CoordPoint2,%s,2,"点2: (%s, %s)"
+UI.json,UI_RMMP_SaySubmitting,%s,1,正在提交新区域: %s...
+UI.json,UI_RPG_Enhance_BroadcastSuccess,%d,1,有人成功强化到 +%d.
+UI.json,UI_RPG_Enhance_Success_Normal,%d,1,强化成功! +%d
+UI.json,UI_RPG_Enhance_Success_Sacrifice,%d,1,强化成功 (祭品)! +%d
+UI.json,UI_RPG_Status_RandomboxPrice,%s,1,随机箱价格 -%s 经验
+UI.json,UI_RSF_Birthday_Toast,%d,1,生日快乐! 你现在%d岁了!
+UI.json,UI_RX25_PreviewParts,%s,1,可视装备: %s
+UI.json,UI_RXE_CountResult,%d,1,受影响: %d
+UI.json,UI_SEWINGWORKBRANCH_UI_ASSEMBLE_TAB_ITEM_INFO_FMT,%s,2,"\n (布料: %s, 状态: %s)"
+UI.json,UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_OUTPUT_RANGE_FMT,%d %s,4,%d 到 %d %s - [ %d%% ]
+UI.json,UI_SEWINGWORKBRANCH_UI_CUTDOWN_TAB_UNKNOWN_ITEM_FMT,%d,2,未知 (%d / %d 经验值)
+UI.json,UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_ITEM_INFO_FMT,%d %s,4,"\n (布料: %s, 洞数: %d, 状态: %d/%d)"
+UI.json,UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_MISSING_REQUIRED_FMT,%s,1,缺少必需的 %s!
+UI.json,UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_TIME_REQUIRED_FMT,%s,2,所需时间: %s %s.
+UI.json,UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_UNKNOWN_ITEM_FMT,%d,2,未知 (%d / %d 经验值)
+UI.json,UI_SEWINGWORKBRANCH_UI_REPAIR_TAB_USES_FMT,%d,2,%d 用途 - [ %d ]
+UI.json,UI_SEWINGWORKBRANCH_UI_STATUS_TAB_ITEMS_AND_USES_FMT,%d,2,%d 个物品 [%d 用途]
+UI.json,UI_SEWINGWORKBRANCH_UI_STATUS_TAB_WORKING_FMT,%s,1,工作中: %s!
+UI.json,UI_SHM_ZoneSelectorSize,%s,2,尺寸: %s x %s
+UI.json,UI_TAS_CategoryLabel,%s,1,分类: %s
+UI.json,UI_TAS_EveryPages,%s,1,每 %s 页
+UI.json,UI_TAS_WeightKg,%s,1,体重: %s kg
+UI.json,UI_TVM_LabelStatusFmt,%s,2,%s: %s
+UI.json,UI_TVM_ProfitFmt,%s,1,利润: $%s
+UI.json,UI_TVM_TotalFmt,%s,1,总计: $%s
+UI.json,UI_TVM_WalletFmt,%s,1,钱包: $%s
+UI.json,UI_TWF_TP_ForRecipe,%s,1,工具优先级: %s
+UI.json,UI_TalesOfTaoistExorcism_FeijiangSealCountdown,%d,1,定身剩余：%d秒
+UI.json,UI_TalesOfTaoistExorcism_SealCountdown,%d,1,定身剩余：%d秒
+UI.json,UI_UrietaShop_ru_admin_cur_price,%d,1,当前价格: $%d
+UI.json,UI_UrietaShop_ru_admin_cur_qty,%s,1,当前库存: %s
+UI.json,UI_UrietaShop_ru_admin_n_results,%d,1,共 %d 条结果。
+UI.json,UI_UrietaShop_ru_admin_results,%d,1,共 %d 条结果
+UI.json,UI_UrietaShop_ru_admin_sent,%d %s,2,已发放：%s x%d
+UI.json,UI_UrietaShop_ru_admin_spawning,%s,1,生成中：%s
+UI.json,UI_UrietaShop_ru_admin_vehicles_found,%d,1,找到 %d 款载具
+UI.json,UI_UrietaShop_ru_atm_account,%d,1,账户余额: $%d
+UI.json,UI_UrietaShop_ru_atm_bills,%d,1,随身现金: $%d
+UI.json,UI_UrietaShop_ru_atm_depositing,%d,1,正在存入 $%d...
+UI.json,UI_UrietaShop_ru_atm_selected_player,%s,1,收款玩家: %s
+UI.json,UI_UrietaShop_ru_atm_transfer_ok,%d %s,3,成功转账 $%d 给 %s，新余额: $%d
+UI.json,UI_UrietaShop_ru_atm_transfer_recv,%d %s,2,收到 %s 转账 $%d。
+UI.json,UI_UrietaShop_ru_atm_transferring,%d %s,2,正在向 %s 转账 $%d...
+UI.json,UI_UrietaShop_ru_atm_withdrawing,%d,1,正在取出 $%d...
+UI.json,UI_UrietaShop_ru_bal_account,%d,1,账户余额：$%d
+UI.json,UI_UrietaShop_ru_bal_bills,%d,1,现金钞券：$%d
+UI.json,UI_UrietaShop_ru_bal_total,%d,1,总计：$%d
+UI.json,UI_UrietaShop_ru_bl_count,%d,1,黑名单共 %d 件物品。
+UI.json,UI_UrietaShop_ru_bl_n_results,%d,1,共 %d 条结果。
+UI.json,UI_UrietaShop_ru_btn_claim_commission,%d,1,领取佣金 ($%d)
+UI.json,UI_UrietaShop_ru_buy_partial_refund,%d,2,警告：有 %d 件物品发货失败，已退还 $%d 至你的账户。
+UI.json,UI_UrietaShop_ru_cart_bills,%d,1,现金: $%d
+UI.json,UI_UrietaShop_ru_cart_bills_acct,%d,2,现金: $%d | 账户: $%d
+UI.json,UI_UrietaShop_ru_cart_bills_full,%d,3,现金: $%d | 账户: $%d | 总计: $%d
+UI.json,UI_UrietaShop_ru_cart_tab_label,%d,1,购物车 (%d)
+UI.json,UI_UrietaShop_ru_cart_total,%d,1,总计: $%d
+UI.json,UI_UrietaShop_ru_commission_info,%d,1,每笔交易可获得 %d%% 佣金（购买、出售、兑换均生效）。
+UI.json,UI_UrietaShop_ru_config_preview1,%d,4,手枪: 售价 $%d | 回收 $%d | 绷带: 售价 $%d | 回收 $%d
+UI.json,UI_UrietaShop_ru_config_preview2,%d,1,金戒指 -> 兑换价值: $%d
+UI.json,UI_UrietaShop_ru_config_preview3,%d,4,售卖=%d%% | 回收=%d%% | 饰品=%d%% | 系数=%d%%
+UI.json,UI_UrietaShop_ru_confirm_buy,%d,2,即将购买 %d 件商品，总计 $%d，是否确认？
+UI.json,UI_UrietaShop_ru_ctx_card_linked,%s,1,[尤里塔商店] 银行卡已绑定至：%s
+UI.json,UI_UrietaShop_ru_ctx_reg_locker_sede,%s,1,[管理员] 注册储物柜（%s）
+UI.json,UI_UrietaShop_ru_ctx_reg_register_sede,%s,1,[管理员] 注册收银台（%s）
+UI.json,UI_UrietaShop_ru_dlg_qty_available,%d,1,剩余库存：%d
+UI.json,UI_UrietaShop_ru_dlg_qty_prompt,%s,1,要加入多少个“%s”到购物车？
+UI.json,UI_UrietaShop_ru_hist_commission_short,%d %s,2,佣金: %s +$%d
+UI.json,UI_UrietaShop_ru_jewel_selected,%d,2,已选择: $%d (%d 件)
+UI.json,UI_UrietaShop_ru_jewel_total,%d,1,总可兑换价值: $%d
+UI.json,UI_UrietaShop_ru_lbl_products,%d,1,共 %d 件商品
+UI.json,UI_UrietaShop_ru_listing_seller,%s,1,卖家：%s
+UI.json,UI_UrietaShop_ru_listing_sold_deposit,%d %s,2,出售 %s 所得 $%d 已存入你的账户。
+UI.json,UI_UrietaShop_ru_listing_sold_notify,%d %s,3,你的 %s 已售出，售价 $%d，买家：%s
+UI.json,UI_UrietaShop_ru_msg_added_to_cart,%s,1,%s 已加入购物车。
+UI.json,UI_UrietaShop_ru_msg_qty_updated,%d %s,2,购物车已有 %s x%d。
+UI.json,UI_UrietaShop_ru_pending_sales_more,%d,1,...另有 %d 笔交易未显示。
+UI.json,UI_UrietaShop_ru_pending_sales_notify,%d,2,你离线期间共售出 %d 件商品，总收入 $%d。
+UI.json,UI_UrietaShop_ru_pending_self_comm,%d,1,有 $%d 佣金无法领取（自身交易产生）。
+UI.json,UI_UrietaShop_ru_sede_created,%s,1,分店“%s”创建成功。
+UI.json,UI_UrietaShop_ru_sede_current,%s,1,当前分店：%s
+UI.json,UI_UrietaShop_ru_sede_items_in,%d,1,该分店上架 %d 件商品
+UI.json,UI_UrietaShop_ru_sede_points_in,%d,1,该分店包含 %d 个功能点
+UI.json,UI_UrietaShop_ru_sede_removed,%s,1,分店“%s”已删除。
+UI.json,UI_UrietaShop_ru_sell_available,%d,1,可用数量: %d
+UI.json,UI_UrietaShop_ru_srv_already_seller,%s,1,%s 已是店铺店主。
+UI.json,UI_UrietaShop_ru_srv_atm_deposited,%d,1,已存入 $%d 到你的账户。
+UI.json,UI_UrietaShop_ru_srv_atm_insuf,%d,1,账户余额不足（差额 $%d）。
+UI.json,UI_UrietaShop_ru_srv_atm_no_bills,%d,1,现金钞券不足（差额 $%d）。
+UI.json,UI_UrietaShop_ru_srv_atm_received,%d %s,2,收到来自 %s 的转账 $%d。
+UI.json,UI_UrietaShop_ru_srv_atm_transfer_insuf,%d,1,余额不足，还差 $%d。
+UI.json,UI_UrietaShop_ru_srv_atm_transfer_ok,%d %s,2,成功转账 $%d 给 %s。
+UI.json,UI_UrietaShop_ru_srv_atm_transfer_recv,%d %s,2,收到 %s 转账 $%d。
+UI.json,UI_UrietaShop_ru_srv_atm_transferred,%d %s,2,已向 %s 转账 $%d。
+UI.json,UI_UrietaShop_ru_srv_atm_withdrawn,%d,1,已从账户取出 $%d。
+UI.json,UI_UrietaShop_ru_srv_bl_added,%s,1,已将 %s 加入黑名单。
+UI.json,UI_UrietaShop_ru_srv_bl_already,%s,1,%s 已在黑名单内。
+UI.json,UI_UrietaShop_ru_srv_bl_not_in,%s,1,%s 不在黑名单中。
+UI.json,UI_UrietaShop_ru_srv_bl_removed,%s,1,已将 %s 移出黑名单。
+UI.json,UI_UrietaShop_ru_srv_buy_ok,%d,2,成功购买 %d 件物品，花费 $%d
+UI.json,UI_UrietaShop_ru_srv_card_linked,%s,1,该银行卡已绑定至 %s。
+UI.json,UI_UrietaShop_ru_srv_card_name,%s,1,借记卡 - %s
+UI.json,UI_UrietaShop_ru_srv_card_ok,%s,1,银行卡已绑定至 %s
+UI.json,UI_UrietaShop_ru_srv_comm_cash,%d,1,手续费 +$%d
+UI.json,UI_UrietaShop_ru_srv_comm_deposit,%d,1,手续费 +$%d（已存入账户）
+UI.json,UI_UrietaShop_ru_srv_commission_claimed,%d,1,成功领取佣金 $%d。
+UI.json,UI_UrietaShop_ru_srv_config_saved,%d,3,价格配置已保存：售卖倍率=%d%% 回收倍率=%d%% 饰品倍率=%d%%
+UI.json,UI_UrietaShop_ru_srv_exch_invalid,%s,1,%s 不是饰品类物品。
+UI.json,UI_UrietaShop_ru_srv_exch_ok,%d,2,兑换 %d 件饰品，获得 $%d
+UI.json,UI_UrietaShop_ru_srv_item_added,%d %s,3,已上架：%s x%s 售价 $%d
+UI.json,UI_UrietaShop_ru_srv_item_edited,%d %s,3,已修改：%s -> 售价 $%d 数量 x%s
+UI.json,UI_UrietaShop_ru_srv_item_not_exist,%s,1,物品不存在：%s
+UI.json,UI_UrietaShop_ru_srv_item_removed,%s,1,已下架：%s
+UI.json,UI_UrietaShop_ru_srv_need_funds,%d,2,还需 $%d（当前拥有 $%d）
+UI.json,UI_UrietaShop_ru_srv_not_seller,%s,1,%s 不是店铺店主。
+UI.json,UI_UrietaShop_ru_srv_sell_ok,%d %s,2,出售 %s 获得 $%d
+UI.json,UI_UrietaShop_ru_srv_seller_added,%s,1,已添加 %s 为店铺店主。
+UI.json,UI_UrietaShop_ru_srv_seller_removed,%s,1,已移除 %s 的店主权限。
+UI.json,UI_UrietaShop_ru_srv_server_error,%s,1,服务器错误：%s
+UI.json,UI_UrietaShop_ru_srv_sold_out,%s,1,已售罄：%s
+UI.json,UI_UrietaShop_ru_srv_stock_low,%s,1,库存不足：%s
+UI.json,UI_UrietaShop_ru_st_need_funds,%d,2,还需 $%d (你现有 $%d)
+UI.json,UI_UrietaShop_ru_stock_listed_ok,%d %s,2,%s 已上架，售价 $%d。
+UI.json,UI_UrietaShop_ru_stock_unlisted_ok,%s,1,%s 已下架。
+UI.json,UI_UrietaShop_ru_widget_cart_info,%d,2,%d 件 | $%d
+UI.json,UI_UrietaShop_ru_window_title_sede,%s,1,尤里塔商店 - %s
+UI.json,UI_scrounger_found,%s,1,"哦, 看, 多找到一个 %s"
+UI.json,UI_xPhone_btn_connect_ear,%s,1,连接: %s
+UI.json,UI_xPhone_btn_voice_toggle,%s,1,语音: %s
+UI.json,UI_xPhone_ctx_battery,%d,1,电量: %d%%
+UI.json,UI_xPhone_ctx_my_number,%s,1,我的号码: #%s
+UI.json,UI_xPhone_ear_connected_to,%s,1,已连接: %s
+UI.json,UI_xPhone_gps_results,%s,1,结果: %s
+UI.json,UI_xPhone_kashing_balance,%d,1,账户余额: $%d
+UI.json,UI_xPhone_kashing_received,%d %s,2,"收到 $%d, 来自 %s!"
+UI.json,UI_xPhone_kashing_sent,%d %s,2,已转账 $%d 给 %s!
+UI.json,UI_xPhone_login_other_owner,%s,1,这部手机属于: %s
+UI.json,UI_xPhone_login_welcome,%s,1,"欢迎, %s"
+UI.json,UI_xPhone_login_your_number,%s,1,你的号码: #%s
+UI.json,UI_xPhone_notif_global_chat,%s,1,全局聊天 - %s
+UI.json,UI_xPhone_notif_msg_from,%s,1,来自 %s 的消息
+UI.json,UI_xPhone_pottify_all_songs,%d,1,所有歌曲  (%d)
+UI.json,UI_xPhone_share_started,%s,1,正在与 %s 共享你的位置
+UI.json,UI_xPhone_share_stopped,%s,1,已停止与 %s 共享
+UI.json,UI_xPhone_title_chat,%s,1,聊天: %s
+UI.json,UI_xPhone_unread_badge,%d,1,%d 条新消息
+UI.json,UI_xPhone_unread_count,%d,1, [%d 条新消息]
+UI.json,UI_xPhone_urietashop_sales,%d,1,%d 笔销售
+UI_EN.json,UI_AHS_Diagnosis_Label_Observed,%s,1,评估 - %s
+UI_EN.json,UI_AHS_Observed_Advanced_Probable,%s,1,对方似乎患有%s.
+UI_EN.json,UI_AHS_Observed_Expert_Confirmed,%s,1,对方表现出%s的症状.
+UI_EN.json,UI_AHS_Observed_Expert_Phase,%s,1,处于%s阶段.
+UI_EN.json,UI_AHS_Observed_Intermediate_Suspect,%s,1,我认为这可能是%s.
+UI_EN.json,UI_AHS_Observed_WindowTitle,%s,1,高级健康评估 - %s
+UI_EN.json,UI_AHS_Report_Advanced_Probable,%s,1,感觉像是%s.
+UI_EN.json,UI_AHS_Report_Detail_Advanced,%d %s,4,"模式: %s, %s, 发生于%s前后. 可信度约为%d%%, 故应监测其演变趋势, 而非视为已解决."
+UI_EN.json,UI_AHS_Report_Detail_Basic,%s,1,"最强信号在%s附近, 但尚无法判断这是病因还是仅感知部位."
+UI_EN.json,UI_AHS_Report_Detail_Expert,%d %s,5,"临床解读: %s位于%s, %s, 确定性%d%%. 继发性劳损可能向%s放射."
+UI_EN.json,UI_AHS_Report_Detail_Intermediate,%d %s,2,"症状主要指向%s, 可信度约为%d%%. 需将此与休息, 补液, 进食及应激状态进行鉴别."
+UI_EN.json,UI_AHS_Report_Expert_Confirmed,%s,1,我被自己确诊为%s.
+UI_EN.json,UI_AHS_Report_Expert_Phase,%s,1,处于%s阶段.
+UI_EN.json,UI_AHS_Report_Intermediate_Suspect,%s,1,我认为这可能是%s.
+UI_EN.json,UI_AHS_Report_Line_Advanced,%s,4,"%s (%s): %s, %s."
+UI_EN.json,UI_AHS_Report_Line_Basic,%s,2,%s: %s.
+UI_EN.json,UI_AHS_Report_Line_Expert,%s,5,"%s (%s): %s, %s,%s"
+UI_EN.json,UI_AHS_Report_Line_Intermediate,%s,4,%s: %s. %s.%s
+UI_EN.json,UI_AHS_Report_Load_Advanced,%d %s,2,"总体身体负荷读数%s, 约为%d/100."
+UI_EN.json,UI_AHS_Report_Load_Basic,%s,1,"总体而言, 我感觉身体负荷%s."
+UI_EN.json,UI_AHS_Report_Load_Expert,%d %s,2,"总体身体负荷读数%s, 加权活动性发作后约为%d/100."
+UI_EN.json,UI_AHS_Report_Load_Intermediate,%s,1,总体身体负荷读数%s.
+UI_EN.json,UI_AHS_Report_Scope_Advanced,%d,2,"急救技能%d:我可以区分可能病因、身体区域、阶段和趋势, 基于%d个活动体征."
+UI_EN.json,UI_AHS_Report_Scope_Basic,%d,1,"急救技能%d:我只能解读粗略的身体信号, 因此这只是粗略的自我检查."
+UI_EN.json,UI_AHS_Report_Scope_Expert,%d,2,"急救技能%d:我可以对病因、阶段、确定性和可能进展进行结构化解读, 基于%d个活动体征."
+UI_EN.json,UI_AHS_Report_Scope_Intermediate,%d,2,"急救技能%d:我可以比较症状并缩小范围, 但这仍然是基于%d个活动体征的现场评估."
+UI_EN.json,UI_AHS_Warn_combined_high_1,%s,1,%s...难怪我感觉这样.
+UI_EN.json,UI_AHS_Warn_combined_high_2,%s,1,%s...难怪身体在为此付出代价.
+UI_EN.json,UI_AHS_Warn_combined_high_3,%s,1,%s...需要立即纠正.
+UI_EN.json,UI_AHS_Warn_combined_medium_1,%s,1,%s...难怪我感觉这样.
+UI_EN.json,UI_AHS_Warn_combined_medium_2,%s,1,%s...难怪身体在为此付出代价.
+UI_EN.json,UI_AHS_Warn_combined_medium_3,%s,1,%s...需要立即纠正.
+UI_EN.json,UI_moodle_LCC_Happy_time,%d,1,剩余时间: %d 分钟
