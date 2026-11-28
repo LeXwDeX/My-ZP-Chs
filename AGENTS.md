@@ -78,7 +78,7 @@
 7. **不得把“概念统一”退化成无边界全局字符串替换。** 中文没有词边界，必须使用概念表、作用域、key 级覆盖和锁定表共同约束。
 8. **不得在构建或校验脚本中引入网络请求、Steam 查询、服务器连接或运行时依赖。**
 9. **遇到无法判定的术语冲突时停止并报告，不要猜。** 保持 `draft`，写入待确认清单。
-10. **没有 Git 仓库。** 任何写操作前先确认是否需要备份；不要假设可以回滚。
+10. **Git 已初始化；`mods/`、`sources/` 等大型资产不进入 Git。** 任何写操作前先确认工作区干净并提交基线；不要假设可以回滚未提交内容。
 
 ## 3. 目录职责
 
@@ -90,7 +90,7 @@
 | `glossary/` | 概念表、变体表、覆盖表、锁定表、术语扫描脚本 | 否，需批准 |
 | `registry/` | 域分类、MOD 类别、来源优先级、文件分类脚本 | 否，需批准 |
 | `reports/` | 术语扫描、key 冲突、域汇总等生成报告 | 否，脚本运行会覆盖 |
-| 根目录 `*.md` | 项目说明、任务、盘点、工作规则、架构参考、来源与测试 | 是，`AGENTS.md`、`ARCHITECTURE.md`、`SOURCES.md`、`TESTING.md`、`TASKS.md`、`INVENTORY.md`、`README.md` |
+| 根目录 `*.md` | 项目说明、任务、盘点、工作规则、架构参考、来源与测试、大型资产边界 | 是，`AGENTS.md`、`ARCHITECTURE.md`、`SOURCES.md`、`TESTING.md`、`ASSETS.md`、`TASKS.md`、`INVENTORY.md`、`README.md` |
 
 补充说明：
 
@@ -364,7 +364,7 @@ cd /home/suntao/projects/ServerCN
 - 术语表：8 个概念全部 `draft`；4 条变体；0 条 override；`locked.csv` 只有表头。
 - 报告：`reports/term_scan.csv` 557 行，主要是 `zombie/丧尸` 423 处、`trait/特性` 294 处、`unhappy/抑郁` 1 处；`reports/key_conflicts.csv` 记录 8,940 个 key 冲突，样本保留前 2,000 条。
 - 服务器未启用 ServerCN，未重启。
-- 没有 Git 仓库；已记录 Workshop ID：CatLangFor42 `3386633401`、B42Trans_CN `3556544454`、CatModLangFor42 `3765907717`、Codex patched `3832223928`、UnifiedCarts-CN 包 `3841747571`（原模组 `3841311674`）。
+- Git 已初始化（`main`，初始提交 `bda69d1`）；`mods/`、`sources/`、字体等大型资产由 `.gitignore` 排除，见 `ASSETS.md`。已记录 Workshop ID：CatLangFor42 `3386633401`、B42Trans_CN `3556544454`、CatModLangFor42 `3765907717`、Codex patched `3832223928`、UnifiedCarts-CN 包 `3841747571`（原模组 `3841311674`）。
 
 ## 9. Pi / 子代理的文件边界
 

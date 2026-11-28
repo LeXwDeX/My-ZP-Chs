@@ -19,6 +19,7 @@ ServerCN/
   ARCHITECTURE.md UI/菜单/内容/MOD 分层架构
   SOURCES.md      官方文档、Wiki、开发文档、接口 URL 与来源规则
   TESTING.md      构建、客户端、服务端验证矩阵
+  ASSETS.md       大型资产与 Git 边界说明
   TASKS.md        分阶段任务、输入输出、验收标准、当前状态
   INVENTORY.md    来源包/字体/原型/术语表/报告的详细盘点
   README.md       本文件
@@ -47,7 +48,7 @@ ServerCN/
 
 当前最关键的顺序：
 
-1. 先做备份/校验和（项目没有 Git，改脚本和术语表前必须有回滚手段）。
+1. Git 已初始化（`main`，初始提交 `bda69d1`）；`mods/`、`sources/` 为本地大型资产，不入 Git。改脚本和术语表前先提交当前基线。
 2. 修复三个脚本的路径：构建写 `mods/ServerCN`，校验读 `mods/ServerCN`，扫描读 `mods/ServerCN` 并写 `reports/`。
 3. 让术语扫描从 `concepts.csv` / `variants.csv` 读取规则，重新生成可信报告。
 4. 人工批准第一批高影响概念，补 `locked.csv` 和必要的 `overrides.csv`。

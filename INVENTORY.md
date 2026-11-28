@@ -211,5 +211,5 @@
 6. 8 个概念全部未批准。
 7. 字体 `fonts.txt` 有 6 个引用文件不在 CN 目录中。
 8. `mods/ServerCN/README.md` 声称“text-only、不含字体”，与实际 310 个字体文件矛盾。
-9. 项目没有 Git 仓库，没有自动回滚。
+9. Git 已初始化（`main`，初始提交 `bda69d1`）；`mods/`、`sources/` 等大型资产不入 Git；详见 `ASSETS.md`。
 10. 服务器未启用 ServerCN，未重启；本项目未对服务器做任何变更。
