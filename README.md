@@ -27,8 +27,9 @@ ServerCN/
   GLOSSARY_PLAN.md  历史术语方案
   DESIGN.md       历史实现说明（旧路径，部分内容已过时）
   sources/        5 个冻结来源包，构建唯一输入，不修改
-  mods/           已安装 MOD 副本 + mods/ServerCN 原型
+  mods/           已安装 MOD 副本 + mods/ServerCN 原型 + mods/ServerCN_MenuFont 初级包
   build/          构建与校验脚本
+  tests/          鲁棒性层与构建单测
   glossary/       概念表、变体表、覆盖表、扫描脚本
   registry/       域分类、MOD 类别、来源优先级、分类脚本
   reports/        术语扫描、key 冲突、域汇总报告
@@ -64,9 +65,11 @@ cd /home/suntao/projects/ServerCN
 /home/suntao/.venvs/cn-merge/bin/python glossary/scan_terms.py
 /home/suntao/.venvs/cn-merge/bin/python build/build_servercn.py
 /home/suntao/.venvs/cn-merge/bin/python build/verify_servercn.py
+/home/suntao/.venvs/cn-merge/bin/python build/build_menu_font.py
+/home/suntao/.venvs/cn-merge/bin/python build/verify_menu_font.py
 ```
 
-注意：这三个脚本当前都会写磁盘，`scan_terms.py` 会覆盖 `reports/`。在路径修复和备份完成前不要直接运行。
+注意：这些脚本都会写磁盘，`scan_terms.py` 会覆盖 `reports/`，两个 build 脚本会覆盖各自 MOD 输出。在路径修复和备份完成前不要盲目运行。
 
 ## 三条硬规则
 

@@ -17,6 +17,7 @@
 | P6 客户端/服务端试运行 | 实机验证并准备回滚 | ⬜ |
 | P7 收尾 | 文档、归档、清理临时产物 | ⬜ |
 | P8 鲁棒性层 | 公共、抽象、独立的运行时基础 | 🟡 框架已建，待业务接入 |
+| P9 初级菜单/字体 MOD | 静态菜单汉化 + 自包含字体，先验证再全量 | 🟡 已构建，待客户端验证 |
 
 ### P8-1 鲁棒性层框架
 
@@ -26,6 +27,15 @@
 | 输出 | `mods/ServerCN/.../ServerCN/Robust/*.lua`、`tests/robustness_spec.lua`、`ROBUSTNESS.md` |
 | 验收 | Lua 5.1 语法通过；91 项单测通过；无 `OnTick`/加载期日志；`verify_servercn.py` PASS |
 | 状态 | ✅ 框架已完成；尚未接入具体业务 hook |
+
+### P9-1 初级菜单/字体 MOD
+
+| 项 | 内容 |
+|---|---|
+| 输入 | `AGENTS.md` 第 16 节、`sources/fonts/`、ServerCN 的 7 个菜单/UI JSON |
+| 输出 | `mods/ServerCN_MenuFont/`、`build/build_menu_font.py`、`build/verify_menu_font.py` |
+| 验收 | 321 个文件、231.42 MiB；310 个 CN 字体 + 2 个 code 字体；7 个 JSON；无 Lua；字体引用全解析；确定性 PASS |
+| 状态 | 🟡 本地构建/校验通过；未做客户端实机验证，未部署服务器 |
 
 ---
 

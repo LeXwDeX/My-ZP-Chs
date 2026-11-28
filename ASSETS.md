@@ -4,8 +4,8 @@
 
 | 路径 | 内容 | 大小量级 | 恢复方式 |
 |---|---|---:|---|
-| `mods/` | 5 个来源 MOD 安装副本 + `ServerCN` 原型（含字体）；**例外：`mods/ServerCN/.../ServerCN/Robust/*.lua` 用 `git add -f` 跟踪** | 约 2 GB | 从服务端/Workshop 重新复制，见 `INVENTORY.md` |
-| `sources/` | 5 个来源包的 `/Translate/CN/*.json` 与字体 | 约 250 MB | 从 `mods/` 对应目录提取，见 `INVENTORY.md` |
+| `mods/` | 5 个来源 MOD 安装副本 + `ServerCN` 原型（含字体）+ `ServerCN_MenuFont` 初级包（231 MiB）；**例外：`mods/ServerCN/.../ServerCN/Robust/*.lua` 用 `git add -f` 跟踪** | 约 2.2 GB | 从服务端/Workshop 重新复制，见 `INVENTORY.md` |
+| `sources/` | 5 个来源包的 `/Translate/CN/*.json`、CN 字体与 `sources/fonts/base/` 的 code 字体 | 约 250 MB | 从 `mods/` 对应目录提取，见 `INVENTORY.md` |
 | `reports/` | 术语扫描、域分类、key 冲突报告 | 约 500 KB | 可由 `glossary/scan_terms.py`、`registry/classify_files.py` 重生成 |
 
 ## 约束
