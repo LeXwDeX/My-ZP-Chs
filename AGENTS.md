@@ -614,6 +614,77 @@ mods/ServerCN/42/media/lua/shared/ServerCN/Robust/
 - 每次改动只扩展一个模块或一个不变量，保持可回滚。
 - 任何性能/效果回退都停止后续扩展，先修层本身。
 
+## 16. 初级菜单/字体 MOD（ServerCN_MenuFont）
+
+### 16.1 目标
+
+在完整 ServerCN 之外，先交付一个可单独启用的**初级静态 MOD**，只解决两件事：
+
+1. 主菜单、选项、服务器界面、游戏内 HUD/右键菜单、沙盒设置等菜单文本的简体中文。
+2. 字体自包含，菜单与基础 UI 不再依赖 CatLang/B42Trans 的字体目录。
+
+该 MOD 不包含物品、配方、地图、世界文本、MOD 业务逻辑，也不含 Lua 代码。它是 ServerCN 的**前置验证包**，不是最终全量包。
+
+### 16.2 交付物
+
+```text
+mods/ServerCN_MenuFont/
+  42/
+    mod.info
+    media/
+      fonts/
+        CN/
+          fonts.txt
+          ... 310 个 CatLang CN 字体文件
+        zomboidCode.fnt
+        zomboidCode_0.png
+      lua/shared/Translate/CN/
+        UI.json
+        IG_UI.json
+        ContextMenu.json
+        Sandbox.json
+        Moodles.json
+        Tooltip.json
+        TransferMessages.json
+  README.md
+```
+
+- Mod ID：`ServerCN_MenuFont`
+- 版本：`0.1.0`
+- 语言：简体中文
+- 依赖：无
+- 不上传 Workshop，不部署到正式服。
+
+### 16.3 字体补全策略
+
+- 复制完整 `sources/fonts/` 的 310 个 CN 字体文件，确保不再借用 CatLang 的字体目录。
+- 复制 `sources/fonts/base/zomboidCode.fnt` 与 `zomboidCode_0.png`。
+- 源 `fonts.txt` 中缺失的 `mainfont.fnt`/`mainfont_0.png`/`mainfont2.fnt`/`mainfont2_0.png` 不伪造、不拿别的字体改名冒充。
+- `MainMenu1`/`MainMenu2` 改为使用已有的 `zomboidLargeCatLang.fnt`；`Code` 使用自带的 `zomboidCode.fnt`。
+- 构建后必须校验：`fonts.txt` 的每个 `fnt`/`img` 引用都在输出目录存在；不得留下 6 个已知缺失引用。
+- 如果后续拿到官方 `mainfont` 资源，再单独评估是否恢复原映射，不能在初级包里猜。
+
+### 16.4 菜单文本范围
+
+只选取 ServerCN 输出中的菜单/UI 文件：
+
+- `UI.json`：主菜单、选项、服务器浏览器等外壳
+- `IG_UI.json`：游戏内 HUD/界面
+- `ContextMenu.json`：右键菜单
+- `Sandbox.json`：沙盒设置
+- `Moodles.json`：状态图标
+- `Tooltip.json`：提示框
+- `TransferMessages.json`：物品转移提示
+
+不包含 `ItemName`、`Recipes`、`RadioData`、`Recorded_Media`、地图等大体量内容。
+
+### 16.5 构建与验收
+
+- `build/build_menu_font.py` 从 `sources/fonts/` 和 `mods/ServerCN/.../Translate/CN/` 读取，只写 `mods/ServerCN_MenuFont/`。
+- `build/verify_menu_font.py` 校验：文件清单、JSON 合法性、UTF-8、占位符、字体引用、无缺失文件、无来源目录泄漏。
+- 构建必须可重复；同一输入两次输出字节级一致。
+- 不在正式环境测试；客户端/服务端实机验证属于后续 P9，不在本步自动执行。
+
 ## 附录 A：架构设计全文
 
 > 以下内容是 `AGENTS.md` 的正式组成部分，不是外部参考。`ARCHITECTURE.md` 只是同内容的镜像；冲突时以本附录和正文规则中更严格者为准。
